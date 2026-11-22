@@ -2,7 +2,12 @@
 layout: page
 title: 갤러리
 description: >-
-  Chem Frontier 2년 연속 전국 1위 장관상 시상식, 한국화학공학회 학술대회 발표, 석사학위 디펜스 및 세미나 현장 사진 앨범 — 경북대학교 과학기술대학 에너지화학공학과 ACE² Lab.
+  Chem Frontier(켐프론티어) 산업통상부장관상 시상식, 한국화학공학회 학술대회, 석사 디펜스·초청 세미나 등 2021-2026 연구실 활동 30개 앨범(사진 116장) — 경북대학교 에너지화학공학과 ACE² Lab.
+keywords: >-
+  경북대학교 에너지화학공학과 갤러리, 경북대 에너지화학공학과 연구실 사진, 경북대 화학공학 연구실 일상, ACE² Lab 갤러리,
+  Chem Frontier 시상식, 켐프론티어 장관상 시상식, 산업통상부장관상 시상식, 한국화학공학회 학술대회 발표, 한국공업화학회 학술대회,
+  석사학위 디펜스, 대학원 연구실 세미나, 상주캠퍼스 7호관, 임창용 교수, 김태욱 교수
+og_image: /assets/img/awards/award_2026_chemfrontier_ceremony.jpg
 permalink: /gallery/
 nav: true
 nav_order: 7

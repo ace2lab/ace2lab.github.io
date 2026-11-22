@@ -3,10 +3,14 @@ layout: page
 title: 연구장비
 permalink: /facilities/
 description: >-
-  제논 플래시 램프 광소결(IPL), 전기방사기, 글러브박스, 포텐시오스탯, Mini-SEM, BET 등 경북대학교 에너지화학공학과 ACE² Lab(상주캠퍼스 7호관) 보유 핵심 연구장비 35종의 사양·설치실 안내.
+  IPL 제논 광소결기, 전기방사기, 글러브박스, 포텐시오스탯, Mini-SEM, FT-IR, BET, GC/HPLC 등 경북대학교 에너지화학공학과 ACE² Lab 보유 연구장비 35종의 제조사·모델명·설치실 사양 안내.
 keywords: >-
-  경북대학교 에너지화학공학과 연구장비, 경북대 화학공학 연구실 장비, 경북대 에너지공학 연구실, ACE² Lab 실험장비, 제논 플래시 램프 광소결기, IPL 소결 장비, 전기방사,
-  글러브박스, 포텐시오스탯, 튜브 퍼니스, 가스 센서 측정 시스템, Mini-SEM, BET 비표면적 분석기
+  경북대학교 에너지화학공학과 연구장비, 경북대 화학공학 연구실 장비, 경북대 에너지공학 연구실, ACE² Lab 실험장비,
+  제논 플래시 램프 광소결기, IPL 광소결 장비, PSTEK HI-PULSE 15000, 전기방사기, 글러브박스, 글로브박스,
+  포텐시오스탯, 포텐쇼스탯, BioLogic SP-150, 소스미터, 4탐침 면저항, 튜브 퍼니스, 머플 퍼니스,
+  가스 센서 측정 시스템, Mini-SEM, FT-IR, UV-Vis, BET 비표면적 분석기, 제타전위 분석기, GC, HPLC, 동결건조기,
+  상주캠퍼스 7호관, 임창용 교수, 김태욱 교수
+og_image: /assets/img/facilities/2_flashlight.jpg
 nav: true
 nav_order: 4
 ace2_editorial: true
