@@ -1,3 +1,13 @@
+- id: 31
+  title: 한국전기화학회 2026년도 추계 총회 및 학술발표회
+  alt: "한국전기화학회 2026년도 추계 총회 및 학술발표회 포스터 발표 현장 (안재빈·이동호·강명서)"
+  date: 2026.11.19
+  year: 2026
+  cover: assets/img/gallery/31_2026_한국전기화학회_추계학술발표회/cover.jpg
+  photos:
+    - assets/img/gallery/31_2026_한국전기화학회_추계학술발표회/1.jpg
+    - assets/img/gallery/31_2026_한국전기화학회_추계학술발표회/2.jpg
+    - assets/img/gallery/31_2026_한국전기화학회_추계학술발표회/3.jpg
 - id: 30
   title: 2026 한국화학공학회 Chem Frontier 산업통상부장관상 시상식
   alt: "2026 한국화학공학회 Chem Frontier 산업통상부장관상 시상식 (왼쪽부터 정찬화 한국화학공학회장, 김경진·이동건·이종민 학생)"
