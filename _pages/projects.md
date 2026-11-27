@@ -9,6 +9,7 @@ keywords: >-
   고강도 펄스광, IPL 광소결, 2D MXene, MOF, 레이저 유도 그래핀, 유연 센서, 웨어러블 바이오센서, 가스 센서
 nav: true
 nav_order: 3
+og_image: /assets/img/research/area1_energy_storage.jpg
 ace2_editorial: true
 ---
 
@@ -382,4 +383,4 @@ ace2_editorial: true
   <script src="{{ '/assets/js/ace2_tabs.js' | relative_url | bust_file_cache }}"></script>
 </div>
 
-<script src="{{ '/assets/js/image_lightbox.js' | relative_url | bust_file_cache }}"></script>
+<script src="{{ '/assets/js/image_lightbox.js' | relative_url | bust_file_cache }}" defer></script>

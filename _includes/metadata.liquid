@@ -17,23 +17,26 @@
 <!-- SEO title/description SSOT: shared by <title>, og:*, twitter:* and meta description -->
 {% capture seo_title -%}
   {%- if page.url == '/' or page.url == '/index.html' -%}
-    ACE² Lab | 경북대학교 에너지화학공학과 화학공학·에너지공학 연구실 (펄스광 IPL·MXene·이차전지·슈퍼커패시터·센서)
+    경북대학교 에너지화학공학과 ACE² Lab | 임창용·김태욱 교수 연구실
   {%- elsif page.url contains '/members' -%}
-    경북대학교 에너지화학공학과 ACE² Lab 구성원 | 임창용·김태욱 교수 및 화학공학·에너지공학 연구실 대학원생·학부연구생
+    임창용·김태욱 교수 및 연구원 소개 | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.url contains '/publications' -%}
-    경북대학교 에너지화학공학과 ACE² Lab 연구성과 (SCI 논문·특허) | 임창용·김태욱 교수 화학공학·에너지공학 연구실
+    {%- capture pub_cnt -%}{% bibliography_count %}{%- endcapture -%}
+    {%- assign pub_cnt_num = pub_cnt | strip | plus: 0 -%}
+    {%- if pub_cnt_num == 0 -%}{% assign pub_cnt_num = 83 %}{%- endif -%}
+    SCI 논문 {{ pub_cnt_num }}편·특허 {{ site.data.patents.size }}건 | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.url contains '/chem-frontier' -%}
-    Chem Frontier(켐프론티어) 수상작 및 상금 총람 — 2년 연속 전국 1위 산업통상부장관상 | 경북대학교 에너지화학공학과 ACE² Lab
+    Chem Frontier(켐프론티어) 수상작·상금 총람 | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.url contains '/facilities' -%}
-    연구장비 {{ site.data.facilities.size }}종 (IPL 광소결·전기방사·글러브박스·Mini-SEM) | 경북대 에너지화학공학과 ACE² Lab
+    연구장비 {{ site.data.facilities.size }}종 (IPL·전기방사·SEM) | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.url contains '/news' -%}
-    수상·언론보도 (Chem Frontier 2년 연속 산업통상부장관상) | 경북대 에너지화학공학과 ACE² Lab
+    수상·언론보도 (Chem Frontier 2연패) | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.url contains '/research' -%}
-    연구분야: 이차전지·IPL 광열 공정·MXene 유연 센서 | 경북대학교 에너지화학공학과 ACE² Lab
+    연구분야: 이차전지·IPL 광열·MXene 센서 | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.url contains '/gallery' -%}
-    Chem Frontier 시상식·학술대회 사진 갤러리 ({{ site.data.gallery.size }}개 앨범) | 경북대 에너지화학공학과 ACE² Lab
+    연구실 갤러리 ({{ site.data.gallery.size }}개 앨범) | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.url contains '/teaching' -%}
-    강의 및 화학공학 시뮬레이션 | 경북대학교 에너지화학공학과 ACE² Lab
+    강의·전달현상 시뮬레이션 | 경북대 에너지화학공학과 ACE² Lab
   {%- elsif page.title and page.title != 'blank' and page.title != '' -%}
     {{ page.title }} | ACE² Lab | 경북대학교 에너지화학공학과
   {%- else -%}
@@ -41,10 +44,24 @@
   {%- endif -%}
 {%- endcapture %}
 {% assign seo_title = seo_title | strip %}
-{% assign seo_description = page.description | default: site.description | strip | escape %}
+{% assign seo_description_raw = page.description | default: site.description | strip %}
+{% assign seo_description = seo_description_raw | escape %}
 {% assign canonical_url = page.url | replace: 'index.html', '' | absolute_url %}
+{% assign is_noindex = false %}
+{% if page.noindex or page.url == '/404.html' %}
+  {% assign is_noindex = true %}
+{% elsif page.robots and page.robots contains 'noindex' %}
+  {% assign is_noindex = true %}
+{% endif %}
 <title>{{ seo_title }}</title>
-<link rel="canonical" href="{{ canonical_url }}">
+{% if is_noindex %}
+  <meta name="robots" content="{{ page.robots | default: 'noindex, nofollow' }}">
+{% else %}
+  {% if page.robots %}
+    <meta name="robots" content="{{ page.robots }}">
+  {% endif %}
+  <link rel="canonical" href="{{ canonical_url }}">
+{% endif %}
 
 <meta name="author" content="ACE² Lab | 임창용 · 김태욱 (Changyong Yim, Taewook Kim)">
 <meta name="description" content="{{ seo_description }}">
@@ -136,14 +153,14 @@
             "전달현상 (Transport Phenomena)"
           ],
           "award": [
-            "2026 한국화학공학회 Chem Frontier(켐프론티어) 화학공학 대학생 창의설계 경진대회 산업통상부장관상 (김경진, 이종민, 이동건)",
-            "2025 한국화학공학회 Chem Frontier(켐프론티어) 화학공학 대학생 창의설계 경진대회 산업통상부장관상 (안재빈, 김민수, 김성우)",
-            "2024 한국화학공학회 Chem Frontier(켐프론티어) 화학공학 대학생 창의설계 경진대회 대상 롯데케미칼 대표이사상 (김다윈, 안재빈, 이동호)",
-            "2026 과학기술정보통신부 박사우수장학금(이공계) 장학생 선정 (이재호)",
-            "2026 한국화학공학회 가을 총회 우수 구두 발표상 (김다윈)",
-            "2026 한국화학공학회 가을 총회 우수 포스터 발표상 (강명서)",
-            "2026 경북대학교 2025 첨성인 대학원생 논문 경진대회 우수상 (이희진)",
-            "2024 경북대학교 참여대학원생 성과대회 최우수상 (안준혁)"
+            {% for aw in site.data.awards limit: 8 %}
+              {% capture aw_label %}{{ aw.year }} {{ aw.title }} {{ aw.type }} ({{ aw.recipient }}){% endcapture %}
+              {{ aw_label | jsonify }}{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+          ],
+          "member": [
+            { "@id": "https://ace2.knu.ac.kr/#prof-changyong-yim" },
+            { "@id": "https://ace2.knu.ac.kr/#prof-taewook-kim" }
           ],
           "url": "https://ace2.knu.ac.kr/",
           "logo": "https://ace2.knu.ac.kr/assets/img/branding/logo.png",
@@ -184,8 +201,13 @@
           "name": "Changyong Yim",
           "alternateName": ["임창용", "임창용 교수", "CY Yim", "Prof. Changyong Yim", "Changyong (CY) Yim", "Yim Changyong"],
           "url": "https://ace2.knu.ac.kr/members/#yim",
-          "image": "https://ace2.knu.ac.kr/assets/img/team/changyong_yim.jpg",
+          "image": "{{ ld_yim.photo | default: 'assets/img/team/changyong_yim_portrait.jpg' | prepend: '/' | replace: '//', '/' | absolute_url }}",
           "jobTitle": "Associate Professor",
+          {% if ld_yim.summary %}"description": {{ ld_yim.summary | strip | jsonify }},{% endif %}
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "POSTECH (포항공과대학교)"
+          },
           "email": "{{ ld_yim.email | default: 'cy.yim@knu.ac.kr' }}",
           "telephone": "{{ ld_yim.phone | default: '+82-54-530-1331' }}",
           "workLocation": {
@@ -213,8 +235,13 @@
           "name": "Taewook Kim",
           "alternateName": ["김태욱", "김태욱 교수", "Prof. Taewook Kim", "Kim Taewook"],
           "url": "https://ace2.knu.ac.kr/members/#kim",
-          "image": "https://ace2.knu.ac.kr/assets/img/team/taewook_kim.jpg",
+          "image": "{{ ld_kim.photo | default: 'assets/img/team/taewook_kim_portrait.jpg' | prepend: '/' | replace: '//', '/' | absolute_url }}",
           "jobTitle": "Associate Professor",
+          {% if ld_kim.summary %}"description": {{ ld_kim.summary | strip | jsonify }},{% endif %}
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "POSTECH (포항공과대학교)"
+          },
           "email": "{{ ld_kim.email | default: 'taewook@knu.ac.kr' }}",
           "telephone": "{{ ld_kim.phone | default: '+82-54-530-1332' }}",
           "workLocation": {
@@ -228,7 +255,15 @@
             "@type": "EducationalOrganization",
             "name": "경북대학교 과학기술대학 에너지화학공학과"
           }{% if ld_kim.topics %},
-          "knowsAbout": {{ ld_kim.topics | jsonify }}{% endif %}
+          "knowsAbout": {{ ld_kim.topics | jsonify }}{% endif %}{% if ld_kim.links.scholar or ld_kim.links.orcid or ld_kim.links.researchgate or ld_kim.links.github %},
+          "sameAs": [
+            {% assign kim_same_as = '' | split: '' %}
+            {% if ld_kim.links.scholar %}{% assign kim_same_as = kim_same_as | push: ld_kim.links.scholar %}{% endif %}
+            {% if ld_kim.links.orcid %}{% assign kim_same_as = kim_same_as | push: ld_kim.links.orcid %}{% endif %}
+            {% if ld_kim.links.researchgate %}{% assign kim_same_as = kim_same_as | push: ld_kim.links.researchgate %}{% endif %}
+            {% if ld_kim.links.github %}{% assign kim_same_as = kim_same_as | push: ld_kim.links.github %}{% endif %}
+            {% for sa in kim_same_as %}{{ sa | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}
+          ]{% endif %}
         },
         {
           "@type": "WebSite",
@@ -241,6 +276,71 @@
           },
           "inLanguage": "ko"
         }
+        {% unless is_noindex %}
+        ,{
+          "@type": "{% if page.url contains '/members' %}ProfilePage{% elsif page.url contains '/publications' or page.url contains '/facilities' or page.url contains '/research' or page.url contains '/news' or page.url contains '/gallery' %}CollectionPage{% else %}WebPage{% endif %}",
+          "@id": "{{ canonical_url }}#webpage",
+          "url": "{{ canonical_url }}",
+          "name": {{ seo_title | jsonify }},
+          "description": {{ seo_description_raw | jsonify }},
+          "inLanguage": "ko",
+          "isPartOf": { "@id": "https://ace2.knu.ac.kr/#website" },
+          "about": { "@id": "https://ace2.knu.ac.kr/#organization" }{% if page.url contains '/members' %},
+          "mainEntity": [
+            { "@id": "https://ace2.knu.ac.kr/#prof-changyong-yim" },
+            { "@id": "https://ace2.knu.ac.kr/#prof-taewook-kim" }
+          ]{% endif %}
+        }
+        {% if page.url != '/' and page.url != '/index.html' %}
+        ,{
+          "@type": "BreadcrumbList",
+          "@id": "{{ canonical_url }}#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "ACE² Lab",
+              "item": "https://ace2.knu.ac.kr/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": {{ page.title | default: seo_title | jsonify }},
+              "item": "{{ canonical_url }}"
+            }
+          ]
+        }
+        {% endif %}
+        {% if page.url contains '/publications' and site.data.covers.size > 0 %}
+        ,{
+          "@type": "ItemList",
+          "@id": "https://ace2.knu.ac.kr/publications/#cover-articles",
+          "name": "ACE² Lab Cover-Featured SCI(E) Journal Articles",
+          "numberOfItems": {{ site.data.covers.size }},
+          "itemListElement": [
+            {% for c in site.data.covers %}
+            {
+              "@type": "ListItem",
+              "position": {{ forloop.index }},
+              "item": {
+                "@type": "ScholarlyArticle",
+                "headline": {{ c.title | jsonify }},
+                "datePublished": {{ c.date | jsonify }},
+                "url": "https://doi.org/{{ c.doi }}",
+                "sameAs": "https://doi.org/{{ c.doi }}",
+                "image": "{{ c.image | prepend: '/' | replace: '//', '/' | absolute_url }}",
+                "isPartOf": {
+                  "@type": "Periodical",
+                  "name": {{ c.journal | jsonify }}
+                },
+                "publisher": { "@id": "https://ace2.knu.ac.kr/#organization" }
+              }
+            }{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+          ]
+        }
+        {% endif %}
+        {% endunless %}
       ]
     }
   </script>

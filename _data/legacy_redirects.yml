@@ -64,6 +64,8 @@
   to: /research/
 - from: /research-facilities/research
   to: /research/
+- from: /research-instrument/research
+  to: /research/
 - from: /research-instrument/energy-storage
   to: /research/#energy-storage
 - from: /research-instrument

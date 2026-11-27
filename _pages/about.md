@@ -4,7 +4,7 @@ title: 소개
 permalink: /
 subtitle: Advanced Chemical & Energy Engineering Laboratory | KNU
 description: >-
-  초고속 펄스광(Intense Pulsed Light, IPL) 광열 나노공정·2D MXene·슈퍼커패시터·이차전지·유연 센서를 연구하는 경북대학교 에너지화학공학과 ACE² Lab(임창용·김태욱 교수). 한국화학공학회 Chem Frontier 2년 연속 전국 1위 · 대학원생·학부연구생 모집.
+  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수). IPL 광열 나노공정·2D MXene·이차전지·센서 연구, Chem Frontier 2년 연속 전국 1위·대학원생·학부연구생 모집.
 
 selected_papers: false # Option B: rendered in-body dual-column grid
 social: false # clean academic minimalism
@@ -30,7 +30,8 @@ ace2_editorial: true
 <a href="#research-areas" class="hero-action-btn hero-action-btn--primary"><i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="hero.home.act_research">핵심 연구분야</span></a>
 <a href="{{ '/members/' | relative_url }}" class="hero-action-btn hero-action-btn--outline"><i class="fa-solid fa-users" aria-hidden="true"></i> <span data-i18n="hero.home.act_team">연구실 구성원</span></a>
 <a href="{{ '/publications/' | relative_url }}" class="hero-action-btn hero-action-btn--outline"><i class="fa-solid fa-book-open" aria-hidden="true"></i> <span data-i18n="hero.home.act_pubs">연구성과 (논문·특허)</span></a>
-<a href="{{ '/chem-frontier/' | relative_url }}" class="hero-action-btn hero-action-btn--outline"><i class="fa-solid fa-trophy" aria-hidden="true"></i> <span data-i18n="hero.home.act_chemfrontier">한국화학공학회 Chem Frontier(켐프론티어) 2년 연속 전국 1위</span></a>
+<a href="{{ '/chem-frontier/' | relative_url }}" class="hero-action-btn hero-action-btn--outline"><i class="fa-solid fa-trophy" aria-hidden="true"></i> <span data-i18n="hero.home.act_chemfrontier">Chem Frontier 2년 연속 전국 1위</span></a>
+<a href="#contact" class="hero-action-btn hero-action-btn--outline"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> <span data-i18n="hero.home.act_contact">연구참여·문의</span></a>
 {% endcapture %}
 
 {% include hero_banner.liquid
@@ -414,7 +415,32 @@ ace2_editorial: true
       <span class="lab-contact-strip__val" data-i18n="home.contact.rm_406_labs">학생 연구실: 경북대학교 7호관 404호·406호 · 실험실: 7호관 403호 · 7호관 414호 · 8호관 313호</span>
     </div>
   </div>
+  <div class="lab-recruit-box" id="recruit">
+    <div class="lab-recruit-box__text">
+      <h3 class="lab-recruit-box__title">
+        <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+        <span data-i18n="home.recruit.title">대학원생·학부연구생 모집 안내</span>
+      </h3>
+      <p class="lab-recruit-box__desc" data-i18n="home.recruit.desc">
+        차세대 에너지 저장 소재, 초고속 펄스광(IPL) 광열 나노공정, 유연 센서 분야의 석·박사과정(석박통합과정 포함) 대학원생 및 학부연구생을 상시 모집합니다. 관심 연구분야와 간단한 자기소개·성적증명서를 두 연구책임자 이메일로 보내주시면 면담 일정을 안내드립니다.
+      </p>
+    </div>
+    <div class="lab-recruit-box__actions">
+      <a href="mailto:cy.yim@knu.ac.kr?subject=%5BACE2%20Lab%5D%20%EC%97%B0%EA%B5%AC%EC%B0%B8%EC%97%AC%20%EB%B0%8F%20%EC%A7%84%ED%95%99%20%EB%AC%B8%EC%9D%98" class="lab-recruit-btn lab-recruit-btn--primary">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> <span data-i18n="home.recruit.email_yim">임창용 교수 이메일 문의</span>
+      </a>
+      <a href="mailto:taewook@knu.ac.kr?subject=%5BACE2%20Lab%5D%20%EC%97%B0%EA%B5%AC%EC%B0%B8%EC%97%AC%20%EB%B0%8F%20%EC%A7%84%ED%95%99%20%EB%AC%B8%EC%9D%98" class="lab-recruit-btn lab-recruit-btn--primary">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> <span data-i18n="home.recruit.email_kim">김태욱 교수 이메일 문의</span>
+      </a>
+      <a href="{{ '/members/' | relative_url }}#join" class="lab-recruit-btn lab-recruit-btn--outline">
+        <i class="fa-solid fa-users" aria-hidden="true"></i> <span data-i18n="home.recruit.more_members">지원 안내·구성원 보기</span>
+      </a>
+      <a href="{{ '/research/' | relative_url }}" class="lab-recruit-btn lab-recruit-btn--outline">
+        <i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="home.areas.all">연구분야 상세 보기</span>
+      </a>
+    </div>
+  </div>
 </section>
 
-<script src="{{ '/assets/js/author_enrichment.js' | relative_url | bust_file_cache }}"></script>
-<script src="{{ '/assets/js/image_lightbox.js' | relative_url | bust_file_cache }}"></script>
+<script src="{{ '/assets/js/author_enrichment.js' | relative_url | bust_file_cache }}" defer></script>
+<script src="{{ '/assets/js/image_lightbox.js' | relative_url | bust_file_cache }}" defer></script>

@@ -39,6 +39,8 @@
     "Gunwoo Wi",
     "Gunwoo We",
     "Taeyong Kim",
+    "Wooyoung Kim",
+    "Donggeon Lee",
     "Yuri Kim",
     "Hamin Kim",
     "Jongtaek Hong",

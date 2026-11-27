@@ -3,7 +3,8 @@ layout: page
 title: 구성원
 permalink: /members/
 description: >-
-  경북대학교 과학기술대학 에너지화학공학과 화학공학·에너지공학 연구실 ACE² Lab 구성원 소개. 공동 연구책임자 임창용 교수(Changyong Yim)·김태욱 교수(Taewook Kim), 석·박사과정 대학원생, 학부연구생 및 졸업생 현황과 대학원 진학·학부인턴 지원 안내를 제공합니다.
+  경북대 에너지화학공학과 ACE² Lab 구성원 소개. 공동 연구책임자 임창용·김태욱 교수, 대학원생·학부연구생·졸업생 현황 및 대학원 진학·학부인턴 지원 안내.
+og_image: /assets/img/team/changyong_yim_portrait.jpg
 keywords: >-
   임창용, 임창용 교수, Changyong Yim, CY Yim, 김태욱, 김태욱 교수, Taewook Kim,
   경북대 임창용, 경북대 김태욱, 경북대학교 에너지화학공학과 교수, 경북대 에너지화학공학과 연구실,
@@ -222,6 +223,38 @@ ace2_team_grid: true
       </div>
     </section>
     {% endif %}
+
+    <aside class="lab-recruit-callout" id="join" aria-labelledby="members-join-title">
+      <div class="lab-recruit-callout__body">
+        <h2 id="members-join-title" class="lab-recruit-callout__title">
+          <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+          <span data-i18n="members.join.title">대학원 진학 및 학부연구생 지원 안내</span>
+        </h2>
+        <p class="lab-recruit-callout__desc" data-i18n="members.join.desc">
+          ACE² Lab은 에너지 저장 소재, 초고속 펄스광(IPL) 광열 나노공정, 유연 센서 분야의 석·박사과정(석박통합과정 포함) 대학원생과 학부연구생을 상시 모집합니다. 연구참여·면담을 희망하는 학생은 간단한 자기소개와 성적표를 첨부해 지도교수 이메일로 연락해 주세요.
+        </p>
+      </div>
+      <div class="lab-recruit-callout__actions">
+        <a href="mailto:cy.yim@knu.ac.kr?subject=%5BACE2%20Lab%5D%20%EC%97%B0%EA%B5%AC%EC%B0%B8%EC%97%AC%20%EB%B0%8F%20%EC%A7%84%ED%95%99%20%EB%AC%B8%EC%9D%98" class="lab-recruit-btn lab-recruit-btn--primary">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i> <span data-i18n="members.join.email_yim">임창용 교수 문의</span>
+        </a>
+        <a href="mailto:taewook@knu.ac.kr?subject=%5BACE2%20Lab%5D%20%EC%97%B0%EA%B5%AC%EC%B0%B8%EC%97%AC%20%EB%B0%8F%20%EC%A7%84%ED%95%99%20%EB%AC%B8%EC%9D%98" class="lab-recruit-btn lab-recruit-btn--primary">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i> <span data-i18n="members.join.email_kim">김태욱 교수 문의</span>
+        </a>
+        <a href="#yim" class="lab-recruit-btn lab-recruit-btn--outline">
+          <i class="fa-solid fa-user-tie" aria-hidden="true"></i> <span data-i18n="members.tab.yim">임창용 교수</span>
+        </a>
+        <a href="#kim" class="lab-recruit-btn lab-recruit-btn--outline">
+          <i class="fa-solid fa-user-tie" aria-hidden="true"></i> <span data-i18n="members.tab.kim">김태욱 교수</span>
+        </a>
+        <a href="{{ '/research/' | relative_url }}" class="lab-recruit-btn lab-recruit-btn--outline">
+          <i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="home.areas.all">연구분야 상세 보기</span>
+        </a>
+        <a href="{{ '/chem-frontier/' | relative_url }}" class="lab-recruit-btn lab-recruit-btn--outline">
+          <i class="fa-solid fa-trophy" aria-hidden="true"></i> <span data-i18n="members.join.cf_link">학부연구생 성과 (Chem Frontier)</span>
+        </a>
+      </div>
+    </aside>
 
   </div>
   {% endif %}

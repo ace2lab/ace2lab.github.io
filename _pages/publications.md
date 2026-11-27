@@ -3,7 +3,8 @@ layout: page
 permalink: /publications/
 title: 연구성과
 description: >-
-  경북대학교 과학기술대학 에너지화학공학과 화학공학·에너지공학 연구실 ACE² Lab(임창용·김태욱 교수)의 국제 SCI 학술지 논문, 국내 학술지 논문, 등록·출원 특허 및 학술대회 발표 성과. 에너지 저장 소재, IPL 광열 나노공정, 2D MXene 유연 센서 분야의 연구 실적을 소개합니다.
+  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수) 연구성과. 국제 SCI 논문 83편(Small·Inorg. Chem. 표지논문), 특허 13건, 학술발표 28건.
+og_image: /assets/img/covers/small_2026_vol22_issue46.jpg
 keywords: >-
   경북대학교 에너지화학공학과 논문, 경북대 에너지화학공학과 연구실, 경북대 화학공학과 논문, 경북대 화학공학 연구실, 경북대 에너지공학부, 임창용 교수 논문, 김태욱 교수 논문,
   ACE² Lab 논문, ACE² Lab 특허, 이차전지 논문, 2D MXene 센서 논문, IPL 광소결 특허
@@ -68,26 +69,22 @@ ace2_editorial: true
     </button>
   </div>
 
-  <div class="pub-research-crosslinks" aria-label="Core research pillars">
-    <p class="pub-pi-filter__note" id="pubPiFilterNote" data-i18n="publications.pi_note">※ 경북대학교 부임 이전 연구책임자(PI)의 주요 학술지 발표 논문을 포함합니다.</p>
-    <div class="pub-research-crosslinks__chips">
-      <span class="pub-research-crosslinks__label"><i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="hero.home.act_research">핵심 연구분야</span></span>
-      <a href="{{ '/research/#energy-storage' | relative_url }}" class="pub-research-crosslinks__chip">
-        <i class="fa-solid fa-battery-three-quarters" aria-hidden="true"></i> <span data-i18n="research.tab.p1">에너지 저장 및 기능성 소재</span>
-      </a>
-      <a href="{{ '/research/#photonic' | relative_url }}" class="pub-research-crosslinks__chip">
-        <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span data-i18n="research.tab.p2">초고속 광열 나노공정</span>
-      </a>
-      <a href="{{ '/research/#sensors' | relative_url }}" class="pub-research-crosslinks__chip">
-        <i class="fa-solid fa-wave-square" aria-hidden="true"></i> <span data-i18n="research.tab.p3">유연 센서 및 스마트 소자</span>
-      </a>
-    </div>
-  </div>
-
   <!-- Panel 1: International Journals (jekyll-scholar + bib_search) -->
   <div class="ace2-tabpanel is-active" role="tabpanel" id="panel-journals" aria-labelledby="tab-journals" tabindex="0">
     <section class="ed-section" id="journals">
       <div class="pub-sticky-toolbar">
+        <fieldset class="pub-pi-filter" id="pubPiFilter" role="radiogroup" aria-labelledby="pubPiFilterLegend" aria-describedby="pubPiFilterNote">
+          <legend class="pub-pi-filter__legend" id="pubPiFilterLegend"><i class="fa-solid fa-user-tie" aria-hidden="true"></i> <span data-i18n="publications.pi_legend">연구책임자</span></legend>
+          <div class="pub-pi-filter__options">
+            <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiAll" value="all" autocomplete="off" checked>
+            <label class="pub-pi-filter__pill" for="pubPiAll"><span data-i18n="publications.filter_all">전체</span> <span class="pub-pi-filter__count" data-pi-count="all">{{ intl_count }}</span></label>
+            <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiYim" value="yim" autocomplete="off">
+            <label class="pub-pi-filter__pill" for="pubPiYim"><span class="pub-pi-filter__honorific">Prof. </span>Changyong Yim <span class="pub-pi-filter__count" data-pi-count="yim">57</span></label>
+            <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiKim" value="kim" autocomplete="off">
+            <label class="pub-pi-filter__pill" for="pubPiKim"><span class="pub-pi-filter__honorific">Prof. </span>Taewook Kim <span class="pub-pi-filter__count" data-pi-count="kim">32</span></label>
+          </div>
+        </fieldset>
+        <p class="pub-pi-filter__status" id="pubPiStatus" role="status" aria-live="polite"></p>
         <nav class="pub-year-jump" aria-label="Jump to publication year">
           <div class="pub-year-jump__inner">
             <span class="pub-year-jump__title"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i> <span data-i18n="publications.year_label">연도</span></span>
@@ -113,23 +110,26 @@ ace2_editorial: true
         </nav>
       </div>
 
+      <div class="pub-research-crosslinks" aria-label="Core research pillars">
+        <p class="pub-pi-filter__note" id="pubPiFilterNote" data-i18n="publications.pi_note">※ 경북대학교 부임 이전 연구책임자(PI)의 주요 학술지 발표 논문을 포함합니다.</p>
+        <div class="pub-research-crosslinks__chips">
+          <span class="pub-research-crosslinks__label"><i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="hero.home.act_research">핵심 연구분야</span></span>
+          <a href="{{ '/research/#energy-storage' | relative_url }}" class="pub-research-crosslinks__chip">
+            <i class="fa-solid fa-battery-three-quarters" aria-hidden="true"></i> <span data-i18n="research.tab.p1">에너지 저장 및 기능성 소재</span>
+          </a>
+          <a href="{{ '/research/#photonic' | relative_url }}" class="pub-research-crosslinks__chip">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span data-i18n="research.tab.p2">초고속 광열 나노공정</span>
+          </a>
+          <a href="{{ '/research/#sensors' | relative_url }}" class="pub-research-crosslinks__chip">
+            <i class="fa-solid fa-wave-square" aria-hidden="true"></i> <span data-i18n="research.tab.p3">유연 센서 및 스마트 소자</span>
+          </a>
+        </div>
+      </div>
+
       <h2 class="ed-section__title">
         <span data-i18n="publications.sec_journals">국제 SCI(E) 학술지 논문</span>
         <span class="ed-section__count">{{ intl_count }}</span>
       </h2>
-
-      <fieldset class="pub-pi-filter" id="pubPiFilter" role="radiogroup" aria-labelledby="pubPiFilterLegend" aria-describedby="pubPiFilterNote">
-        <legend class="pub-pi-filter__legend" id="pubPiFilterLegend"><i class="fa-solid fa-user-tie" aria-hidden="true"></i> <span data-i18n="publications.pi_legend">연구책임자</span></legend>
-        <div class="pub-pi-filter__options">
-          <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiAll" value="all" autocomplete="off" checked>
-          <label class="pub-pi-filter__pill" for="pubPiAll"><span data-i18n="publications.filter_all">전체</span> <span class="pub-pi-filter__count" data-pi-count="all">{{ intl_count }}</span></label>
-          <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiYim" value="yim" autocomplete="off">
-          <label class="pub-pi-filter__pill" for="pubPiYim"><span class="pub-pi-filter__honorific">Prof. </span>Changyong Yim <span class="pub-pi-filter__count" data-pi-count="yim">57</span></label>
-          <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiKim" value="kim" autocomplete="off">
-          <label class="pub-pi-filter__pill" for="pubPiKim"><span class="pub-pi-filter__honorific">Prof. </span>Taewook Kim <span class="pub-pi-filter__count" data-pi-count="kim">32</span></label>
-        </div>
-      </fieldset>
-      <p class="pub-pi-filter__status" id="pubPiStatus" role="status" aria-live="polite"></p>
 
       {% if site.data.covers.size > 0 %}
         <div class="pub-cover-showcase" id="pubCoverShowcase" aria-labelledby="pubCoverTitle">
@@ -163,11 +163,11 @@ ace2_editorial: true
                   </h4>
                   <div class="pub-cover-card__actions">
                     <a href="#{{ cover.key }}" class="pub-cover-card__action pub-cover-card__action--detail">
-                      <i class="fa-solid fa-arrow-down" aria-hidden="true"></i> <span data-i18n="publications.cover_view_paper">논문 상세 ↓</span>
+                      <i class="fa-solid fa-arrow-down" aria-hidden="true"></i> <span data-i18n="publications.cover_view_paper">논문 상세</span>
                     </a>
                     {% if cover.toc_url %}
                       <a href="{{ cover.toc_url }}" target="_blank" rel="noopener" class="pub-cover-card__action pub-cover-card__action--toc">
-                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span data-i18n="publications.cover_view_issue">학술지 표지 ↗</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span data-i18n="publications.cover_view_issue">학술지 표지</span>
                       </a>
                     {% endif %}
                   </div>
@@ -375,13 +375,13 @@ ace2_editorial: true
                   {% assign talk_type_key = talk_type | downcase %}
                   {% if talk_type_key == "invited" %}
                     {% assign talk_icon = "fa-star" %}
-                    {% assign talk_label = "초청강연 (Invited)" %}
+                    {% assign talk_label = "초청강연" %}
                   {% elsif talk_type_key == "poster" %}
                     {% assign talk_icon = "fa-clipboard-list" %}
-                    {% assign talk_label = "포스터 (Poster)" %}
+                    {% assign talk_label = "포스터" %}
                   {% else %}
                     {% assign talk_icon = "fa-microphone" %}
-                    {% assign talk_label = "구두발표 (Oral)" %}
+                    {% assign talk_label = "구두발표" %}
                   {% endif %}
                   <li class="ed-entry" data-talk-type="{{ talk_type_key }}">
                     <span class="ed-entry__num" aria-hidden="true">{{ t.no }}</span>
@@ -437,10 +437,10 @@ ace2_editorial: true
   <script src="{{ '/assets/js/ace2_tabs.js' | relative_url | bust_file_cache }}"></script>
 </div>
 
-<script src="{{ '/assets/js/image_lightbox.js' | relative_url | bust_file_cache }}"></script>
+<script src="{{ '/assets/js/image_lightbox.js' | relative_url | bust_file_cache }}" defer></script>
 
-<script src="{{ '/assets/js/author_enrichment.js' | relative_url | bust_file_cache }}"></script>
-<script src="{{ '/assets/js/pub_pi_filter.js' | relative_url | bust_file_cache }}"></script>
+<script src="{{ '/assets/js/author_enrichment.js' | relative_url | bust_file_cache }}" defer></script>
+<script src="{{ '/assets/js/pub_pi_filter.js' | relative_url | bust_file_cache }}" defer></script>
 
 <script>
   (function () {

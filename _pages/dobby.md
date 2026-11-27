@@ -3,8 +3,8 @@ layout: page
 title: DOBBY
 permalink: /dobby/
 description: ACE² Lab Intranet
-nav: true
-nav_order: 9
+nav: false
+noindex: true
 sitemap: false
 ace2_editorial: true
 ---

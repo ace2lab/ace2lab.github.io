@@ -9,6 +9,7 @@ keywords: >-
   고분자 합성 및 물성, 고급나노화학공학, 화학공학 웹 시뮬레이션, 임창용 교수 강의
 nav: true
 nav_order: 8
+og_image: /assets/mario_falling_film_bg.jpg
 ace2_editorial: true
 ---
 

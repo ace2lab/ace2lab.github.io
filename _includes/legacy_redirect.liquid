@@ -18,7 +18,7 @@
           try {
             skip = localStorage && localStorage.getItem("skipgc") === "t";
           } catch (e) {}
-          if (gcCode && !isLocal && !skip && !navigator.webdriver && navigator.sendBeacon) {
+          if (gcCode && !isLocal && !skip && !navigator.webdriver && navigator.sendBeacon && legacyFrom.indexOf("/assets/") !== 0) {
             var q =
               "?p=" +
               encodeURIComponent("/legacy-from" + legacyFrom) +
