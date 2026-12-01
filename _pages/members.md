@@ -3,7 +3,7 @@ layout: page
 title: 구성원
 permalink: /members/
 description: >-
-  경북대 에너지화학공학과 ACE² Lab 구성원 소개. 공동 연구책임자 임창용·김태욱 교수, 대학원생·학부연구생·졸업생 현황 및 대학원 진학·학부인턴 지원 안내.
+  임창용 교수(IPL 광열·MXene 센서)·김태욱 교수(배터리 전극·촉매·3D 프린팅) 공동 연구책임 — 경북대 에너지화학공학과 ACE² Lab 구성원, 대학원·학부인턴 모집.
 og_image: /assets/img/team/changyong_yim_portrait.jpg
 keywords: >-
   임창용, 임창용 교수, Changyong Yim, CY Yim, 김태욱, 김태욱 교수, Taewook Kim,
