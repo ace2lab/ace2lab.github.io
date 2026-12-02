@@ -1,27 +1,45 @@
 - id: 32
   title: 2026 MRS Fall Meeting 미국 보스턴 출장 (Yuri Gogotsi 교수 미팅)
-  alt: "2026 MRS Fall Meeting 미국 보스턴 출장 — Drexel 대학교 Yuri Gogotsi 교수와 임창용 교수 기념사진 (Inorganic Chemistry 표지논문)"
+  description: "2026 MRS Fall Meeting 미국 보스턴 출장 중 MXene 분야의 세계적 석학인 Drexel 대학교 Yuri Gogotsi 교수와 만나, 본 연구실의 microwave 기반 고결정성 MXene 합성 연구인 ACS Inorganic Chemistry 표지 논문(Front Cover)을 공유하고 학술 교류를 나눴습니다."
+  alt: "2026 MRS Fall Meeting 미국 보스턴 출장 — Drexel 대학교 Yuri Gogotsi 교수와 임창용 교수 기념사진 (microwave 기반 MXene 합성 Inorganic Chemistry 표지 논문)"
   date: 2026.12.02
   year: 2026
   cover: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/cover.jpg
   photos:
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/1.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/2.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/3.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/4.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/5.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/6.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/7.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/8.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/9.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/10.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/11.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/12.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/13.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/14.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/15.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/16.jpg
-    - assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/17.jpg
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/1.jpg
+      caption: "Drexel 대학교 Yuri Gogotsi 교수와 임창용 교수 — microwave 기반 고결정성 MXene 합성 Inorganic Chemistry 표지 논문(Front Cover) 공유"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/2.jpg
+      caption: "2026 MRS Fall Meeting 학회장(Hynes Convention Center) 인근 Boylston 거리"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/3.jpg
+      caption: "Hynes Convention Center와 연결된 Prudential Center 유리 아케이드"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/4.jpg
+      caption: "Harvard Bridge에서 바라본 Charles River와 보스턴 스카이라인"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/5.jpg
+      caption: "MIT 본관(Rogers Building, 77 Massachusetts Ave) 정문"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/6.jpg
+      caption: "Harvard 대학교 Widener Library 정면"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/7.jpg
+      caption: "Harvard Yard 캠퍼스 산책로"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/8.jpg
+      caption: "Copley Square의 Trinity Church"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/9.jpg
+      caption: "해 질 녘 Boston Common과 Parkman Bandstand"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/10.jpg
+      caption: "노을 지는 보스턴 도심 거리"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/11.jpg
+      caption: "비 갠 뒤 Cambridge · Harvard Square 거리"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/12.jpg
+      caption: "MIT 방면 Massachusetts Ave 교차로"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/13.jpg
+      caption: "보스턴 Back Bay 거리 풍경"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/14.jpg
+      caption: "Back Bay Newbury · Boylston 거리 모퉁이"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/15.jpg
+      caption: "보스턴 Back Bay 적벽돌 건축물"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/16.jpg
+      caption: "학회 일정 전 이른 아침 보스턴 도심(Back Bay)"
+    - src: assets/img/gallery/32_2026_MRS_Fall_Meeting_보스턴_출장/17.jpg
+      caption: "학회장 인근 아침 산책로와 도심 광장"
 - id: 31
   title: 한국전기화학회 2026년도 추계 총회 및 학술발표회
   alt: "한국전기화학회 2026년도 추계 총회 및 학술발표회 포스터 발표 현장 (안재빈·이동호·강명서)"

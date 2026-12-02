@@ -50,7 +50,11 @@ ace2_editorial: true
             {% if forloop.parentloop.first and forloop.first %}
               {% assign is_lcp_cover = true %}
             {% endif %}
-            <li class="ed-album" id="album-{{ a.id }}">
+            {% assign has_captions = false %}
+            {% for p in a.photos %}
+              {% if p.caption %}{% assign has_captions = true %}{% break %}{% endif %}
+            {% endfor %}
+            <li class="ed-album{% if has_captions %} ed-album--captioned{% endif %}" id="album-{{ a.id }}">
               {% if a.cover and a.cover != "" %}
                 <figure class="ed-album__cover">
                   {% if a.cover contains "assets/" %}
@@ -83,26 +87,49 @@ ace2_editorial: true
                 {{- dp[0] }}.{{ dp[1] | prepend: "0" | slice: -2, 2 }}.{{ dp[2] | prepend: "0" | slice: -2, 2 -}}
               </time>
               <div class="ed-album__title">{{ a.title | escape }}</div>
+              {% if a.description and a.description != "" %}
+                <p class="ed-album__desc">{{ a.description | escape }}</p>
+              {% endif %}
               {% if a.photos and a.photos.size > 1 %}
                 <details class="ed-album__expansion">
                   <summary class="ed-album__expansion-toggle">
                     <span data-i18n-term>사진 전체 보기 ({{ a.photos.size }}장)</span>
                     <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
                   </summary>
-                  <div class="ed-album__grid">
+                  <div class="ed-album__grid{% if has_captions %} ed-album__grid--captioned{% endif %}">
                     {% for p in a.photos %}
-                      {% assign photo_thumb = p | ace2_thumb_webp %}
-                      <figure class="ed-album__thumb">
-                        <picture class="ace2-pic">
-                          {% if photo_thumb != "" %}<source srcset="{{ photo_thumb | relative_url }}" type="image/webp">{% endif %}
-                          <img
-                            src="{{ p | relative_url }}"
-                            alt="{{ a.title | escape }} - photo {{ forloop.index }}"
-                            loading="lazy"
-                            decoding="async"
-                            data-zoomable
-                          >
-                        </picture>
+                      {% assign p_src = p.src | default: p %}
+                      {% assign p_cap = p.caption | default: "" %}
+                      {% assign photo_thumb = p_src | ace2_thumb_webp %}
+                      <figure class="ed-album__thumb{% if has_captions %} ed-album__thumb--captioned{% endif %}">
+                        {% if has_captions %}
+                          <div class="ed-album__thumb-media">
+                            <picture class="ace2-pic">
+                              {% if photo_thumb != "" %}<source srcset="{{ photo_thumb | relative_url }}" type="image/webp">{% endif %}
+                              <img
+                                src="{{ p_src | relative_url }}"
+                                alt="{% if p_cap != '' %}{{ p_cap | escape }}{% else %}{{ a.title | escape }} - photo {{ forloop.index }}{% endif %}"
+                                loading="lazy"
+                                decoding="async"
+                                data-zoomable
+                              >
+                            </picture>
+                          </div>
+                          {% if p_cap != "" %}
+                            <figcaption class="ed-album__caption">{{ p_cap | escape }}</figcaption>
+                          {% endif %}
+                        {% else %}
+                          <picture class="ace2-pic">
+                            {% if photo_thumb != "" %}<source srcset="{{ photo_thumb | relative_url }}" type="image/webp">{% endif %}
+                            <img
+                              src="{{ p_src | relative_url }}"
+                              alt="{{ a.title | escape }} - photo {{ forloop.index }}"
+                              loading="lazy"
+                              decoding="async"
+                              data-zoomable
+                            >
+                          </picture>
+                        {% endif %}
                       </figure>
                     {% endfor %}
                   </div>
