@@ -244,16 +244,25 @@ ace2_editorial: true
                     {% endif %}
                   </dl>
                   {% if a.press and a.press != "" %}
-                    <a href="{{ a.press }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
-                      <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>{{ a.press_media | default: '기사' | escape }}</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
-                    </a>
+                    <div class="ed-press-links">
+                      <a href="{{ a.press }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+                        <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>{{ a.press_media | default: '기사' | escape }}</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+                      </a>
+                      {% if a.press_extra %}
+                        {% for ex in a.press_extra %}
+                          <a href="{{ ex.url }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+                            <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ ex.media | escape }}</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+                          </a>
+                        {% endfor %}
+                      {% endif %}
+                    </div>
                   {% endif %}
                 </div>
               </li>
             {% else %}
               {% assign dp = a.date | remove: " " | split: "." %}
               {% assign url_parts = a.url | split: "/" %}
-              {% if a.media == '뉴시스' or a.media == '경북매일' %}{% assign media_tone = 'crimson' %}{% else %}{% assign media_tone = 'navy' %}{% endif %}
+              {% if a.media == '뉴시스' or a.media == '경북매일' or a.media == '매일신문' %}{% assign media_tone = 'crimson' %}{% else %}{% assign media_tone = 'navy' %}{% endif %}
               <li class="ed-press-card" data-ach-type="press">
                 <div class="ed-press-card__top">
                   <span class="ed-media ed-media--{{ media_tone }}"><i class="fa-regular fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ a.media | default: url_parts[2] | remove_first: "www." | escape }}</span></span>
@@ -262,8 +271,24 @@ ace2_editorial: true
                 <h4 class="ed-press-card__title">
                   <a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.title | escape }} <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
                 </h4>
-                {% if a.paper and a.paper != "" %}
-                  <a class="ed-pill ed-pill--paper" href="{{ a.paper }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> <span data-i18n="news.related_paper">관련 논문</span></a>
+                {% if a.extra_links or a.press_naver or a.paper %}
+                  <div class="ed-press-links">
+                    {% if a.extra_links %}
+                      {% for ex in a.extra_links %}
+                        <a href="{{ ex.url }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+                          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ ex.media | escape }}</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+                        </a>
+                      {% endfor %}
+                    {% endif %}
+                    {% if a.press_naver and a.press_naver != "" %}
+                      <a href="{{ a.press_naver }}" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="news.naver_news">네이버 뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+                      </a>
+                    {% endif %}
+                    {% if a.paper and a.paper != "" %}
+                      <a class="ed-pill ed-pill--paper" href="{{ a.paper }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> <span data-i18n="news.related_paper">관련 논문</span></a>
+                    {% endif %}
+                  </div>
                 {% endif %}
               </li>
             {% endif %}

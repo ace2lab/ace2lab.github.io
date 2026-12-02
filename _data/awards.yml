@@ -15,6 +15,14 @@
   date: 2026.11.13
   year: 2026
   img: assets/img/awards/award_2026_chemfrontier_cert.jpg
+  press: "https://www.imaeil.com/page/view/2026112514504322854"
+  press_media: "매일신문"
+  press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+에너지화학공학과+2년+연속+장관상"
+  press_extra:
+    - media: "베리타스알파"
+      url: "https://www.veritas-a.com/news/articleView.html?idxno=639248"
+    - media: "한국강사신문"
+      url: "https://www.lecturernews.com/news/articleView.html?idxno=214679"
 - type: 우수 구두 발표상
   kind: award
   title: 한국화학공학회 2026년도 가을 총회 및 국제학술대회

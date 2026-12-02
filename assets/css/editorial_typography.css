@@ -5394,6 +5394,27 @@ html[data-theme="dark"] .ed-press-card:hover {
   margin-top: var(--ed-s1);
 }
 
+.ed-press-links {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: var(--ed-s1);
+}
+
+.ed-press-links .ed-award-card__press {
+  margin-top: 0;
+}
+
+.ed-press-links .ed-pill--naver {
+  border-radius: 999px;
+  padding: 1px 10px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
 /* Press cards */
 .ed-press-card {
   flex-direction: column;

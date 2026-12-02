@@ -190,6 +190,15 @@ ace2_editorial: true
       {% include cf_field.liquid year="2026" %}
 
       <div class="ed-pillar__footer-action">
+        <a href="https://www.imaeil.com/page/view/2026112514504322854" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>매일신문 공식 언론보도 기사 전문 보기 ↗</span>
+        </a>
+        <a href="https://www.veritas-a.com/news/articleView.html?idxno=639248" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>베리타스알파 보도 보기 ↗</span>
+        </a>
+        <a href="https://www.lecturernews.com/news/articleView.html?idxno=214679" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>한국강사신문 보도 보기 ↗</span>
+        </a>
         <a href="{{ '/research/' | relative_url }}#photonic" class="ed-pillar__crosslink">
           <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span>연계 연구분야: 초고속 광열 나노공정 (Pillar 02) 보기 →</span>
         </a>
@@ -382,6 +391,17 @@ ace2_editorial: true
             <div><dt><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span class="ed-sr">Issuer</span></dt><dd data-i18n-term>산업통상부 장관</dd></div>
             <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i><span class="ed-sr">Date</span></dt><dd><time datetime="2026-11-13">2026.11.13</time></dd></div>
           </dl>
+          <div class="ed-press-links">
+            <a href="https://www.imaeil.com/page/view/2026112514504322854" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>매일신문</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.veritas-a.com/news/articleView.html?idxno=639248" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.lecturernews.com/news/articleView.html?idxno=214679" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>한국강사신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </li>
 
@@ -469,7 +489,7 @@ ace2_editorial: true
         </div>
       </li>
 
-      <!-- 2026 Ceremony Card -->
+      <!-- 2026 Press Card -->
       <li class="ed-press-card ed-press-card--media">
         <button
           type="button"
@@ -477,20 +497,20 @@ ace2_editorial: true
           data-award-zoom
           data-full="{{ '/assets/img/awards/award_2026_chemfrontier_ceremony.jpg' | relative_url }}"
           data-tier="crimson"
-          data-type="시상식 기념사진"
-          data-title="2026 한국화학공학회 Chem Frontier 산업통상부장관상 시상식 (왼쪽부터 정찬화 한국화학공학회장, 김경진·이동건·이종민 학생)"
+          data-type="시상식 언론보도"
+          data-title="2026 한국화학공학회 Chem Frontier 산업통상부장관상 시상식 (매일신문 보도)"
           data-recipient="김경진, 이종민, 이동건"
-          data-issuer="한국화학공학회"
-          data-date="2026.11.13"
+          data-issuer="매일신문"
+          data-date="2026.11.25"
           aria-haspopup="dialog"
-          aria-label="2026 Chem Frontier 산업통상부장관상 시상식 기념사진 확대 보기"
+          aria-label="2026 Chem Frontier 시상식 보도 사진 확대 보기"
         >
           {% assign aw2026_ceremony_thumb = 'assets/img/awards/award_2026_chemfrontier_ceremony.jpg' | ace2_thumb_webp %}
           <picture class="ace2-pic">
             {% if aw2026_ceremony_thumb != '' %}<source srcset="{{ aw2026_ceremony_thumb | relative_url }}" type="image/webp">{% endif %}
             <img
               src="{{ '/assets/img/awards/award_2026_chemfrontier_ceremony.jpg' | relative_url }}"
-              alt="2026 한국화학공학회 Chem Frontier 산업통상부장관상 시상식 기념사진 (왼쪽부터 정찬화 한국화학공학회장, 김경진·이동건·이종민 학생)"
+              alt="2026 한국화학공학회 Chem Frontier 산업통상부장관상 시상식 사진 (왼쪽부터 정찬화 한국화학공학회장, 김경진·이동건·이종민 학생)"
               loading="lazy"
               decoding="async"
             >
@@ -499,12 +519,23 @@ ace2_editorial: true
         </button>
         <div class="ed-press-card__content">
           <div class="ed-press-card__top">
-            <span class="ed-media ed-media--crimson"><i class="fa-solid fa-camera" aria-hidden="true"></i> <span data-i18n-term>시상식 기념사진</span></span>
-            <time class="ed-datepill" datetime="2026-11-13">2026.11.13</time>
+            <span class="ed-media ed-media--crimson"><i class="fa-regular fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>매일신문</span></span>
+            <time class="ed-datepill" datetime="2026-11-25">2026.11.25</time>
           </div>
           <h4 class="ed-press-card__title">
-            <a href="{{ '/gallery/#album-30' | relative_url }}">김경진(22학번, 4학년), 이종민(21학번, 4학년), 이동건(25학번, 2학년) 학생 “2026 한국화학공학회 Chem Frontier” 산업통상부장관상 시상식 (왼쪽부터 정찬화 회장, 김경진·이동건·이종민)</a>
+            <a href="https://www.imaeil.com/page/view/2026112514504322854" target="_blank" rel="noopener">김경진(22학번, 4학년), 이종민(21학번, 4학년), 이동건(25학번, 2학년) 학생 “2026 한국화학공학회 Chem Frontier” 에서 2년 연속 장관상 (산업통상부) 수상 <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
           </h4>
+          <div class="ed-press-links">
+            <a href="https://www.veritas-a.com/news/articleView.html?idxno=639248" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.lecturernews.com/news/articleView.html?idxno=214679" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>한국강사신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://search.naver.com/search.naver?where=news&query=경북대+에너지화학공학과+2년+연속+장관상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="news.naver_news">네이버 뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </li>
 
