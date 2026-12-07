@@ -3957,6 +3957,10 @@ html[data-theme="dark"] .fac-loc-legend__count {
   transition: transform 0.2s ease;
 }
 
+.ed-album__thumb-media--contain img {
+  object-fit: contain;
+}
+
 .ed-album__thumb-media img:hover {
   transform: scale(1.04);
 }

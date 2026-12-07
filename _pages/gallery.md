@@ -103,7 +103,7 @@ ace2_editorial: true
                       {% assign photo_thumb = p_src | ace2_thumb_webp %}
                       <figure class="ed-album__thumb{% if has_captions %} ed-album__thumb--captioned{% endif %}">
                         {% if has_captions %}
-                          <div class="ed-album__thumb-media">
+                          <div class="ed-album__thumb-media{% if p.fit == 'contain' %} ed-album__thumb-media--contain{% endif %}">
                             <picture class="ace2-pic">
                               {% if photo_thumb != "" %}<source srcset="{{ photo_thumb | relative_url }}" type="image/webp">{% endif %}
                               <img
