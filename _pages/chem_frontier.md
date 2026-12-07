@@ -51,7 +51,7 @@ ace2_editorial: true
     <a href="#overview"><span data-i18n="cf.idx_overview">대회 소개 및 3년 연속 최상위 입상 의의</span></a>
     <a href="#awards-timeline"><span data-i18n="cf.idx_timeline">연도별 수상작 (2026·2025·2024)</span><span class="ed-index__count">3</span></a>
     <a href="#prizes"><span data-i18n="cf.idx_prizes">시상 훈격·상금 및 학부연구생 연구 기회</span></a>
-    <a href="#certificates"><span data-i18n="cf.idx_certs">수상 상장 및 언론 보도</span><span class="ed-index__count">6</span></a>
+    <a href="#certificates"><span data-i18n="cf.idx_certs">수상 상장 및 언론 보도</span><span class="ed-index__count">7</span></a>
     <a href="#mentorship"><span data-i18n="cf.idx_mentorship">학부연구생 연구 교육 시스템</span></a>
   </nav>
 
@@ -176,6 +176,7 @@ ace2_editorial: true
           <p class="ed-pillar__topic-body">
             수상 훈격: 산업통상부장관상 (수여 기관: 산업통상부 장관 · 포스터 및 작품전시 부문 전국 1위)<br>
             시상 내역: 장관상 상장 및 상금 300만 원 수여 (팀당)<br>
+            장학기금 기탁: 수상 상금 중 100만 원을 (재)경북대학교발전기금 에너지화학공학과장학기금으로 지정 기탁 (2026.11.24 · 경북대학교 포토뉴스 게재)<br>
             대회 부문: 한국화학공학회 2026 Chem Frontier(켐프론티어) 화학공학 대학생 창의설계 경진대회 포스터 및 작품전시 부문 (발표: 2026.10.06 부산 BEXCO · 시상: 2026.11.13)
           </p>
         </div>
@@ -190,6 +191,9 @@ ace2_editorial: true
       {% include cf_field.liquid year="2026" %}
 
       <div class="ed-pillar__footer-action">
+        <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1338914&amp;btin.appl_no=000000&amp;btin.page=1&amp;btin.search_type=&amp;btin.search_text=&amp;popupDeco=&amp;btin.note_div=row&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-camera" aria-hidden="true"></i> <span>경북대학교 포토뉴스 (장학기금 100만 원 기탁) ↗</span>
+        </a>
         <a href="https://www.imaeil.com/page/view/2026112514504322854" target="_blank" rel="noopener" class="ed-pillar__crosslink">
           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>매일신문 공식 언론보도 기사 전문 보기 ↗</span>
         </a>
@@ -201,6 +205,9 @@ ace2_editorial: true
         </a>
         <a href="{{ '/research/' | relative_url }}#photonic" class="ed-pillar__crosslink">
           <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span>연계 연구분야: 초고속 광열 나노공정 (Pillar 02) 보기 →</span>
+        </a>
+        <a href="{{ '/gallery/' | relative_url }}#album-33" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-images" aria-hidden="true"></i> <span>학과 발전기금 전달식 갤러리 →</span>
         </a>
         <a href="{{ '/gallery/' | relative_url }}" class="ed-pillar__crosslink">
           <i class="fa-solid fa-images" aria-hidden="true"></i> <span>2026 한국화학공학회 추계학술대회 수상 현장 갤러리 →</span>
@@ -351,7 +358,7 @@ ace2_editorial: true
   <section class="ed-section" id="certificates">
     <h2 class="ed-section__title">
       <span data-i18n="cf.sec_certs">공식 수상 상장 및 언론 보도</span>
-      <span class="ed-section__count">6</span>
+      <span class="ed-section__count">7</span>
     </h2>
 
     <ul class="ed-cardgrid" role="list">
@@ -486,6 +493,50 @@ ace2_editorial: true
           <a href="https://www.newsis.com/view/NISX20241105_0002947119" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
             <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>뉴시스</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
           </a>
+        </div>
+      </li>
+
+      <!-- 2026 KNU Photo News (Scholarship Donation) Card -->
+      <li class="ed-press-card ed-press-card--media">
+        <button
+          type="button"
+          class="ed-award-card__thumb"
+          data-award-zoom
+          data-full="{{ '/assets/img/awards/award_2026_scholarship_donation.jpg' | relative_url }}"
+          data-tier="crimson"
+          data-type="포토뉴스 보도"
+          data-title="에너지화학공학과 학부생들, 장관상 상금 100만 원 학과 장학기금 기탁 (경북대학교 포토뉴스)"
+          data-recipient="김경진, 이종민, 이동건"
+          data-issuer="경북대학교 포토뉴스"
+          data-date="2026.12.04"
+          aria-haspopup="dialog"
+          aria-label="2026 학과 발전기금(장학기금) 전달식 기념촬영 확대 보기"
+        >
+          {% assign aw2026_donation_thumb = 'assets/img/awards/award_2026_scholarship_donation.jpg' | ace2_thumb_webp %}
+          <picture class="ace2-pic">
+            {% if aw2026_donation_thumb != '' %}<source srcset="{{ aw2026_donation_thumb | relative_url }}" type="image/webp">{% endif %}
+            <img
+              src="{{ '/assets/img/awards/award_2026_scholarship_donation.jpg' | relative_url }}"
+              alt="학과 발전기금(장학기금) 전달식 기념촬영 (왼쪽부터 김경진·이종민·이동건 학생, 김태욱 학과장)"
+              loading="lazy"
+              decoding="async"
+            >
+          </picture>
+          <span class="ed-award-card__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        </button>
+        <div class="ed-press-card__content">
+          <div class="ed-press-card__top">
+            <span class="ed-media ed-media--crimson"><i class="fa-regular fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북대학교 포토뉴스</span></span>
+            <time class="ed-datepill" datetime="2026-12-04">2026.12.04</time>
+          </div>
+          <h4 class="ed-press-card__title">
+            <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1338914&amp;btin.appl_no=000000&amp;btin.page=1&amp;btin.search_type=&amp;btin.search_text=&amp;popupDeco=&amp;btin.note_div=row&amp;menu_idx=214" target="_blank" rel="noopener">에너지화학공학과 학부생들, 장관상 상금 100만 원 학과 장학기금 기탁 — ‘38光땡’ 팀(김경진·이종민·이동건) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
+          </h4>
+          <div class="ed-press-links">
+            <a href="{{ '/gallery/' | relative_url }}#album-33" class="ed-pill ed-pill--paper">
+              <i class="fa-solid fa-images" aria-hidden="true"></i> <span data-i18n="news.related_gallery">관련 갤러리</span>
+            </a>
+          </div>
         </div>
       </li>
 
@@ -652,7 +703,7 @@ ace2_editorial: true
           </div>
           <h3 class="course-card__title">Chem Frontier(켐프론티어) 경진대회 및 학회 발표</h3>
           <p class="course-card__desc">
-            임창용 교수·김태욱 교수와 대학원생 선배 멘토링 아래 실험 설계, 데이터 정량 해석, 그래픽 초록 제작 및 발표 훈련을 거쳐 한국화학공학회 Chem Frontier(켐프론티어) 창의설계 경진대회 및 정기 학술대회에서 전국 최상위 수준의 성과를 창출합니다.
+            임창용 교수·김태욱 교수와 대학원생 선배 멘토링 아래 실험 설계, 데이터 정량 해석, 그래픽 초록 제작 및 발표 훈련을 거쳐 한국화학공학회 Chem Frontier(켐프론티어) 창의설계 경진대회 및 정기 학술대회에서 전국 최상위 수준의 성과를 창출합니다. 특히 2026년 수상팀이 장관상 상금 중 100만 원을 학과 후배들을 위한 장학기금으로 환원하는 등, 연구 성과를 학과 구성원과 나누는 선순환 문화를 이어가고 있습니다.
           </p>
         </div>
         <div class="course-card__footer">

@@ -1219,6 +1219,15 @@ html[data-theme="dark"] .news-highlight-badge {
   background: rgba(251, 191, 36, 0.12);
   color: #fde68a;
 }
+.news-highlight-badge a {
+  color: inherit;
+  text-decoration: none;
+}
+.news-highlight-badge a:hover,
+.news-highlight-badge a:focus-visible {
+  color: inherit;
+  text-decoration: underline;
+}
 .news-degree {
   color: #475569;
   font-size: var(--fs-label);

@@ -262,16 +262,46 @@ ace2_editorial: true
             {% else %}
               {% assign dp = a.date | remove: " " | split: "." %}
               {% assign url_parts = a.url | split: "/" %}
-              {% if a.media == '뉴시스' or a.media == '경북매일' or a.media == '매일신문' %}{% assign media_tone = 'crimson' %}{% else %}{% assign media_tone = 'navy' %}{% endif %}
-              <li class="ed-press-card" data-ach-type="press">
+              {% capture press_date %}{{ dp[0] }}.{{ dp[1] | prepend: "0" | slice: -2, 2 }}.{{ dp[2] | prepend: "0" | slice: -2, 2 }}{% endcapture %}
+              {% if a.media == '뉴시스' or a.media == '경북매일' or a.media == '매일신문' or a.media == '경북대학교 포토뉴스' %}{% assign media_tone = 'crimson' %}{% else %}{% assign media_tone = 'navy' %}{% endif %}
+              <li class="ed-press-card{% if a.img and a.img != '' %} ed-press-card--media{% endif %}" data-ach-type="press">
+                {% if a.img and a.img != "" %}
+                  <button
+                    type="button"
+                    class="ed-award-card__thumb"
+                    data-award-zoom
+                    data-full="{{ a.img | relative_url }}"
+                    data-tier="{{ media_tone }}"
+                    data-type="{{ a.img_type | default: '시상식 언론보도' | escape }}"
+                    data-title="{{ a.img_title | default: a.title | escape }}"
+                    data-recipient="{{ a.img_recipient | default: '' | escape }}"
+                    data-issuer="{{ a.media | default: url_parts[2] | remove_first: 'www.' | escape }}"
+                    data-date="{{ press_date }}"
+                    aria-haspopup="dialog"
+                    aria-label="{{ a.img_title | default: a.title | escape }} - view photo"
+                  >
+                    {% assign press_thumb = a.img | ace2_thumb_webp %}
+                    <picture class="ace2-pic">
+                      {% if press_thumb != "" %}<source srcset="{{ press_thumb | relative_url }}" type="image/webp">{% endif %}
+                      <img
+                        src="{{ a.img | relative_url }}"
+                        alt="{{ a.img_alt | default: a.title | escape }}"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </picture>
+                    <span class="ed-award-card__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                  </button>
+                  <div class="ed-press-card__content">
+                {% endif %}
                 <div class="ed-press-card__top">
                   <span class="ed-media ed-media--{{ media_tone }}"><i class="fa-regular fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ a.media | default: url_parts[2] | remove_first: "www." | escape }}</span></span>
-                  <time class="ed-datepill" datetime="{{ dp[0] }}-{{ dp[1] | prepend: '0' | slice: -2, 2 }}-{{ dp[2] | prepend: '0' | slice: -2, 2 }}">{{ dp[0] }}.{{ dp[1] | prepend: "0" | slice: -2, 2 }}.{{ dp[2] | prepend: "0" | slice: -2, 2 }}</time>
+                  <time class="ed-datepill" datetime="{{ press_date | replace: '.', '-' }}">{{ press_date }}</time>
                 </div>
                 <h4 class="ed-press-card__title">
                   <a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.title | escape }} <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
                 </h4>
-                {% if a.extra_links or a.press_naver or a.paper %}
+                {% if a.extra_links or a.press_naver or a.paper or a.gallery %}
                   <div class="ed-press-links">
                     {% if a.extra_links %}
                       {% for ex in a.extra_links %}
@@ -288,6 +318,12 @@ ace2_editorial: true
                     {% if a.paper and a.paper != "" %}
                       <a class="ed-pill ed-pill--paper" href="{{ a.paper }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> <span data-i18n="news.related_paper">관련 논문</span></a>
                     {% endif %}
+                    {% if a.gallery and a.gallery != "" %}
+                      <a class="ed-pill ed-pill--paper" href="{{ a.gallery | relative_url }}"><i class="fa-solid fa-images" aria-hidden="true"></i> <span data-i18n="news.related_gallery">관련 갤러리</span></a>
+                    {% endif %}
+                  </div>
+                {% endif %}
+                {% if a.img and a.img != "" %}
                   </div>
                 {% endif %}
               </li>

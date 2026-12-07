@@ -2,10 +2,10 @@
 layout: page
 title: 갤러리
 description: >-
-  2026 MRS Fall Meeting 보스턴 출장, Chem Frontier(켐프론티어) 산업통상부장관상 시상식, 한국화학공학회·한국전기화학회 학술대회, 석사 디펜스 등 2021-2026 연구실 활동 32개 앨범(사진 137장) — 경북대학교 에너지화학공학과 ACE² Lab.
+  2026 MRS Fall Meeting 보스턴 출장, 학과 발전기금(장학기금) 전달식, Chem Frontier(켐프론티어) 산업통상부장관상 시상식, 한국화학공학회·한국전기화학회 학술대회, 석사 디펜스 등 2021-2026 연구실 활동 33개 앨범(사진 139장) — 경북대학교 에너지화학공학과 ACE² Lab.
 keywords: >-
   경북대학교 에너지화학공학과 갤러리, 경북대 에너지화학공학과 연구실 사진, 경북대 화학공학 연구실 일상, ACE² Lab 갤러리,
-  2026 MRS Fall Meeting, 보스턴 학술대회, Yuri Gogotsi, MXene,
+  2026 MRS Fall Meeting, 보스턴 학술대회, Yuri Gogotsi, MXene, 학과 발전기금 전달식, 장학기금 기탁,
   Chem Frontier 시상식, 켐프론티어 장관상 시상식, 산업통상부장관상 시상식, 한국화학공학회 학술대회 발표, 한국전기화학회 학술대회, 한국공업화학회 학술대회,
   석사학위 디펜스, 대학원 연구실 세미나, 상주캠퍼스 7호관, 임창용 교수, 김태욱 교수
 og_image: /assets/img/awards/award_2026_chemfrontier_ceremony.jpg
