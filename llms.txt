@@ -4,7 +4,7 @@ sitemap: false
 ---
 # ACE² Lab (Advanced Chemical & Energy Engineering Laboratory | 차세대 화학 및 에너지 공학 연구실)
 
-Last updated: 2026-11
+Last updated: 2026-12
 
 > ACE² Lab is an interdisciplinary chemical and energy engineering research laboratory in the Department of Energy Chemical Engineering, College of Science and Technology, Kyungpook National University (경북대학교 과학기술대학 에너지화학공학과), co-directed by Associate Professors Changyong Yim (임창용 교수) and Taewook Kim (김태욱 교수). Located in Building 7 on the Sangju Campus, the laboratory pioneers ultrafast Intense Pulsed Light (IPL) photothermal nanomanufacturing, atomically thin 2D nanomaterials (MXene, MOFs, laser-induced graphene), next-generation electrochemical energy storage (hybrid supercapacitors, Li-ion battery anodes), environmental De-NOx SCR catalysis, and machine-learning-coupled flexible bio/gas sensors (E-nose).
 
@@ -50,7 +50,7 @@ Last updated: 2026-11
 - [Pillar 02 — Ultrafast Photonic Nanomanufacturing (초고속 펄스광 IPL 광열 나노공정)](https://ace2.knu.ac.kr/research/#photonic): Millisecond xenon flash lamp annealing (Intense Pulsed Light, IPL) for room-temperature sintering of oxidation-resistant Cu-Ag electrodes, VO2 phase-transition thermochromic films, colloidal quantum dot surface trap healing, and flashlight/laser-induced graphene (FIG/LIG).
 - [Pillar 03 — Flexible Sensors & Bio-Environmental Devices (유연 센서 및 생체·환경 모니터링 소자)](https://ace2.knu.ac.kr/research/#sensors): Multi-layered MXene/mulberry-paper (Hanji) flexible tactile sensors for real-time CPR feedback, LIG respiration humidity sensors, machine-learning-assisted nanostructured electronic nose (E-nose) arrays for exhaled NO/NO2/NH3 breath diagnosis, and MOF-functionalized QCM/microcantilever resonators.
 
-## Key Honors & Achievements (Updated through 2026-11)
+## Key Honors & Achievements (Updated through 2026-12)
 
 - [KIChE Chem Frontier National 1st Place (한국화학공학회 창의설계 경진대회 2년 연속 전국 1위)](https://ace2.knu.ac.kr/chem-frontier/): Two consecutive Minister of Trade, Industry and Energy Awards (산업통상부장관상, 2025 & 2026) and three consecutive top national honors including the 2024 Grand Prize (대상).
 - 2026 Academic & Fellowship Honors: GMXC2026 Best Poster Award (Jaebeen Ahn, Nov 2026); MSIT Ph.D. Excellence Fellowship in Science & Engineering (Jaeho Lee, Aug 2026); KIChE 2026 Fall Meeting Best Oral Presentation Award (Dawin Kim, Oct 2026) & Best Poster Award (Myeongseo Kang, Oct 2026); KNU 2025 Cheomseongin Graduate Paper Competition Excellence Award (Huijin Lee, Jan 2026).

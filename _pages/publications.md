@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: 연구성과
 description: >-
-  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수) 연구성과. 국제 SCI 논문 83편(Small·Inorg. Chem. 표지논문), 특허 13건, 학술발표 28건.
+  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수) 연구성과. 국제 SCI 논문 83편(Small·Inorg. Chem. 표지논문), 특허 14건, 학술발표 28건.
 og_image: /assets/img/covers/small_2026_vol22_issue46.jpg
 keywords: >-
   경북대학교 에너지화학공학과 논문, 경북대 에너지화학공학과 연구실, 경북대 화학공학과 논문, 경북대 화학공학 연구실, 경북대 에너지공학부, 임창용 교수 논문, 김태욱 교수 논문,
