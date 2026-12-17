@@ -1,3 +1,12 @@
+- type: 기후에너지환경부장관상
+  kind: award
+  title: 제13기 생태관광 영리더스클럽 (최우수상)
+  recipient: 김경진
+  issuer: 기후에너지환경부 장관
+  date: 2026.12.05
+  year: 2026
+  img: assets/img/awards/award_2026_gyeongjin_kim_mcee.jpg
+  img_pos: "center top"
 - type: 우수 포스터 발표상
   kind: award
   title: GMXC2026 (Global MXENE and 2D Materials Conference 2026)

@@ -2763,6 +2763,11 @@ terms:
     en: "Best Poster Presentation Award"
     ja: "優秀ポスター発表賞"
     zh: "优秀海报展示奖"
+  "기후에너지환경부장관상":
+    ko: "기후에너지환경부장관상"
+    en: "Minister's Award (MCEE)"
+    ja: "気候エネルギー環境部長官賞"
+    zh: "气候能源环境部长官奖"
   "산업통상부장관상":
     ko: "산업통상부장관상"
     en: "Minister's Award (MOTIE)"
@@ -2815,6 +2820,11 @@ terms:
     en: "Photo News Coverage"
     ja: "フォトニュース報道"
     zh: "图片新闻报道"
+  "기후에너지환경부 장관":
+    ko: "기후에너지환경부 장관"
+    en: "Minister of Climate, Energy and Environment (MCEE)"
+    ja: "気候エネルギー環境部長官"
+    zh: "气候能源环境部长官"
   "산업통상부 장관":
     ko: "산업통상부 장관"
     en: "Minister of Trade, Industry and Energy (MOTIE)"
