@@ -1,3 +1,11 @@
+- id: 34
+  title: 2026 연구실 연말 회식
+  alt: "2026 ACE² Lab 연구실 연말 회식 단체사진"
+  date: 2026.12.17
+  year: 2026
+  cover: assets/img/gallery/34_2026_연구실_연말_회식/cover.jpg
+  photos:
+    - assets/img/gallery/34_2026_연구실_연말_회식/1.jpg
 - id: 32
   title: 2026 MRS Fall Meeting 미국 보스턴 출장 (Yuri Gogotsi 교수 미팅)
   description: "2026 MRS Fall Meeting 미국 보스턴 출장 중 MXene 분야의 세계적 석학인 Drexel 대학교 Yuri Gogotsi 교수와 만나, 본 연구실의 microwave 기반 고결정성 MXene 합성 연구인 ACS Inorganic Chemistry 표지 논문(Front Cover)을 공유하고 학술 교류를 나눴습니다."
