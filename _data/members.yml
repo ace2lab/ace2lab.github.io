@@ -90,6 +90,7 @@
     - Ceramic Additive Manufacturing
   links:
     email: taewook@knu.ac.kr
+    orcid: https://orcid.org/0000-0001-7644-0086
   bio:
     POSTECH (포스텍, 포항공과대학교) 화학공학과에서 학사 및 박사학위를 취득하고, 동 대학 박사후연구원, 삼성전자 DS(Device Solution)부문 CTO 반도체연구소 Staff Engineer(차세대
     메모리 공정), 한국생산기술연구원(KITECH) 울산본부 선임연구원을 거쳐 경북대학교 에너지화학공학과 부교수로 재직 중입니다. 차세대 배터리·슈퍼커패시터
@@ -483,6 +484,7 @@
   links:
     email: mikybuzz@knu.ac.kr
     gmail: leejh199@gmail.com
+    orcid: https://orcid.org/0009-0009-7667-4371
 - id: huijin-lee-res
   group: ms
   order: 2
@@ -505,6 +507,7 @@
   links:
     email: gmlwls8262@knu.ac.kr
     gmail: hij20010302@gmail.com
+    orcid: https://orcid.org/0009-0008-2828-4507
 - id: dongho-lee
   group: phd
   order: 3
@@ -526,6 +529,7 @@
   links:
     email: ehdgh614@knu.ac.kr
     gmail: ehdgh61485@gmail.com
+    orcid: https://orcid.org/0009-0001-3628-3116
 - id: dawin-kim
   group: ms
   order: 4
@@ -548,6 +552,7 @@
   links:
     email: dawin2660@knu.ac.kr
     gmail: windagim@gmail.com
+    orcid: https://orcid.org/0009-0009-3690-1939
 - id: jaebin-an
   group: ms
   order: 5
@@ -572,6 +577,7 @@
   links:
     email: coco24245@knu.ac.kr
     gmail: coco24245@gmail.com
+    orcid: https://orcid.org/0009-0005-3536-858X
 - id: myeongseo-kang
   group: ms
   order: 6
@@ -594,6 +600,7 @@
   links:
     email: audtj707@knu.ac.kr
     gmail: koewq707@gmail.com
+    orcid: https://orcid.org/0009-0005-2001-2812
 - id: gunwoo-we
   group: phd
   order: 7
@@ -603,7 +610,7 @@
   role_ko: 석박통합과정
   stat_role: 석사과정
   role_en: Integrated M.S.-Ph.D. Student
-  email: ""
+  email: wegunwoo@knu.ac.kr
   photo: assets/img/team/gunwoo_we.jpg
   degree_program: 석박통합과정 (2027.03 – 현재)
   affiliation: "KNU 에너지화학공학과 석박통합과정"
@@ -612,7 +619,9 @@
   research_field: "나노복합소재 가스 센서 및 광열 나노공정"
   office: TBD
   links:
+    email: wegunwoo@knu.ac.kr
     gmail: wegunwoo@gmail.com
+    orcid: https://orcid.org/0009-0006-4858-1854
 - id: wooyoung-kim
   group: ms
   order: 8
@@ -646,6 +655,7 @@
   links:
     email: ben4709@knu.ac.kr
     gmail: ben470971@gmail.com
+    orcid: https://orcid.org/0009-0006-1394-9559
 - id: jongmin-lee
   group: ug
   order: 2
@@ -663,6 +673,7 @@
   links:
     email: ljm020324@knu.ac.kr
     gmail: ljm0202324@gmail.com
+    orcid: https://orcid.org/0009-0004-3314-6580
 - id: gyeongjin-kim
   group: ug
   order: 3
@@ -681,6 +692,7 @@
   links:
     email: ambrio16@knu.ac.kr
     gmail: gyeongjingim8@gmail.com
+    orcid: https://orcid.org/0009-0001-5798-7825
 - id: donggeon-lee
   group: ug
   order: 4
@@ -698,6 +710,7 @@
   links:
     email: 2025009732@knu.ac.kr
     gmail: ehdrjs4417@gmail.com
+    orcid: https://orcid.org/0009-0001-5317-9310
 - id: jaeho-lee-alumni
   group: alumni
   order: 1
