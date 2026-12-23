@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: 연구성과
 description: >-
-  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수) 연구성과. 국제 SCI 논문 83편(Small·Inorg. Chem. 표지논문), 특허 14건, 학술발표 28건.
+  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수) 연구성과. 국제 SCI 논문 84편(JAC·Small·Inorg. Chem.), 특허 14건, 학술발표 28건.
 og_image: /assets/img/covers/small_2026_vol22_issue46.jpg
 keywords: >-
   경북대학교 에너지화학공학과 논문, 경북대 에너지화학공학과 연구실, 경북대 화학공학과 논문, 경북대 화학공학 연구실, 경북대 에너지공학부, 임창용 교수 논문, 김태욱 교수 논문,
@@ -18,7 +18,7 @@ ace2_editorial: true
 {% capture intl_count %}{% bibliography_count %}{% endcapture %}
 {% assign intl_count = intl_count | strip | plus: 0 %}
 {% if intl_count == 0 %}
-{% assign intl_count = 83 %}
+{% assign intl_count = 84 %}
 {% endif %}
 {% assign total_count = intl_count | plus: site.data.domestic.size | plus: site.data.patents.size | plus: site.data.talks.size %}
 
@@ -79,9 +79,9 @@ ace2_editorial: true
             <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiAll" value="all" autocomplete="off" checked>
             <label class="pub-pi-filter__pill" for="pubPiAll"><span data-i18n="publications.filter_all">전체</span> <span class="pub-pi-filter__count" data-pi-count="all">{{ intl_count }}</span></label>
             <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiYim" value="yim" autocomplete="off">
-            <label class="pub-pi-filter__pill" for="pubPiYim"><span class="pub-pi-filter__honorific">Prof. </span>Changyong Yim <span class="pub-pi-filter__count" data-pi-count="yim">57</span></label>
+            <label class="pub-pi-filter__pill" for="pubPiYim"><span class="pub-pi-filter__honorific">Prof. </span>Changyong Yim <span class="pub-pi-filter__count" data-pi-count="yim">58</span></label>
             <input type="radio" class="pub-pi-filter__input" name="pub-pi" id="pubPiKim" value="kim" autocomplete="off">
-            <label class="pub-pi-filter__pill" for="pubPiKim"><span class="pub-pi-filter__honorific">Prof. </span>Taewook Kim <span class="pub-pi-filter__count" data-pi-count="kim">32</span></label>
+            <label class="pub-pi-filter__pill" for="pubPiKim"><span class="pub-pi-filter__honorific">Prof. </span>Taewook Kim <span class="pub-pi-filter__count" data-pi-count="kim">33</span></label>
           </div>
         </fieldset>
         <p class="pub-pi-filter__status" id="pubPiStatus" role="status" aria-live="polite"></p>
@@ -89,7 +89,7 @@ ace2_editorial: true
           <div class="pub-year-jump__inner">
             <span class="pub-year-jump__title"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i> <span data-i18n="publications.year_label">연도</span></span>
             <div class="pub-year-jump__chips" id="pubYearChips">
-              <a href="#y2026" class="pub-year-chip" data-year="2026">2026<span class="pub-year-chip__count">6</span></a>
+              <a href="#y2026" class="pub-year-chip" data-year="2026">2026<span class="pub-year-chip__count">7</span></a>
               <a href="#y2025" class="pub-year-chip" data-year="2025">2025<span class="pub-year-chip__count">2</span></a>
               <a href="#y2024" class="pub-year-chip" data-year="2024">2024<span class="pub-year-chip__count">8</span></a>
               <a href="#y2023" class="pub-year-chip" data-year="2023">2023<span class="pub-year-chip__count">8</span></a>

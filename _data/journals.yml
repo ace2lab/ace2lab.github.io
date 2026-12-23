@@ -277,6 +277,17 @@ Japanese Journal of Applied Physics:
   category: Physics, Applied (Top 75.7%)
   badge_label: JCR Top 75.7% · IF 1.7
   badge_class: pub-badge--jcr
+Journal of Advanced Ceramics:
+  abbr: J. Adv. Ceram.
+  if: 14.0
+  jcr_year: 2025
+  best_category: Materials Science, Ceramics
+  rank: 1/34
+  top_pct: 1.5
+  quartile: Q1
+  category: Materials Science, Ceramics (Top 1.5%)
+  badge_label: JCR Top 1.5% · IF 14.0
+  badge_class: pub-badge--jcr-top3
 Journal of Alloys and Compounds:
   abbr: J. Alloys Compd.
   if: 6.7

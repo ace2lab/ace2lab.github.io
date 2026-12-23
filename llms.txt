@@ -10,7 +10,7 @@ Last updated: 2026-12
 
 {% capture intl_cnt %}{% bibliography_count %}{% endcapture %}
 {% assign intl_cnt_num = intl_cnt | strip | plus: 0 %}
-{% if intl_cnt_num == 0 %}{% assign intl_cnt_num = 83 %}{% endif %}
+{% if intl_cnt_num == 0 %}{% assign intl_cnt_num = 84 %}{% endif %}
 {% assign phd_members = site.data.members | where: 'group', 'phd' %}
 {% assign ms_members = site.data.members | where: 'group', 'ms' %}
 {% assign ug_members = site.data.members | where: 'group', 'ug' %}
