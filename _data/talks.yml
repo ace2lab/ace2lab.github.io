@@ -3,7 +3,7 @@
 # "members" lists students credited in /members/ (only the actual presenter for regular talks; all participating students for Chem Frontier competitions; [] for PI talks).
 # "host" optionally attributes the inviting professor/researcher for university/institute invited seminars.
 
-- no: 59
+- no: 60
   year: 2026
   type: "Poster"
   title: "Directional Ion Highways and Amorphous TiO₂ Surface Modification for Fast-Charging MXene Supercapacitors"
@@ -14,7 +14,7 @@
   date: "2026.11.19"
   location: "제주 ICC"
 
-- no: 58
+- no: 59
   year: 2026
   type: "Poster"
   title: "Print-and-Flash: Maskless Photothermal Patterning of Porous Graphene Electrodes on Polyimide for Planar Supercapacitors"
@@ -25,7 +25,7 @@
   date: "2026.11.19"
   location: "제주 ICC"
 
-- no: 57
+- no: 58
   year: 2026
   type: "Poster"
   title: "Intense Pulsed Light-Driven Phase Conversion of Electrodeposited Co₃O₄ Nanoflakes on 3D Nickel Foam for Binder-Free Supercapacitors"
@@ -36,7 +36,7 @@
   date: "2026.11.19"
   location: "제주 ICC"
 
-- no: 56
+- no: 57
   year: 2026
   type: "Poster"
   award: "우수 포스터 발표상"
@@ -48,7 +48,7 @@
   date: "2026.11.13"
   location: "수원 성균관대학교"
 
-- no: 55
+- no: 56
   year: 2026
   type: "Oral"
   title: "Ultrafast Photothermal Synthesis of Co₃O₄ Nanoparticles on Carbon Nanofibers for Supercapacitor Electrodes"
@@ -59,7 +59,7 @@
   date: "2026.10.08"
   location: "부산 BEXCO"
 
-- no: 54
+- no: 55
   year: 2026
   type: "Oral"
   award: "우수 구두 발표상"
@@ -71,7 +71,7 @@
   date: "2026.10.08"
   location: "부산 BEXCO"
 
-- no: 53
+- no: 54
   year: 2026
   type: "Poster"
   award: "우수 포스터 발표상"
@@ -83,7 +83,7 @@
   date: "2026.10.08"
   location: "부산 BEXCO"
 
-- no: 52
+- no: 53
   year: 2026
   type: "Poster"
   award: "산업통상부장관상"
@@ -97,7 +97,7 @@
   date: "2026.10.06"
   location: "부산 BEXCO"
 
-- no: 51
+- no: 52
   year: 2026
   type: "Oral"
   title: "Topochemical Conversion of Ti₃AlC₂ to Ti₃C₂Tₓ MXene via Kinetically Accelerated Microwave Etching and Targeted Byproduct Purification"
@@ -108,7 +108,7 @@
   date: "2026.10.06"
   location: "부산 BEXCO"
 
-- no: 50
+- no: 51
   year: 2026
   type: "Oral"
   title: "Synergistic Structural and Chemical Design of Vertically Aligned MXenes for Enhanced Pseudocapacitance"
@@ -119,7 +119,7 @@
   date: "2026.10.06"
   location: "부산 BEXCO"
 
-- no: 49
+- no: 50
   year: 2026
   type: "Invited"
   title: "Intense Pulsed Light-Driven Ultrafast Materials Synthesis: From the Fundamentals of Photothermal Reactions to Chemical Sensor Platforms"
@@ -129,7 +129,7 @@
   date: "2026.06.10"
   location: "부산 그랜드 조선 부산"
 
-- no: 48
+- no: 49
   year: 2026
   type: "Oral"
   title: "Intense Pulsed Light-Assisted Fabrication of Cobalt Oxides on Porous Carbon Nanofibers for Supercapacitor Electrodes"
@@ -140,7 +140,7 @@
   date: "2026.04.24"
   location: "제주 ICC"
 
-- no: 47
+- no: 48
   year: 2026
   type: "Oral"
   title: "Thermal Annealing-Induced Surface Modification of Vertically Aligned MXene/TiO₂ Hybrid Films for High-Performance Supercapacitors"
@@ -151,7 +151,7 @@
   date: "2026.04.24"
   location: "제주 ICC"
 
-- no: 46
+- no: 47
   year: 2026
   type: "Oral"
   title: "Ultrafast Synthesis of Monoclinic Vanadium Dioxide VO₂(M) via Intense Pulsed Light Sintering"
@@ -162,7 +162,7 @@
   date: "2026.04.23"
   location: "제주 ICC"
 
-- no: 45
+- no: 46
   year: 2025
   type: "Oral"
   title: "Fabrication of TiO₂/MXene Composite Photocatalysts via Intense Pulsed Light Processing for Organic Pollutant Removal"
@@ -173,7 +173,7 @@
   date: "2025.10.18"
   location: "제주 ICC"
 
-- no: 44
+- no: 45
   year: 2025
   type: "Oral"
   title: "Flashlight-Assisted Fabrication of Cobalt Oxide-Decorated Porous Carbon Nanofibers for Supercapacitor Electrodes"
@@ -184,7 +184,7 @@
   date: "2025.10.18"
   location: "제주 ICC"
 
-- no: 43
+- no: 44
   year: 2025
   type: "Oral"
   title: "Freeze-Dried Vertically Aligned MXene Films with Improved Stability under High Scan Rates for Supercapacitor Applications"
@@ -195,7 +195,7 @@
   date: "2025.10.17"
   location: "제주 ICC"
 
-- no: 42
+- no: 43
   year: 2025
   type: "Oral"
   title: "Printed Toner-Assisted Flash-Induced Graphene (FIG) Patterning for Micro-Supercapacitor Electrodes"
@@ -206,7 +206,7 @@
   date: "2025.10.17"
   location: "제주 ICC"
 
-- no: 41
+- no: 42
   year: 2025
   type: "Oral"
   title: "초고속 Intensive Pulsed Light 공정을 이용한 V₂O₅ 기반 VO₂ 합성과 선택적 B→M 상전이"
@@ -217,7 +217,7 @@
   date: "2025.10.17"
   location: "제주 ICC"
 
-- no: 40
+- no: 41
   year: 2025
   type: "Invited"
   title: "생성형 AI, 화학공학자를 만나다: 연구와 발표의 새로운 파트너"
@@ -227,7 +227,7 @@
   date: "2025.10.15"
   location: "제주 ICC"
 
-- no: 39
+- no: 40
   year: 2025
   type: "Poster"
   award: "산업통상부장관상"
@@ -241,7 +241,7 @@
   date: "2025.09.26"
   location: "수원 컨벤션센터"
 
-- no: 38
+- no: 39
   year: 2025
   type: "Invited"
   title: "Intensive Pulsed Light (IPL) for Energy Material Processing"
@@ -252,7 +252,7 @@
   date: "2025.09.01"
   location: "대전"
 
-- no: 37
+- no: 38
   year: 2025
   type: "Invited"
   title: "생성형 AI, 화학공학자를 만나다: 연구와 발표의 새로운 파트너"
@@ -262,7 +262,7 @@
   date: "2025.08.21"
   location: "포항 POSTECH"
 
-- no: 36
+- no: 37
   year: 2025
   type: "Invited"
   title: "나노입자 응용: 센서-에너지 분야 기초 및 심화"
@@ -272,7 +272,7 @@
   date: "2025.04.23"
   location: "대구 EXCO"
 
-- no: 35
+- no: 36
   year: 2025
   type: "Invited"
   title: "From Spark to Structure: Processing Nanomaterials with High-Intensity Pulsed Light"
@@ -283,7 +283,7 @@
   date: "2025.04.17"
   location: "서울"
 
-- no: 34
+- no: 35
   year: 2025
   type: "Invited"
   title: "Flashlight-Driven Chemical Reactions for Sensor & Energy Applications"
@@ -293,7 +293,7 @@
   date: "2025.04.02"
   location: "서울 한국과학기술회관"
 
-- no: 33
+- no: 34
   year: 2025
   type: "Invited"
   title: "플래시라이트를 이용한 에너지 및 센서 응용 소재 연구"
@@ -303,7 +303,7 @@
   date: "2025.03.27"
   location: "제주 ICC"
 
-- no: 32
+- no: 33
   year: 2025
   type: "Poster"
   title: "Development of Porous TiO₂/MXene Composite Gas Sensors Using Flashlight"
@@ -314,7 +314,7 @@
   date: "2025.03.26"
   location: "제주 ICC"
 
-- no: 31
+- no: 32
   year: 2025
   type: "Poster"
   title: "Porous MXene/Carbon-based Nanofiber as Supercapacitor Electrode via Electrospinning"
@@ -325,7 +325,7 @@
   date: "2025.03.26"
   location: "제주 ICC"
 
-- no: 30
+- no: 31
   year: 2025
   type: "Invited"
   title: "Intensive Pulsed Light (IPL) for Material Processing"
@@ -335,7 +335,7 @@
   date: "2025.02.26"
   location: "서울 숙명여자대학교"
 
-- no: 29
+- no: 30
   year: 2025
   type: "Invited"
   title: "Intensive Pulsed Light (IPL) for Energy Material Processing"
@@ -346,7 +346,7 @@
   date: "2025.02.24"
   location: "창원"
 
-- no: 28
+- no: 29
   year: 2024
   type: "Poster"
   title: "Optimized Synthesis of Vanadium-Based MXene for Electrochemical Application"
@@ -357,7 +357,7 @@
   date: "2024.10.18"
   location: "부산 BEXCO"
 
-- no: 27
+- no: 28
   year: 2024
   type: "Poster"
   title: "Porous MXene/Carbon-based Nanofiber as Supercapacitor Electrode via Electrospinning"
@@ -368,7 +368,7 @@
   date: "2024.10.18"
   location: "부산 BEXCO"
 
-- no: 26
+- no: 27
   year: 2024
   type: "Poster"
   award: "대상 (롯데케미칼 대표이사상)"
@@ -382,7 +382,7 @@
   date: "2024.10.16"
   location: "부산 BEXCO"
 
-- no: 25
+- no: 26
   year: 2024
   type: "Invited"
   title: "Introduction to Intensive Pulsed Light (IPL) for Material Engineering"
@@ -393,7 +393,7 @@
   date: "2024.09.12"
   location: "서울"
 
-- no: 24
+- no: 25
   year: 2024
   type: "Invited"
   title: "Flashlight-based Material Processing & Synthesis"
@@ -404,7 +404,7 @@
   date: "2024.08.08"
   location: "울산"
 
-- no: 23
+- no: 24
   year: 2024
   type: "Invited"
   title: "Intensive Pulsed Light (IPL) for Energy Storage Device"
@@ -415,7 +415,7 @@
   date: "2024.08.01"
   location: "서울"
 
-- no: 22
+- no: 23
   year: 2024
   type: "Invited"
   title: "플래시라이트를 이용한 나노물질합성 연구와 특허 동향"
@@ -426,7 +426,7 @@
   date: "2024.07.11"
   location: "안성"
 
-- no: 21
+- no: 22
   year: 2024
   type: "Invited"
   title: "Flashlight for Material Processing and Its Applications"
@@ -436,7 +436,7 @@
   date: "2024.06.24"
   location: "전주 전북대학교"
 
-- no: 20
+- no: 21
   year: 2024
   type: "Poster"
   title: "Synthesis and Optimization of Vanadium-Based MXene via MILD Etching Method"
@@ -447,7 +447,7 @@
   date: "2024.04.26"
   location: "제주 ICC"
 
-- no: 19
+- no: 20
   year: 2024
   type: "Poster"
   title: "Development of high-performance flexible supercapacitor electrodes using Intense Pulsed Light (IPL) rapid carbonization method on MXene/PAN hybrid nanofiber mats"
@@ -458,7 +458,7 @@
   date: "2024.04.26"
   location: "제주 ICC"
 
-- no: 18
+- no: 19
   year: 2024
   type: "Invited"
   title: "Flashlight Technique for Energy Storage Materials"
@@ -469,7 +469,7 @@
   date: "2024.03.28"
   location: "제주"
 
-- no: 17
+- no: 18
   year: 2024
   type: "Invited"
   title: "Intensive Pulsed Light (IPL) for Material Processing"
@@ -479,7 +479,7 @@
   date: "2024.01.25"
   location: "성남 한국전자기술연구원(KETI)"
 
-- no: 16
+- no: 17
   year: 2024
   type: "Invited"
   title: "Intensive Pulsed Light (IPL)-Assisted Nanoparticulate Sintering and Chemical Transformation"
@@ -490,7 +490,7 @@
   date: "2024.01.15"
   location: "대구"
 
-- no: 15
+- no: 16
   year: 2023
   type: "Invited"
   title: "MXene Synthesis and Applications: Unveiling the Research Trends and Future Prospects"
@@ -501,7 +501,7 @@
   date: "2023.08.03"
   location: "광주"
 
-- no: 14
+- no: 15
   year: 2023
   type: "Invited"
   title: "Flashlight Technique for Material Processing"
@@ -511,6 +511,16 @@
   host: "박막재료연구센터 정성묵 박사"
   date: "2023.07.24"
   location: "대전"
+
+- no: 14
+  year: 2022
+  type: "Oral"
+  title: "Flashlight-Assisted Nanoparticulate Sintering and Chemical Transformation for Electrodes"
+  presenters: "임창용"
+  members: []
+  conference: "한국화학공학회 2022년도 가을 총회 및 국제학술대회"
+  date: "2022.10.27"
+  location: "부산 BEXCO"
 
 - no: 13
   year: 2022
@@ -625,7 +635,7 @@
   presenters: "임창용"
   members: []
   conference: "경상대학교 BK21 농생명산업차세대인재육성사업단 초청 세미나"
-  host: "공일근 교수"
+  host: "환경생명화학과 전종록 교수"
   date: "2020.06.26"
   location: "진주"
 
