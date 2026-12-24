@@ -6,6 +6,7 @@
 {% assign ach_awards = site.data.awards | where_exp: 'x', 'x.recipient contains a.name_ko' %}
 {% assign ach_talks = site.data.talks | where_exp: 'x', 'x.members contains a.name_ko' %}
 {% assign ach_total = ach_papers.size | plus: ach_patents.size | plus: ach_awards.size | plus: ach_talks.size %}
+{% assign paper_stats = site.data.student_paper_stats[a.name_ko] %}
 
 <div class="alumni-row" id="{{ a.id }}">
   <div class="alumni-row__avatar-wrapper">
@@ -96,6 +97,26 @@
           >
             <i class="fa-solid fa-award" aria-hidden="true"></i><span data-i18n-term>연구 실적 · {{ ach_total }}</span>
           </button>
+          {% if paper_stats and paper_stats.sci_total > 0 %}
+            <button
+              type="button"
+              class="alumni-row__paper-stats"
+              data-ach-target="ach-{{ a.id }}"
+              data-ach-name="{{ a_disp_ko | escape }}"
+              data-ach-name-en="{{ a_disp_en | escape }}"
+              aria-haspopup="dialog"
+            >
+              <span class="member-card__stat-label"
+                ><i class="fa-regular fa-file-lines" aria-hidden="true"></i> <span data-i18n="ach.card_sci">SCI</span></span
+              >
+              <span class="member-card__stat-chip member-card__stat-chip--first{% if paper_stats.sci_first > 0 %} is-nonzero{% else %} is-zero{% endif %}"
+                ><span data-i18n="ach.card_first">주저자</span> <span class="member-card__stat-num">{{ paper_stats.sci_first }}</span></span
+              >
+              <span class="member-card__stat-chip member-card__stat-chip--co{% if paper_stats.sci_co > 0 %} is-nonzero{% else %} is-zero{% endif %}"
+                ><span data-i18n="ach.card_co">공저자</span> <span class="member-card__stat-num">{{ paper_stats.sci_co }}</span></span
+              >
+            </button>
+          {% endif %}
         </div>
       {% endif %}
     </div>

@@ -1,5 +1,6 @@
 /* member_achievements.js — Research achievements popup for the Members page.
-   One shared native <dialog id="member-achievements">; each `.member-card__ach-btn` clones its member's
+   One shared native <dialog id="member-achievements">; clicking `.member-card__ach-btn`,
+   `.member-card__paper-stats`, or `.alumni-row__paper-stats` clones the member's
    <template id="ach-{id}"> into it. Backdrop click / ESC / close button dismiss with a short exit animation
    (instant when reduced motion is requested); focus returns to the button that opened the dialog. */
 (function () {
@@ -81,7 +82,7 @@
   }
 
   document.addEventListener("click", function (e) {
-    var btn = e.target.closest && e.target.closest(".member-card__ach-btn");
+    var btn = e.target.closest && e.target.closest(".member-card__ach-btn, .member-card__paper-stats, .alumni-row__paper-stats");
     if (btn) open(btn);
   });
 

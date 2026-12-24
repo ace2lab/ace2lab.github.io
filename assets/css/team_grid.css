@@ -584,6 +584,130 @@ html[data-theme="dark"] .member-meta .member-meta__muted i {
   word-break: keep-all;
 }
 
+/* SCI publication stats strip (enrolled member cards & alumni rows) */
+.member-card__paper-stats {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  width: 100%;
+  margin: var(--tm-s3) 0 0;
+  padding: 5px 8px;
+  min-height: 36px;
+  font-family: var(--tm-font);
+  font-size: var(--tm-fs-2xs);
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: left;
+  color: var(--tm-text);
+  background: var(--tm-surface);
+  border: 1px solid var(--tm-line);
+  border-radius: var(--tm-r-sm);
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+@supports selector(:has(*)) {
+  .member-meta:has(+ .member-card__paper-stats) {
+    margin-bottom: var(--tm-s3);
+  }
+
+  .member-card__paper-stats {
+    margin-top: auto;
+  }
+
+  .member-card__paper-stats + .member-card__links {
+    margin-top: 0;
+    padding-top: var(--tm-s2);
+  }
+}
+
+.member-card__paper-stats:hover,
+.member-card__paper-stats:focus-visible {
+  background: var(--tm-surface);
+  border-color: var(--tm-role-accent, var(--tm-accent));
+  box-shadow: 0 2px 8px -4px var(--tm-role-glow, rgba(15, 23, 42, 0.16));
+}
+
+.member-card__paper-stats:focus-visible {
+  outline: 2px solid var(--tm-role-accent, var(--tm-accent));
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .member-card__paper-stats:hover,
+html[data-theme="dark"] .member-card__paper-stats:focus-visible {
+  background: var(--tm-surface);
+  box-shadow: none;
+}
+
+@media (pointer: coarse) {
+  .member-card__paper-stats {
+    min-height: 44px;
+  }
+}
+
+.member-card__stat-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: auto;
+  font-size: var(--tm-fs-2xs);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--tm-ink);
+  white-space: nowrap;
+}
+
+.member-card__stat-label i {
+  font-size: var(--tm-fs-2xs);
+  color: var(--tm-role-text, var(--tm-accent));
+}
+
+.member-card__stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  font-size: var(--tm-fs-2xs);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.member-card__stat-num {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.member-card__stat-chip--first.is-nonzero {
+  color: var(--tm-role-text, var(--tm-accent));
+  background: var(--tm-role-bg, var(--tm-accent-soft));
+  border-color: transparent;
+}
+
+.member-card__stat-chip--co.is-nonzero {
+  color: var(--tm-text);
+  background: var(--tm-sunken);
+  border-color: var(--tm-line-strong);
+}
+
+.member-card__stat-chip.is-zero {
+  color: var(--tm-muted);
+  background: var(--tm-sunken);
+  border-color: var(--tm-line);
+  font-weight: 500;
+}
+
+.member-card__stat-chip.is-zero .member-card__stat-num {
+  font-weight: 500;
+}
+
 /* Links */
 .member-card__links {
   display: flex;
@@ -1767,7 +1891,9 @@ html[data-theme="dark"] .pi-action:focus-visible {
 .alumni-row__ach-wrap {
   margin-top: var(--tm-s2);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  gap: var(--tm-s2);
 }
 
 .alumni-row__ach-wrap:first-child {
@@ -1815,6 +1941,66 @@ html[data-theme="dark"] .alumni-row__ach-btn:focus-visible {
   color: #ffffff;
   background: rgba(157, 183, 217, 0.2);
   border-color: var(--tm-accent);
+}
+
+.alumni-row__paper-stats {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  padding: 2px 8px;
+  min-height: 28px;
+  font-family: var(--tm-font);
+  font-size: var(--tm-fs-2xs);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--tm-text);
+  background: var(--tm-surface);
+  border: 1px solid var(--tm-line-strong);
+  border-radius: 9999px;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.alumni-row__paper-stats .member-card__stat-label {
+  margin-right: 2px;
+}
+
+.alumni-row__paper-stats .member-card__stat-chip {
+  padding: 1px 7px;
+}
+
+.alumni-row__paper-stats:hover,
+.alumni-row__paper-stats:focus-visible {
+  border-color: var(--tm-accent);
+  background: var(--tm-accent-soft);
+}
+
+.alumni-row__paper-stats:focus-visible {
+  outline: 2px solid var(--tm-accent);
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .alumni-row__paper-stats {
+  background: var(--tm-surface);
+  border-color: var(--tm-line-strong);
+}
+
+html[data-theme="dark"] .alumni-row__paper-stats:hover,
+html[data-theme="dark"] .alumni-row__paper-stats:focus-visible {
+  background: rgba(157, 183, 217, 0.14);
+  border-color: var(--tm-accent);
+}
+
+@media (pointer: coarse) {
+  .alumni-row__paper-stats {
+    min-height: 36px;
+  }
 }
 
 .alumni-row__now {
@@ -2266,8 +2452,9 @@ html.ach-lock {
 
 .ach-group__title {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: var(--tm-s2);
+  gap: var(--tm-s1) var(--tm-s2);
   margin: 0 0 var(--tm-s2);
   padding-bottom: var(--tm-s2);
   border-bottom: 1px solid var(--tm-line);
@@ -2282,6 +2469,13 @@ html.ach-lock {
   font-size: var(--tm-fs-2xs);
   font-weight: 500;
   color: var(--tm-muted);
+}
+
+.ach-group__substats {
+  font-size: var(--tm-fs-2xs);
+  font-weight: 500;
+  color: var(--tm-muted);
+  font-variant-numeric: tabular-nums;
 }
 
 .ach-list {
@@ -2314,16 +2508,28 @@ html.ach-lock {
   text-underline-offset: 3px;
 }
 
+.ach-item__title a::after {
+  content: " ↗";
+  font-size: 0.875rem;
+  opacity: 0.45;
+  transition: opacity 0.15s ease;
+}
+
 .ach-item__title a:hover,
 .ach-item__title a:focus-visible {
   color: var(--tm-accent);
   text-decoration-color: currentColor;
 }
 
+.ach-item__title a:hover::after,
+.ach-item__title a:focus-visible::after {
+  opacity: 0.95;
+}
+
 .ach-item__meta {
   margin: var(--tm-s1) 0 0;
   font-size: var(--tm-fs-xs);
-  line-height: 20px;
+  line-height: 24px;
   color: var(--tm-muted);
 }
 
@@ -2345,6 +2551,7 @@ html.ach-lock {
   align-items: center;
   gap: 0.28rem;
   margin-right: var(--tm-s1);
+  margin-bottom: 2px;
   padding: 1px var(--tm-s2);
   font-size: var(--tm-fs-xs);
   font-weight: 600;
@@ -2358,6 +2565,31 @@ html.ach-lock {
 .ach-item__tag--sci {
   color: var(--tm-cobalt);
   background: var(--tm-cobalt-soft);
+}
+
+.ach-item__tag--first {
+  color: #9f1239;
+  background: rgba(163, 18, 58, 0.1);
+  border: 1px solid rgba(163, 18, 58, 0.35);
+}
+
+html[data-theme="dark"] .ach-item__tag--first {
+  color: #fda4af;
+  background: rgba(244, 63, 94, 0.18);
+  border-color: rgba(251, 113, 133, 0.45);
+}
+
+.ach-item__tag--co {
+  color: var(--tm-text);
+  background: var(--tm-sunken);
+  border: 1px solid var(--tm-line-strong);
+  font-weight: 500;
+}
+
+html[data-theme="dark"] .ach-item__tag--co {
+  color: var(--tm-text);
+  background: var(--tm-sunken);
+  border-color: var(--tm-line-strong);
 }
 
 .ach-item__tag--cover {
@@ -2549,6 +2781,9 @@ html[data-lang="zh"] .pi-contact__sub--en {
   .team-tab,
   .team-tab::after,
   .member-card__ach-btn,
+  .member-card__paper-stats,
+  .alumni-row__paper-stats,
+  .ach-item__title a::after,
   .ach-dialog__close {
     transition: none;
   }
@@ -2568,6 +2803,14 @@ html[data-lang="zh"] .pi-contact__sub--en {
 @media print {
   .member-card__ach-btn {
     display: none !important;
+  }
+
+  .member-card__paper-stats,
+  .alumni-row__paper-stats {
+    background: transparent;
+    border-color: var(--tm-line);
+    box-shadow: none;
+    cursor: default;
   }
 
   .member-card,

@@ -122,13 +122,14 @@ module Ace2
     end
 
     def parse_authors(raw_authors, is_bibtex, by_ko, by_alpha, item_key = nil)
-      tokens = is_bibtex ? raw_authors.to_s.split(/\s+and\s+/i) : raw_authors.to_s.split(/\s*,\s*/)
+      raw_tokens = is_bibtex ? raw_authors.to_s.split(/\s+and\s+/i) : raw_authors.to_s.split(/\s*,\s*/)
+      cleaned_tokens = raw_tokens.map { |tok| tok.to_s.gsub(/[{}]/, "").strip }.reject(&:empty?)
+
       matched_kos = []
       author_items = []
-      formatted = tokens.filter_map do |tok|
-        t = tok.to_s.gsub(/[{}]/, "").strip
-        next if t.empty?
+      formatted = []
 
+      cleaned_tokens.each_with_index do |t, idx|
         syms = t.scan(/[†‡*]/).join
         clean = t.gsub(/[†‡*]/, "").strip
         display = if is_bibtex && clean.include?(",")
@@ -146,11 +147,51 @@ module Ace2
           matched_kos << matched_ko unless matched_kos.include?(matched_ko)
         end
 
-        author_items << { "name" => display, "syms" => syms, "ko" => matched_ko }
-        "#{display}#{syms}"
+        is_first = (idx == 0 || syms.match?(/[†‡]/))
+        author_items << {
+          "name" => display,
+          "syms" => syms,
+          "ko" => matched_ko,
+          "is_first" => is_first,
+          "is_cofirst" => false
+        }
+        formatted << "#{display}#{syms}"
+      end
+
+      total_first_count = author_items.count { |a| a["is_first"] }
+      if total_first_count >= 2
+        author_items.each do |a|
+          a["is_cofirst"] = true if a["is_first"]
+        end
       end
 
       [formatted.join(", "), author_items, matched_kos]
+    end
+
+    def role_author_lists(author_items)
+      first_authors = []
+      cofirst_authors = []
+      co_authors = []
+
+      author_items.each do |a|
+        ko = a["ko"]
+        next unless ko
+
+        if a["is_first"]
+          first_authors << ko unless first_authors.include?(ko)
+          cofirst_authors << ko if a["is_cofirst"] && !cofirst_authors.include?(ko)
+        end
+      end
+
+      author_items.each do |a|
+        ko = a["ko"]
+        next unless ko
+        next if a["is_first"] || first_authors.include?(ko)
+
+        co_authors << ko unless co_authors.include?(ko)
+      end
+
+      [first_authors, cofirst_authors, co_authors]
     end
 
     def apply(site)
@@ -185,6 +226,8 @@ module Ace2
           is_cover = covers_by_key.key?(bib_key) || note_raw.match?(/\bfront\s+cover\b/i)
           is_accepted = note_raw.match?(/\b(just\s+accepted|in\s+press)\b/i)
 
+          first_authors, cofirst_authors, co_authors = role_author_lists(author_items)
+
           seq += 1
           synthesized << {
             "key" => bib_key,
@@ -203,6 +246,9 @@ module Ace2
             "is_cover" => is_cover,
             "is_accepted" => is_accepted,
             "members" => matched_kos,
+            "first_authors" => first_authors,
+            "cofirst_authors" => cofirst_authors,
+            "co_authors" => co_authors,
             "authors" => authors_str,
             "author_items" => author_items,
             "_seq" => seq
@@ -211,7 +257,9 @@ module Ace2
       end
 
       Array(site.data["domestic"]).each do |dom|
-        dom_key = "domestic-#{dom['no'] || (seq + 1)}"
+        dom_no = dom["no"] || dom[false]
+        dom_no = nil if dom_no.to_s.strip.empty?
+        dom_key = "domestic-#{dom_no || (seq + 1)}"
         authors_str, author_items, matched_kos = parse_authors(dom["authors"].to_s, false, by_ko, by_alpha, dom_key)
         next if matched_kos.empty?
 
@@ -222,6 +270,7 @@ module Ace2
         dom_month = date_parts.length >= 2 ? normalize_month(date_parts[1]) : ""
         dom_date_label = date_parts.length >= 2 ? "#{date_parts[0]}.#{date_parts[1].to_s.rjust(2, '0')}" : year.to_s
         doi = dom["doi"].to_s.strip
+        first_authors, cofirst_authors, co_authors = role_author_lists(author_items)
 
         seq += 1
         synthesized << {
@@ -241,6 +290,9 @@ module Ace2
           "is_cover" => false,
           "is_accepted" => false,
           "members" => matched_kos,
+          "first_authors" => first_authors,
+          "cofirst_authors" => cofirst_authors,
+          "co_authors" => co_authors,
           "authors" => authors_str,
           "author_items" => author_items,
           "_seq" => seq
@@ -249,7 +301,55 @@ module Ace2
 
       synthesized.sort_by! { |item| [-item["year"].to_i, item["type_rank"].to_i, -item["month_num"].to_i, item["_seq"].to_i] }
       synthesized.each { |item| item.delete("_seq") }
+
+      stats = {}
+      by_ko.each_key do |ko|
+        stats[ko] = {
+          "sci_first" => 0,
+          "sci_co" => 0,
+          "sci_total" => 0,
+          "dom_first" => 0,
+          "dom_co" => 0,
+          "dom_total" => 0,
+          "first" => 0,
+          "co" => 0,
+          "total" => 0
+        }
+      end
+
+      synthesized.each do |item|
+        is_sci = item["type_rank"] == 0
+        item["first_authors"].each do |ko|
+          next unless stats.key?(ko)
+
+          if is_sci
+            stats[ko]["sci_first"] += 1
+            stats[ko]["sci_total"] += 1
+          else
+            stats[ko]["dom_first"] += 1
+            stats[ko]["dom_total"] += 1
+          end
+          stats[ko]["first"] += 1
+          stats[ko]["total"] += 1
+        end
+
+        item["co_authors"].each do |ko|
+          next unless stats.key?(ko)
+
+          if is_sci
+            stats[ko]["sci_co"] += 1
+            stats[ko]["sci_total"] += 1
+          else
+            stats[ko]["dom_co"] += 1
+            stats[ko]["dom_total"] += 1
+          end
+          stats[ko]["co"] += 1
+          stats[ko]["total"] += 1
+        end
+      end
+
       site.data["student_papers"] = synthesized
+      site.data["student_paper_stats"] = stats
     end
   end
 end

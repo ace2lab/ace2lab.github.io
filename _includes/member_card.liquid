@@ -10,6 +10,7 @@
 {% assign ach_awards = site.data.awards | where_exp: 'x', 'x.recipient contains m.name_ko' %}
 {% assign ach_talks = site.data.talks | where_exp: 'x', 'x.members contains m.name_ko' %}
 {% assign ach_total = ach_papers.size | plus: ach_patents.size | plus: ach_awards.size | plus: ach_talks.size %}
+{% assign paper_stats = site.data.student_paper_stats[m.name_ko] %}
 
 {% comment %} Degree-program role key drives the semantic colour (see team_grid.css §3b). {% endcomment %}
 {% case m.role_ko %}
@@ -142,6 +143,27 @@
           </li>
         {% endif %}
       </ul>
+    {% endif %}
+
+    {% if paper_stats and paper_stats.sci_total > 0 %}
+      <button
+        type="button"
+        class="member-card__paper-stats"
+        data-ach-target="ach-{{ m.id }}"
+        data-ach-name="{{ m.display_name_ko | default: m.name_ko | escape }}"
+        data-ach-name-en="{{ m.display_name_en | default: m.name_en | escape }}"
+        aria-haspopup="dialog"
+      >
+        <span class="member-card__stat-label"
+          ><i class="fa-regular fa-file-lines" aria-hidden="true"></i> <span data-i18n="ach.card_sci">SCI</span></span
+        >
+        <span class="member-card__stat-chip member-card__stat-chip--first{% if paper_stats.sci_first > 0 %} is-nonzero{% else %} is-zero{% endif %}"
+          ><span data-i18n="ach.card_first">주저자</span> <span class="member-card__stat-num">{{ paper_stats.sci_first }}</span></span
+        >
+        <span class="member-card__stat-chip member-card__stat-chip--co{% if paper_stats.sci_co > 0 %} is-nonzero{% else %} is-zero{% endif %}"
+          ><span data-i18n="ach.card_co">공저자</span> <span class="member-card__stat-num">{{ paper_stats.sci_co }}</span></span
+        >
+      </button>
     {% endif %}
 
     {% assign member_email = m.links.email | default: m.email %}

@@ -612,6 +612,36 @@ ui:
     en: Just Accepted
     ja: 掲載決定
     zh: 已录用
+  ach.card_sci:
+    ko: SCI
+    en: SCI
+    ja: SCI
+    zh: SCI
+  ach.card_first:
+    ko: 주저자
+    en: 1st
+    ja: 筆頭
+    zh: 一作
+  ach.card_co:
+    ko: 공저자
+    en: Co
+    ja: 共著
+    zh: 合著
+  ach.role_first:
+    ko: 주저자
+    en: 1st Author
+    ja: 筆頭著者
+    zh: 第一作者
+  ach.role_cofirst:
+    ko: 공동 제1저자
+    en: Co-1st Author
+    ja: 共同筆頭著者
+    zh: 共同第一作者
+  ach.role_co:
+    ko: 공저자
+    en: Co-author
+    ja: 共著者
+    zh: 合著者
   members.summary.ai:
     ko: 퇴근도 커피도 없는 ACE² Lab의 디지털 동료. 초안은 지안이, 결정은 PI가.
     en: ACE² Lab's digital colleague with no coffee breaks or clock-out times. Drafts by Jian, decisions by the PI.
@@ -1110,10 +1140,10 @@ ui:
     ja: 韓国国内学術誌論文
     zh: 韩国国内期刊论文
   publications.dom_note:
-    ko: "‡ 공동 제1저자 · * 교신저자"
-    en: "‡ Equal contribution · * Corresponding author"
-    ja: "‡ 共同筆頭著者 · * 責任著者"
-    zh: "‡ 共同第一作者 · * 通讯作者"
+    ko: "† 공동 제1저자 · * 교신저자"
+    en: "† Equal contribution · * Corresponding author"
+    ja: "† 共同筆頭著者 · * 責任著者"
+    zh: "† 共同第一作者 · * 通讯作者"
 
   publications.sec_patents:
     ko: 특허 및 지식재산권

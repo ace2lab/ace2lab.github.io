@@ -203,7 +203,7 @@ ace2_editorial: true
           <span data-i18n="publications.sec_domestic">국내 학술지 논문</span>
           <span class="ed-section__count">{{ site.data.domestic.size }}</span>
         </h2>
-        <p class="ed-section__note" data-i18n="publications.dom_note">‡ 공동 제1저자 · * 교신저자</p>
+        <p class="ed-section__note" data-i18n="publications.dom_note">† 공동 제1저자 · * 교신저자</p>
 
         <div class="ed-rail">
           {% for group in domestic_by_year %}
