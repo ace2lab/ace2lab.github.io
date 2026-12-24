@@ -1012,10 +1012,10 @@ ui:
     ja: 特許・知的財産
     zh: 专利与知识产权
   publications.badge_talks:
-    ko: 학술대회 발표
-    en: Presentations
-    ja: 学会発表
-    zh: 学术会议报告
+    ko: 발표 및 초청강연
+    en: Presentations & Talks
+    ja: 学会発表・招待講演
+    zh: 学术报告与特邀讲座
 
   publications.tab_journals:
     ko: 국제 학술지
@@ -1033,10 +1033,10 @@ ui:
     ja: 特許・知的財産
     zh: 专利与知识产权
   publications.tab_talks:
-    ko: 학회 발표
-    en: Conference Presentations
-    ja: 学術会議発表
-    zh: 学术会议报告
+    ko: 발표 및 초청강연
+    en: Presentations & Talks
+    ja: 学会発表・招待講演
+    zh: 学术报告与特邀讲座
 
   publications.year_label:
     ko: 연도
@@ -1152,10 +1152,10 @@ ui:
     zh: 资助项目
 
   publications.sec_talks:
-    ko: 학회 발표
-    en: Conference Presentations
-    ja: 学術会議発表
-    zh: 学术会议报告
+    ko: 발표 및 초청강연
+    en: Presentations & Talks
+    ja: 学会発表・招待講演
+    zh: 学术报告与特邀讲座
   publications.talk_legend:
     ko: 구분
     en: Type
@@ -1176,6 +1176,11 @@ ui:
     en: Poster
     ja: ポスター
     zh: 墙报展示
+  publications.talk_host_prefix:
+    ko: 초청
+    en: Host
+    ja: 招待
+    zh: 邀请
 
   # ----------------------------------------------------------------------------
   # Facilities Page (_pages/facilities.md & _includes/facility_table.liquid)

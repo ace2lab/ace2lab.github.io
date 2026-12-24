@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: 연구성과
 description: >-
-  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수) 연구성과. 국제 SCI 논문 84편(JAC·Small·Inorg. Chem.), 특허 14건, 학술발표 28건.
+  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수) 연구성과. 국제 SCI 논문 84편(JAC·Small·Inorg. Chem.), 특허 14건, 발표 및 초청강연 48건.
 og_image: /assets/img/covers/small_2026_vol22_issue46.jpg
 keywords: >-
   경북대학교 에너지화학공학과 논문, 경북대 에너지화학공학과 연구실, 경북대 화학공학과 논문, 경북대 화학공학 연구실, 경북대 에너지공학부, 임창용 교수 논문, 김태욱 교수 논문,
@@ -22,13 +22,13 @@ ace2_editorial: true
 {% endif %}
 {% assign total_count = intl_count | plus: site.data.domestic.size | plus: site.data.patents.size | plus: site.data.talks.size %}
 
-{% capture hero_subtitle %}<span data-i18n-ko="총 {{ total_count }}편 연구 성과 (국제 SCI 학술지 {{ intl_count }}편 · 국내 학술지 {{ site.data.domestic.size }}편 · 특허 {{ site.data.patents.size }}건 · 학회 발표 {{ site.data.talks.size }}편)" data-i18n-en="{{ total_count }} Research Outputs ({{ intl_count }} International SCI Journals · {{ site.data.domestic.size }} Domestic Journals · {{ site.data.patents.size }} Patents · {{ site.data.talks.size }} Presentations)" data-i18n-ja="総計 {{ total_count }}件の研究業績 (国際SCI論文 {{ intl_count }}編 · 国内論文 {{ site.data.domestic.size }}編 · 特許 {{ site.data.patents.size }}件 · 学会発表 {{ site.data.talks.size }}件)" data-i18n-zh="共计 {{ total_count }} 项学术成果 (国际 SCI 期刊 {{ intl_count }} 篇 · 国内期刊 {{ site.data.domestic.size }} 篇 · 专利 {{ site.data.patents.size }} 项 · 会议报告 {{ site.data.talks.size }} 场)">총 {{ total_count }}편 연구 성과 (국제 SCI 학술지 {{ intl_count }}편 · 국내 학술지 {{ site.data.domestic.size }}편 · 특허 {{ site.data.patents.size }}건 · 학회 발표 {{ site.data.talks.size }}편)</span>{% endcapture %}
+{% capture hero_subtitle %}<span data-i18n-ko="총 {{ total_count }}편 연구 성과 (국제 SCI 학술지 {{ intl_count }}편 · 국내 학술지 {{ site.data.domestic.size }}편 · 특허 {{ site.data.patents.size }}건 · 발표 및 초청강연 {{ site.data.talks.size }}건)" data-i18n-en="{{ total_count }} Research Outputs ({{ intl_count }} International SCI Journals · {{ site.data.domestic.size }} Domestic Journals · {{ site.data.patents.size }} Patents · {{ site.data.talks.size }} Presentations & Talks)" data-i18n-ja="総計 {{ total_count }}件の研究業績 (国際SCI論文 {{ intl_count }}編 · 国内論文 {{ site.data.domestic.size }}編 · 特許 {{ site.data.patents.size }}件 · 学会発表・招待講演 {{ site.data.talks.size }}件)" data-i18n-zh="共计 {{ total_count }} 项学术成果 (国际 SCI 期刊 {{ intl_count }} 篇 · 国内期刊 {{ site.data.domestic.size }} 篇 · 专利 {{ site.data.patents.size }} 项 · 学术报告与特邀讲座 {{ site.data.talks.size }} 场)">총 {{ total_count }}편 연구 성과 (국제 SCI 학술지 {{ intl_count }}편 · 국내 학술지 {{ site.data.domestic.size }}편 · 특허 {{ site.data.patents.size }}건 · 발표 및 초청강연 {{ site.data.talks.size }}건)</span>{% endcapture %}
 
 {% capture hero_badges %}
 <span class="hero-badge"><i class="fa-solid fa-earth-americas" aria-hidden="true"></i> <span data-i18n="publications.badge_intl">국제 SCI 학술지</span> ({{ intl_count }})</span>
 <span class="hero-badge"><i class="fa-solid fa-flag" aria-hidden="true"></i> <span data-i18n="publications.badge_dom">국내 학술지</span> ({{ site.data.domestic.size }})</span>
 <span class="hero-badge"><i class="fa-solid fa-certificate" aria-hidden="true"></i> <span data-i18n="publications.badge_patents">특허 및 지식재산권</span> ({{ site.data.patents.size }})</span>
-<span class="hero-badge"><i class="fa-solid fa-microphone" aria-hidden="true"></i> <span data-i18n="publications.badge_talks">학술대회 발표</span> ({{ site.data.talks.size }})</span>
+<span class="hero-badge"><i class="fa-solid fa-microphone" aria-hidden="true"></i> <span data-i18n="publications.badge_talks">발표 및 초청강연</span> ({{ site.data.talks.size }})</span>
 {% endcapture %}
 
 {% include hero_banner.liquid
@@ -65,7 +65,7 @@ ace2_editorial: true
       <span data-i18n="publications.tab_patents">특허 및 지식재산권</span><span class="ace2-tab__count">{{ site.data.patents.size }}</span>
     </button>
     <button type="button" role="tab" class="ace2-tab" id="tab-talks" aria-controls="panel-talks" aria-selected="false" tabindex="-1" data-hash="talks" data-aliases="conferences,presentations">
-      <span data-i18n="publications.tab_talks">학회 발표</span><span class="ace2-tab__count">{{ site.data.talks.size }}</span>
+      <span data-i18n="publications.tab_talks">발표 및 초청강연</span><span class="ace2-tab__count">{{ site.data.talks.size }}</span>
     </button>
   </div>
 
@@ -360,7 +360,7 @@ ace2_editorial: true
         <p class="pub-pi-filter__status" id="pubTalkStatus" role="status" aria-live="polite"></p>
 
         <h2 class="ed-section__title">
-          <span data-i18n="publications.sec_talks">학회 발표</span>
+          <span data-i18n="publications.sec_talks">발표 및 초청강연</span>
           <span class="ed-section__count">{{ site.data.talks.size }}</span>
         </h2>
 
@@ -408,6 +408,7 @@ ace2_editorial: true
                       </div>
                       <div class="ed-entry__line">
                         {{ t.conference | escape -}}
+                        {%- if t.host and t.host != "" %} (<span data-i18n="publications.talk_host_prefix">초청</span>: {{ t.host | escape }}){% endif -%}
                         {%- if t.location and t.location != "" %}<span class="ed-sep" aria-hidden="true">·</span>{{ t.location | escape }}{% endif -%}
                         {%- if t.date and t.date != "" %}
                           <span class="ed-sep" aria-hidden="true">·</span>{{ dp[0] }}.{{ dp[1] | prepend: "0" | slice: -2, 2 }}.{{ dp[2] | prepend: "0" | slice: -2, 2 }}

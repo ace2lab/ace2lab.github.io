@@ -18,7 +18,7 @@
   var NOUNS = {
     journals: { ko: "국제 학술지 논문", en: "international journal articles", ja: "国際学術誌論文", zh: "国际期刊论文" },
     patents: { ko: "특허", en: "patents", ja: "特許", zh: "专利" },
-    talks: { ko: "학술대회 발표", en: "conference presentations", ja: "学会発表", zh: "会议报告" },
+    talks: { ko: "발표 및 초청강연", en: "presentations and invited talks", ja: "学会発表・招待講演", zh: "学术报告与特邀讲座" },
   };
   var refreshers = [];
 
