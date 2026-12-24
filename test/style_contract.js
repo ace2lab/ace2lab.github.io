@@ -274,6 +274,29 @@ for (const relCss of collectFiles("assets/css", /\.css$/)) {
   }
 }
 
+// 8. Canonical funding/grant short-label invariant across papers, domestic journals, and patents
+//    Prevents reintroducing verbose official grant titles or ambiguous ministry program names.
+const legacyFundingRe =
+  /(산업부\s*산업기술혁신사업|산업부\s*소재부품기술개발|탄소중립\s*지능형\s*에너지시스템\s*지역혁신선도|고로딩\s*건식\s*음극\s*제조공정\s*확보|연구재단\s+RLRC|연구재단\s+생애첫연구)/;
+for (const { rel, fieldRe } of [
+  { rel: "_bibliography/papers.bib", fieldRe: /^\s*funding\s*=/i },
+  { rel: "_data/domestic.yml", fieldRe: /^\s*grant\s*:/i },
+  { rel: "_data/patents.yml", fieldRe: /^\s*grant\s*:/i },
+]) {
+  if (!exists(rel)) continue;
+  read(rel)
+    .split("\n")
+    .forEach((line, idx) => {
+      if (!fieldRe.test(line)) return;
+      const hit = line.match(legacyFundingRe);
+      if (hit) {
+        failures.push(
+          `\`${rel}:${idx + 1}\` uses legacy/ambiguous funding label \`${hit[1]}\` (use canonical \`<기관>-<약칭>(<주제>, <과제번호>) - <지분>%\` taxonomy).`
+        );
+      }
+    });
+}
+
 if (failures.length > 0) {
   console.error("Starter style contract check failed:");
   failures.forEach((message) => console.error(`- ${message}`));
