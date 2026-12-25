@@ -2,6 +2,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Intense Pulsed Light (IPL) Sintering System
   manufacturer: PSTEK
+  country: Republic of Korea
   model: HI-PULSE 15000
   location: 7호관 403호
   img: assets/img/facilities/2_flashlight.jpg
@@ -9,6 +10,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Electrospinning System
   manufacturer: NanoNC
+  country: Republic of Korea
   model: ESR200RD
   location: 7호관 414호
   img: assets/img/facilities/1_electrospinning.jpg
@@ -16,6 +18,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Microwave Synthesis & Digestion System
   manufacturer: Milestone
+  country: Italy
   model: START D
   location: 7호관 403호
   img: assets/img/facilities/5_microwavedigestionsystem.jpg
@@ -23,6 +26,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Muffle Furnace
   manufacturer: DAIHAN Scientific
+  country: Republic of Korea
   model: FH-12
   location: 7호관 403호
   img: assets/img/facilities/12_mufflefurnace.jpg
@@ -30,6 +34,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Temperature-Controlled Tube Furnace
   manufacturer: INTEC System
+  country: Republic of Korea
   model: EJH-1000
   location: 7호관 403호
   img: assets/img/facilities/13_ejinheatingsystem.jpg
@@ -37,6 +42,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Inert Atmosphere Glove Box
   manufacturer: M.Braun
+  country: Germany
   model: UNIlab Plus
   location: 7호관 403호
   img: assets/img/facilities/30_glovebox.jpg
@@ -44,6 +50,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Spin Coater
   manufacturer: RHABDOS
+  country: Republic of Korea
   model: SF-100ND
   location: 7호관 403호
   img: assets/img/facilities/3_spincoater.jpg
@@ -51,6 +58,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Corona Surface Treater
   manufacturer: Electro-Technic Products
+  country: USA
   model: BD-20ACV
   location: 7호관 414호
   img: assets/img/facilities/6_coronacharger.jpg
@@ -58,6 +66,7 @@
   category: Synthesis & Thermal/Photonic Processing
   name: Hydraulic Pellet & Electrode Press
   manufacturer: PIKE Technologies
+  country: USA
   model: CrushIR 181-1100
   location: 8호관 313호
   img: assets/img/facilities/14_crushirhydraulicpress.jpg
@@ -65,6 +74,7 @@
   category: Sample Preparation & Drying
   name: Ultrasonic Probe Sonicator
   manufacturer: Misonix
+  country: USA
   model: Sonicator 4000
   location: 7호관 403호
   img: assets/img/facilities/7_probesonicator.jpg
@@ -72,6 +82,7 @@
   category: Sample Preparation & Drying
   name: Refrigerated Centrifuge
   manufacturer: LABOGENE
+  country: Republic of Korea
   model: 1580R
   location: 7호관 414호
   img: assets/img/facilities/8_centrifuge.jpg
@@ -79,6 +90,7 @@
   category: Sample Preparation & Drying
   name: Freeze Dryer
   manufacturer: DAIHAN Scientific
+  country: Republic of Korea
   model: Unifreez FD-8
   location: 7호관 414호
   img: assets/img/facilities/9_freezedryer.jpg
@@ -86,6 +98,7 @@
   category: Sample Preparation & Drying
   name: Forced Convection Oven
   manufacturer: JSR
+  country: Republic of Korea
   model: JSOF-150
   location: 7호관 414호
   img: assets/img/facilities/10_forcedconvectionoven.jpg
@@ -93,6 +106,7 @@
   category: Sample Preparation & Drying
   name: Vacuum Oven
   manufacturer: DAIHAN Scientific
+  country: Republic of Korea
   model: ThermoStable OV-30
   location: 7호관 414호
   img: assets/img/facilities/11_vacuumoven.jpg
@@ -100,6 +114,7 @@
   category: Sample Preparation & Drying
   name: Sputter Coater
   manufacturer: Cressington
+  country: UK
   model: 108auto
   location: 7호관 403호
   img: assets/img/facilities/4_sputtercoater.jpg
@@ -107,6 +122,7 @@
   category: Characterization & Measurement
   name: Potentiostat / Galvanostat
   manufacturer: BioLogic
+  country: France
   model: SP-150
   location: 7호관 403호
   img: assets/img/facilities/23_potentiostat.jpg
@@ -114,6 +130,7 @@
   category: Characterization & Measurement
   name: Source Measure Unit (SMU)
   manufacturer: KEITHLEY
+  country: USA
   model: "2450"
   location: 7호관 403호
   img: assets/img/facilities/25_sourcemeasuringunit.jpg
@@ -121,6 +138,7 @@
   category: Characterization & Measurement
   name: 4-Point Probe Sheet Resistance System
   manufacturer: MS Tech
+  country: Republic of Korea
   model: M4P205
   location: 7호관 403호
   img: assets/img/facilities/24_4pointprobe.jpg
@@ -128,6 +146,7 @@
   category: Characterization & Measurement
   name: Gas Sensor Measurement System (Hot Chuck Probe Station)
   manufacturer: MS Tech
+  country: Republic of Korea
   model: MST-1000H
   location: 8호관 313호
   img: assets/img/facilities/35_gassensor.jpg
@@ -135,6 +154,7 @@
   category: Characterization & Measurement
   name: Scanning Electron Microscope (Mini-SEM)
   manufacturer: SEC
+  country: Republic of Korea
   model: SNE-3000M
   location: 7호관 403호
   img: assets/img/facilities/28_minisem.jpg
@@ -142,6 +162,7 @@
   category: Characterization & Measurement
   name: Optical Microscope
   manufacturer: EG Tech
+  country: Republic of Korea
   model: EGVM-35B
   location: 7호관 403호
   img: assets/img/facilities/29_opticalmicroscope.jpg
@@ -149,6 +170,7 @@
   category: Characterization & Measurement
   name: FT-IR Spectrometer
   manufacturer: Thermo Fisher Scientific
+  country: USA
   model: Nicolet iS50
   location: 8호관 313호
   img: assets/img/facilities/15_ftirspectrometer.jpg
@@ -156,6 +178,7 @@
   category: Characterization & Measurement
   name: UV-Vis Spectrophotometer
   manufacturer: SHIMADZU
+  country: Japan
   model: UV-1900i
   location: 7호관 403호
   img: assets/img/facilities/16_uvvis.jpg
@@ -163,6 +186,7 @@
   category: Characterization & Measurement
   name: BET Surface Area & Porosity Analyzer
   manufacturer: Micromeritics
+  country: USA
   model: ASAP 2020 Plus
   location: 8호관 313호
   img: assets/img/facilities/19_betanalyzer.jpg
@@ -170,6 +194,7 @@
   category: Characterization & Measurement
   name: Zeta Potential & Particle Size Analyzer
   manufacturer: Malvern Panalytical
+  country: UK
   model: Zetasizer Ultra Blue
   location: 7호관 403호
   img: assets/img/facilities/20_zetapotentialparticlesizeanalyzer.jpg
@@ -177,6 +202,7 @@
   category: Characterization & Measurement
   name: Gas Chromatograph (GC)
   manufacturer: Agilent Technologies
+  country: USA
   model: 7890A
   location: 8호관 313호
   img: assets/img/facilities/17_gaschromatography.jpg
@@ -184,6 +210,7 @@
   category: Characterization & Measurement
   name: High-Performance Liquid Chromatograph (HPLC)
   manufacturer: SHIMADZU
+  country: Japan
   model: Prominence
   location: 8호관 313호
   img: assets/img/facilities/18_liquidchromatography.jpg
@@ -191,6 +218,7 @@
   category: Characterization & Measurement
   name: Rotational Viscometer
   manufacturer: Anton Paar
+  country: Austria
   model: ViscoQC 300
   location: 7호관 403호
   img: assets/img/facilities/21_viscometer.jpg
@@ -198,6 +226,7 @@
   category: Characterization & Measurement
   name: pH / Ion Meter
   manufacturer: METTLER TOLEDO
+  country: Switzerland
   model: SevenExcellence S470
   location: 7호관 403호
   img: assets/img/facilities/22_phmeter.jpg
@@ -205,6 +234,7 @@
   category: Characterization & Measurement
   name: Conductometer
   manufacturer: Metrohm
+  country: Switzerland
   model: 712 Conductometer
   location: 7호관 403호
   img: assets/img/facilities/26_conductometer.jpg
@@ -212,6 +242,7 @@
   category: Characterization & Measurement
   name: Digital Multimeter
   manufacturer: KEYSIGHT
+  country: USA
   model: U1233A
   location: 7호관 403호
   img: assets/img/facilities/27_keysightdigitalmultimeter.jpg
@@ -219,6 +250,7 @@
   category: Infrastructure & Utility
   name: DI Water Purification System
   manufacturer: Balmann Tech
+  country: Republic of Korea
   model: Ultima DUO 200
   location: 7호관 414호
   img: assets/img/facilities/31_diwatermaker.jpg
@@ -226,6 +258,7 @@
   category: Infrastructure & Utility
   name: Mass Flow & Pressure Controller
   manufacturer: ATOVAC
+  country: Republic of Korea
   model: GMC1200
   location: 8호관 313호
   img: assets/img/facilities/34_massflowcontroller.jpg
@@ -233,6 +266,7 @@
   category: Infrastructure & Utility
   name: Gas Cylinder Cabinet
   manufacturer: JIN Solution
+  country: Republic of Korea
   model: N/A
   location: 8호관 313호
   img: assets/img/facilities/32_gascabinet.jpg
@@ -240,6 +274,7 @@
   category: Infrastructure & Utility
   name: Dry Toxic Gas Scrubber
   manufacturer: SBM
+  country: Republic of Korea
   model: SKY-D100
   location: 8호관 313호
   img: assets/img/facilities/33_dryscrubber.jpg
