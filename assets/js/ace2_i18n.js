@@ -387,7 +387,19 @@
       btn.textContent = item.short;
       btn.addEventListener("click", function (ev) {
         var chosen = ev.currentTarget.getAttribute("data-lang-choice");
+        var prev = resolveInitialLang();
         setLanguage(chosen, { updateUrl: true, persist: true });
+        if (chosen && chosen !== prev) {
+          try {
+            document.dispatchEvent(
+              new CustomEvent("ace2:lang-switch", {
+                detail: { target_lang: chosen, prev_lang: prev },
+              })
+            );
+          } catch (e) {
+            /* ignore */
+          }
+        }
       });
       group.appendChild(btn);
     }

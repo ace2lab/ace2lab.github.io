@@ -2,8 +2,9 @@
   <meta name="google-site-verification" content="{{ site.google_site_verification }}">
   <meta http-equiv="Permissions-Policy" content="interest-cohort=()">
 {% endif %}
-{% if site.enable_bing_verification %}
-  <meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+{% assign bing_verify = site.bing_site_verification | default: '' | strip %}
+{% if site.enable_bing_verification or bing_verify != '' %}
+  <meta name="msvalidate.01" content="{{ bing_verify }}">
 {% endif %}
 <meta name="naver-site-verification" content="66b28497109cdd5d5ff2d8b1f71c08c7">
 
@@ -23,7 +24,7 @@
   {%- elsif page.url contains '/publications' -%}
     {%- capture pub_cnt -%}{% bibliography_count %}{%- endcapture -%}
     {%- assign pub_cnt_num = pub_cnt | strip | plus: 0 -%}
-    {%- if pub_cnt_num == 0 -%}{% assign pub_cnt_num = 83 %}{%- endif -%}
+    {%- if pub_cnt_num == 0 -%}{% assign pub_cnt_num = 84 %}{%- endif -%}
     논문 {{ pub_cnt_num }}편·특허 {{ site.data.patents.size }}건: MXene·이차전지·IPL 광열 | 경북대 ACE² Lab
   {%- elsif page.url contains '/chem-frontier' -%}
     Chem Frontier(켐프론티어) 수상작·상금 총람 | 경북대 에너지화학공학과 ACE² Lab

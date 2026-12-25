@@ -133,6 +133,15 @@
         window.history.replaceState(null, "", "#" + hash);
       }
       realignIfStuck();
+      try {
+        document.dispatchEvent(
+          new CustomEvent("ace2:tab-switch", {
+            detail: { tab_hash: hash || tab.id || "" },
+          })
+        );
+      } catch (e) {
+        /* ignore */
+      }
     }
 
     nav.addEventListener("click", function (e) {

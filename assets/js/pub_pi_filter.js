@@ -226,6 +226,15 @@
       if (!input || input.name !== "pub-pi" || !input.checked) return;
       apply(isPi(input.value) ? input.value : "all");
       writeParam(current);
+      try {
+        document.dispatchEvent(
+          new CustomEvent("ace2:pub-filter", {
+            detail: { filter_group: "pi", filter_value: current },
+          })
+        );
+      } catch (err) {
+        /* ignore */
+      }
     });
   }
 
@@ -275,7 +284,17 @@
     railFieldset.addEventListener("change", function (e) {
       var input = e.target;
       if (!input || input.name !== cfg.radioName || !input.checked) return;
-      applyRail(input.value || "all");
+      var val = input.value || "all";
+      applyRail(val);
+      try {
+        document.dispatchEvent(
+          new CustomEvent("ace2:pub-filter", {
+            detail: { filter_group: cfg.noun, filter_value: val },
+          })
+        );
+      } catch (err) {
+        /* ignore */
+      }
     });
   }
 

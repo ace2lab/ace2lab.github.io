@@ -21,8 +21,8 @@
           if (gcCode && !isLocal && !skip && !navigator.webdriver && navigator.sendBeacon && legacyFrom.indexOf("/assets/") !== 0) {
             var q =
               "?p=" +
-              encodeURIComponent("/legacy-from" + legacyFrom) +
-              "&t=" +
+              encodeURIComponent("legacy-from" + legacyFrom) +
+              "&e=true&t=" +
               encodeURIComponent("Legacy redirect " + legacyFrom + " -> " + target) +
               "&r=" +
               encodeURIComponent(document.referrer || "") +

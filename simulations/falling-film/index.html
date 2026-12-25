@@ -17,7 +17,25 @@
   <meta name="twitter:title" content="전달현상1 | 강하 액막 유동 (Flow of a Falling Film) — ACE² Lab" />
   <meta name="twitter:description" content="경북대학교 에너지화학공학과 ACE² Lab 전달현상 인터랙티브 웹 시뮬레이션 — 층류 강하 액막 유동 실시간 물리 제어 및 수식 유도." />
   <meta name="twitter:image" content="https://ace2.knu.ac.kr/assets/mario_falling_film_bg.jpg" />
-  
+
+  <!-- ACE² Lab Analytics (GA4 + GoatCounter, respects #toggle-goatcounter / skipgc) -->
+  <script>
+    try {
+      if (localStorage.getItem('skipgc') === 't' || (location.hash === '#toggle-goatcounter' && localStorage.getItem('skipgc') !== 't')) {
+        window['ga-disable-G-MJZYYMW8PH'] = true;
+      }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJZYYMW8PH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-MJZYYMW8PH');
+  </script>
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   
@@ -3319,7 +3337,26 @@
       }
 
       // Event Listeners
+      var simStartTracked = false;
+      function trackSimulationStart(trigger) {
+        if (simStartTracked) return;
+        simStartTracked = true;
+        try {
+          if (window['ga-disable-G-MJZYYMW8PH'] === true || navigator.webdriver) return;
+          if (window.localStorage && window.localStorage.getItem('skipgc') === 't') return;
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'simulation_start', {
+              simulation_id: 'falling-film',
+              trigger: trigger || 'button',
+              page_path: window.location.pathname || '/simulations/falling-film/',
+              transport_type: 'beacon',
+            });
+          }
+        } catch (e) {}
+      }
+
       startBtn.addEventListener('click', () => {
+        trackSimulationStart('start_btn');
         enterFallingFilmLab(false);
       });
 
@@ -3387,5 +3424,6 @@
 
     window.addEventListener('resize', resizeCanvas);
   </script>
+  <script id="ace2-gc-script" data-goatcounter="https://ace2lab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
