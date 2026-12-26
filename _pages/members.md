@@ -3,8 +3,7 @@ layout: page
 title: 구성원
 permalink: /members/
 description: >-
-  임창용 교수(IPL 광열·MXene 센서)·김태욱 교수(배터리 전극·촉매·3D 프린팅) 공동 연구책임 — 경북대 에너지화학공학과 ACE² Lab 구성원, 대학원·학부인턴 모집.
-og_image: /assets/img/team/changyong_yim_portrait.jpg
+  경북대 에너지화학공학과 임창용·김태욱 교수(공동 연구책임) ACE² Lab 구성원. IPL 광열·MXene 센서·이차전지·촉매·3D 프린팅 연구, 대학원·학부연구생 상시 모집.
 keywords: >-
   임창용, 임창용 교수, Changyong Yim, CY Yim, 김태욱, 김태욱 교수, Taewook Kim,
   경북대 임창용, 경북대 김태욱, 경북대학교 에너지화학공학과 교수, 경북대 에너지화학공학과 연구실,

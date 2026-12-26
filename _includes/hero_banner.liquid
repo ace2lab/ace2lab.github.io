@@ -9,6 +9,10 @@
 {% endcomment %}
 {% assign hero_variant = include.variant | default: 'page' %}
 {% assign i18n_pfx = include.i18n_prefix | default: '' %}
+{% assign i18n_data_url = '/assets/js/ace2_i18n_data.js' | relative_url %}
+{% if site.ace2_i18n_hash %}
+  {% assign i18n_data_url = i18n_data_url | append: '?v=' | append: site.ace2_i18n_hash %}
+{% endif %}
 
 <script>
   (function () {
@@ -19,6 +23,17 @@
       if (['ko', 'en', 'ja', 'zh'].indexOf(l) === -1) l = 'ko';
       document.documentElement.setAttribute('data-lang', l);
       document.documentElement.setAttribute('lang', l === 'zh' ? 'zh-CN' : l);
+      window.__ACE2_I18N_SRC__ = {{ i18n_data_url | jsonify }};
+      if (l !== 'ko' && !window.__ACE2_I18N_DATA__ && !document.getElementById('ace2-i18n-data-script')) {
+        var sc = document.createElement('script');
+        sc.id = 'ace2-i18n-data-script';
+        sc.async = true;
+        sc.src = window.__ACE2_I18N_SRC__;
+        sc.onerror = function () {
+          sc.setAttribute('data-failed', '1');
+        };
+        (document.head || document.documentElement).appendChild(sc);
+      }
     } catch (e) {}
   })();
 </script>
@@ -109,6 +124,5 @@
 
 {% unless ace2_i18n_bootstrapped %}
   {% assign ace2_i18n_bootstrapped = true %}
-  <script src="{{ '/assets/js/ace2_i18n_data.js' | relative_url }}?v={{ site.ace2_i18n_hash }}"></script>
   <script src="{{ '/assets/js/ace2_i18n.js' | relative_url | bust_file_cache }}"></script>
 {% endunless %}

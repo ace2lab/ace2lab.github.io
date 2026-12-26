@@ -4,7 +4,7 @@ title: 소개
 permalink: /
 subtitle: Advanced Chemical & Energy Engineering Laboratory | KNU
 description: >-
-  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수). IPL 광열 나노공정·2D MXene·이차전지·센서 연구, Chem Frontier 2년 연속 전국 1위·대학원생·학부연구생 모집.
+  경북대 에너지화학공학과 ACE² Lab(임창용·김태욱 교수). Chem Frontier 2년 연속 전국 1위·이차전지·IPL 광열·MXene 센서 연구, 대학원·학부연구생 상시 모집.
 
 selected_papers: false # Option B: rendered in-body dual-column grid
 social: false # clean academic minimalism
@@ -120,13 +120,18 @@ ace2_editorial: true
       <article class="pi-showcase-card" id="pi-{{ pi.id }}">
         <header class="pi-showcase-card__head">
           <div class="pi-showcase-card__portrait">
-            <img
-              src="{{ pi.photo | relative_url }}"
-              alt="{{ pi.display_name_en | default: pi.name_en }}"
-              class="pi-showcase-card__img"
-              style="object-position: {{ pi.photo_position | default: 'center top' }};"
-              loading="lazy"
-            >
+            {% assign pi_thumb = pi.photo | ace2_thumb_webp %}
+            <picture class="ace2-pic">
+              {% if pi_thumb != '' %}<source srcset="{{ pi_thumb | relative_url }}" type="image/webp">{% endif %}
+              <img
+                src="{{ pi.photo | relative_url }}"
+                alt="{{ pi.display_name_en | default: pi.name_en }}"
+                class="pi-showcase-card__img"
+                style="object-position: {{ pi.photo_position | default: 'center top' }};"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
           </div>
           <div class="pi-showcase-card__id">
             <div class="pi-showcase-card__role">

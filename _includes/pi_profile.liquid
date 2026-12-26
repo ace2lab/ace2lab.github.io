@@ -18,13 +18,17 @@
   <aside class="pi-profile__aside">
     <figure class="pi-profile__portrait">
       {% if m.photo and m.photo != '' %}
-        <img
-          src="{{ m.photo | relative_url }}"
-          alt="{{ m.display_name_en | default: m.name_en }} ({{ m.display_name_ko | default: m.name_ko }})"
-          loading="lazy"
-          decoding="async"
-          style="object-position: {{ m.photo_position | default: 'center 20%' }};"
-        >
+        {% assign pi_thumb = m.photo | ace2_thumb_webp %}
+        <picture class="ace2-pic">
+          {% if pi_thumb != '' %}<source srcset="{{ pi_thumb | relative_url }}" type="image/webp">{% endif %}
+          <img
+            src="{{ m.photo | relative_url }}"
+            alt="{{ m.display_name_en | default: m.name_en }} ({{ m.display_name_ko | default: m.name_ko }})"
+            loading="lazy"
+            decoding="async"
+            style="object-position: {{ m.photo_position | default: 'center 20%' }};"
+          >
+        </picture>
       {% else %}
         {% assign name_parts = m.name_en | split: ' ' %}
         <span class="pi-profile__monogram" aria-hidden="true">

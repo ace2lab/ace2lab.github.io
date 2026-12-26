@@ -38,7 +38,6 @@
 {% if page.pretty_table and site.al_folio.compat.bootstrap.enabled %}
   <!-- Bootstrap Table -->
   <link
-    defer
     rel="stylesheet"
     href="{{ site.third_party_libraries.bootstrap-table.url.css }}"
     integrity="{{ site.third_party_libraries.bootstrap-table.integrity.css }}"
@@ -49,7 +48,6 @@
 {% if page.toc and page.toc.sidebar %}
   <!-- Tocbot -->
   <link
-    defer
     rel="stylesheet"
     href="{{ site.third_party_libraries.tocbot.url.css }}"
     integrity="{{ site.third_party_libraries.tocbot.integrity.css }}"
@@ -62,9 +60,6 @@
   {% include plugins/al_icons_styles.liquid %}
 {% endif %}
 {% if page.ace2_editorial %}
-  {% if site.ace2_i18n_hash %}
-    <link rel="preload" as="script" href="{{ '/assets/js/ace2_i18n_data.js' | relative_url }}?v={{ site.ace2_i18n_hash }}">
-  {% endif %}
   <link
     rel="stylesheet"
     href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
@@ -76,7 +71,6 @@
   >
 {% else %}
   <link
-    defer
     rel="stylesheet"
     type="text/css"
     href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
@@ -85,7 +79,6 @@
 
 <!-- Code Syntax Highlighting -->
 <link
-  defer
   rel="stylesheet"
   href="{{ '/assets/css/jekyll-pygments-themes-github.css' | relative_url | bust_file_cache }}"
   media=""
@@ -97,7 +90,6 @@
 {% if page.pseudocode %}
   <!-- pseudocode -->
   <link
-    defer
     rel="stylesheet"
     href="{{ site.third_party_libraries.pseudocode.url.css }}"
     integrity="{{ site.third_party_libraries.pseudocode.integrity.css }}"
@@ -163,7 +155,6 @@
   <!-- Dark Mode -->
   <script src="{{ '/assets/js/theme.js' | relative_url | bust_file_cache }}"></script>
   <link
-    defer
     rel="stylesheet"
     href="{{ '/assets/css/jekyll-pygments-themes-native.css' | relative_url | bust_file_cache }}"
     media="none"
@@ -177,7 +168,6 @@
 {% if page.map %}
   <!-- GeoJSON support via Leaflet -->
   <link
-    defer
     rel="stylesheet"
     href="{{ site.third_party_libraries.leaflet.url.css }}"
     integrity="{{ site.third_party_libraries.leaflet.integrity.css }}"
@@ -188,7 +178,6 @@
 {% if page.code_diff %}
   <!-- diff2html -->
   <link
-    defer
     rel="stylesheet"
     href="{{ site.third_party_libraries.highlightjs.url.css.light }}"
     integrity="{{ site.third_party_libraries.highlightjs.integrity.css.light }}"
@@ -196,7 +185,6 @@
     media="screen and (prefers-color-scheme: light)"
   >
   <link
-    defer
     rel="stylesheet"
     href="{{ site.third_party_libraries.highlightjs.url.css.dark }}"
     integrity="{{ site.third_party_libraries.highlightjs.integrity.css.dark }}"
@@ -204,7 +192,6 @@
     media="screen and (prefers-color-scheme: dark)"
   >
   <link
-    defer
     rel="stylesheet"
     href="{{ site.third_party_libraries.diff2html.url.css }}"
     integrity="{{ site.third_party_libraries.diff2html.integrity.css }}"

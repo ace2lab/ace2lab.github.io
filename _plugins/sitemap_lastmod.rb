@@ -16,6 +16,7 @@ module Ace2
         "_pages/about.md",
         "_data/members.yml",
         "_data/awards.yml",
+        "_data/press.yml",
         "_bibliography/papers.bib",
       ],
       "_pages/members.md" => [
@@ -26,6 +27,7 @@ module Ace2
       "_pages/publications.md" => [
         "_pages/publications.md",
         "_bibliography/papers.bib",
+        "_data/journals.yml",
         "_data/domestic.yml",
         "_data/patents.yml",
         "_data/talks.yml",
@@ -53,6 +55,8 @@ module Ace2
       "_pages/chem_frontier.md" => [
         "_pages/chem_frontier.md",
         "_data/awards.yml",
+        "_data/cf_fields.yml",
+        "_data/cf_universities.yml",
       ],
     }.freeze
 
