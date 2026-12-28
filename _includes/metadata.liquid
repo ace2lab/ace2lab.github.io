@@ -24,7 +24,7 @@
   {%- elsif page.url contains '/publications' -%}
     {%- capture pub_cnt -%}{% bibliography_count %}{%- endcapture -%}
     {%- assign pub_cnt_num = pub_cnt | strip | plus: 0 -%}
-    {%- if pub_cnt_num == 0 -%}{% assign pub_cnt_num = 84 %}{%- endif -%}
+    {%- if pub_cnt_num == 0 -%}{% assign pub_cnt_num = 85 %}{%- endif -%}
     논문 {{ pub_cnt_num }}편·특허 {{ site.data.patents.size }}건: MXene·이차전지·IPL 광열 | 경북대 ACE² Lab
   {%- elsif page.url contains '/chem-frontier' -%}
     Chem Frontier(켐프론티어) 수상작·상금 총람 | 경북대 ACE² Lab

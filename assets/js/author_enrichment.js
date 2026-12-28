@@ -19,6 +19,7 @@
     "Minsu Kim",
     "Myeong Seo Kang",
     "Myeongseo Kang",
+    "Myungseo Kang",
     "Changung Paeng",
     "Donghyun Lee",
     "Huijin Lee",
