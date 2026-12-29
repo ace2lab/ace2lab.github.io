@@ -640,7 +640,7 @@ ace2_editorial: true
             </a>
             <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
               <i class="fa-solid fa-plus" aria-hidden="true"></i>
-              <span class="ed-press-more__expand" data-i18n-ko="+1건 더 보기" data-i18n-en="+1 more" data-i18n-ja="他1件を表示" data-i18n-zh="展开其余1篇">+1건 더 보기</span>
+              <span class="ed-press-more__expand" data-i18n-ko="1건 더 보기" data-i18n-en="1 more" data-i18n-ja="他1件を表示" data-i18n-zh="展开其余1篇">1건 더 보기</span>
               <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
             </button>
             <a href="https://search.naver.com/search.naver?where=news&amp;query=경북대+에너지화학공학과+2년+연속+장관상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
@@ -710,7 +710,7 @@ ace2_editorial: true
             </a>
             <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
               <i class="fa-solid fa-plus" aria-hidden="true"></i>
-              <span class="ed-press-more__expand" data-i18n-ko="+3건 더 보기" data-i18n-en="+3 more" data-i18n-ja="他3件を表示" data-i18n-zh="展开其余3篇">+3건 더 보기</span>
+              <span class="ed-press-more__expand" data-i18n-ko="3건 더 보기" data-i18n-en="3 more" data-i18n-ja="他3件を表示" data-i18n-zh="展开其余3篇">3건 더 보기</span>
               <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
             </button>
             <a href="https://search.naver.com/search.naver?where=news&amp;query=경북대+안재빈+화학공학회+장관상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
@@ -789,7 +789,7 @@ ace2_editorial: true
             </a>
             <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
               <i class="fa-solid fa-plus" aria-hidden="true"></i>
-              <span class="ed-press-more__expand" data-i18n-ko="+6건 더 보기" data-i18n-en="+6 more" data-i18n-ja="他6件を表示" data-i18n-zh="展开其余6篇">+6건 더 보기</span>
+              <span class="ed-press-more__expand" data-i18n-ko="6건 더 보기" data-i18n-en="6 more" data-i18n-ja="他6件を表示" data-i18n-zh="展开其余6篇">6건 더 보기</span>
               <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
             </button>
             <a href="https://search.naver.com/search.naver?where=news&amp;query=경북대+이동호+화학공학회+대상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">

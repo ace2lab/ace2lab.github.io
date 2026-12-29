@@ -313,7 +313,7 @@ ace2_editorial: true
                         {% assign hidden_count = a.extra_links.size | minus: 4 %}
                         <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
                           <i class="fa-solid fa-plus" aria-hidden="true"></i>
-                          <span class="ed-press-more__expand" data-i18n-ko="+{{ hidden_count }}건 더 보기" data-i18n-en="+{{ hidden_count }} more" data-i18n-ja="他{{ hidden_count }}件を表示" data-i18n-zh="展开其余{{ hidden_count }}篇">+{{ hidden_count }}건 더 보기</span>
+                          <span class="ed-press-more__expand" data-i18n-ko="{{ hidden_count }}건 더 보기" data-i18n-en="{{ hidden_count }} more" data-i18n-ja="他{{ hidden_count }}件を表示" data-i18n-zh="展开其余{{ hidden_count }}篇">{{ hidden_count }}건 더 보기</span>
                           <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
                         </button>
                       {% endif %}
