@@ -7,18 +7,7 @@
   year: 2026
   img: assets/img/awards/award_2026_gyeongjin_kim_mcee.jpg
   img_pos: "center top"
-  press: "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1339123&btin.appl_no=000000&btin.page=1&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=214"
-  press_media: "경북대학교 포토뉴스"
-  press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+김경진+생태관광"
-  press_extra:
-    - media: "경북매일"
-      url: "https://www.kbmaeil.com/article/20261228500694"
-    - media: "뉴시스"
-      url: "https://www.newsis.com/view/NISX20261228_0003926325"
-    - media: "베리타스알파"
-      url: "https://www.veritas-a.com/news/articleView.html?idxno=645235"
-    - media: "웹이코노미"
-      url: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2432062"
+  press_id: 7
 - type: 우수 포스터 발표상
   kind: award
   title: GMXC2026 (Global MXENE and 2D Materials Conference 2026)
@@ -36,16 +25,7 @@
   date: 2026.11.13
   year: 2026
   img: assets/img/awards/award_2026_chemfrontier_cert.jpg
-  press: "https://www.imaeil.com/page/view/2026112514504322854"
-  press_media: "매일신문"
-  press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+에너지화학공학과+2년+연속+장관상"
-  press_extra:
-    - media: "경북대학교 포토뉴스"
-      url: "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1338856&btin.appl_no=000000&menu_idx=214"
-    - media: "베리타스알파"
-      url: "https://www.veritas-a.com/news/articleView.html?idxno=639248"
-    - media: "한국강사신문"
-      url: "https://www.lecturernews.com/news/articleView.html?idxno=214679"
+  press_id: 5
 - type: 우수 구두 발표상
   kind: award
   title: 한국화학공학회 2026년도 가을 총회 및 국제학술대회
@@ -89,16 +69,7 @@
   date: 2025.11.07
   year: 2025
   img: assets/img/awards/award_2.jpg
-  press: "https://www.etnews.com/20251118000380"
-  press_media: "전자신문"
-  press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+안재빈+화학공학회+장관상"
-  press_extra:
-    - media: "경북대학교 포토뉴스"
-      url: "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1335896&btin.appl_no=000000&menu_idx=214"
-    - media: "매일신문"
-      url: "https://www.imaeil.com/page/view/2025111818271371443"
-    - media: "베리타스알파"
-      url: "https://www.veritas-a.com/news/articleView.html?idxno=583686"
+  press_id: 4
 - type: 우수연구교수
   kind: award
   title: 질적성과부문(JCR 5%)
@@ -123,16 +94,7 @@
   date: 2024.10.31
   year: 2024
   img: assets/img/awards/award_5.jpg
-  press: "https://www.newsis.com/view/NISX20241105_0002947119"
-  press_media: "뉴시스"
-  press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+이동호+화학공학회+대상"
-  press_extra:
-    - media: "경북대학교 포토뉴스"
-      url: "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1333062&btin.appl_no=000000&menu_idx=214"
-    - media: "경북매일"
-      url: "https://www.kbmaeil.com/article/202411060410100"
-    - media: "베리타스알파"
-      url: "https://www.veritas-a.com/news/articleView.html?idxno=527564"
+  press_id: 3
 - type: 표창장
   kind: award
   title: 경북대학교 과학기술대학장 표창 (학업성적 우수)

@@ -18,8 +18,9 @@
         var cards = yg.querySelectorAll(".ed-award-card, .ed-press-card");
         var ygVisible = 0;
         cards.forEach(function (card) {
-          var cardType = card.getAttribute("data-ach-type");
-          var match = type === "all" || cardType === type;
+          var cardType = (card.getAttribute("data-ach-type") || "").trim();
+          var types = cardType ? cardType.split(/\s+/) : [];
+          var match = type === "all" || types.indexOf(type) !== -1;
           if (match) {
             card.style.display = "";
             ygVisible++;

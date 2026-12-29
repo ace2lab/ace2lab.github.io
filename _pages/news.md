@@ -11,7 +11,15 @@ nav_order: 6
 ace2_editorial: true
 ---
 
-{% assign all_achievements = site.data.awards | concat: site.data.press %}
+{% capture linked_press_csv %},{% for aw in site.data.awards %}{% if aw.press_id %}{{ aw.press_id }},{% endif %}{% endfor %}{% endcapture %}
+{% assign standalone_press = "" | split: "" %}
+{% for p in site.data.press %}
+{% capture p_token %},{{ p.id }},{% endcapture %}
+{% unless linked_press_csv contains p_token %}
+{% assign standalone_press = standalone_press | push: p %}
+{% endunless %}
+{% endfor %}
+{% assign all_achievements = site.data.awards | concat: standalone_press %}
 {% assign achievements_by_year = all_achievements | group_by: "year" | sort: "name" | reverse %}
 
 {% capture hero_badges %}
@@ -177,165 +185,7 @@ ace2_editorial: true
         <h3 class="ed-yeargroup__year">{{ group.name }}<span class="ed-yeargroup__count" data-year-count>{{ year_items.size }}</span></h3>
         <ul class="ed-cardgrid" role="list">
           {% for a in year_items %}
-            {% if a.kind == 'award' or a.type %}
-              {% assign dp = a.date | remove: " " | split: "." %}
-              {% if a.type contains '장관상' or a.type contains '대상' or a.issuer contains '장관' %}
-                {% assign tier = 'crimson' %}
-              {% elsif a.type == '우수상' or a.type == '최우수상' %}
-                {% assign tier = 'amber' %}
-              {% elsif a.type == '우수연구교수' %}
-                {% assign tier = 'navy' %}
-              {% elsif a.type contains 'Recognition' %}
-                {% assign tier = 'purple' %}
-              {% else %}
-                {% assign tier = 'teal' %}
-              {% endif %}
-              {% capture award_date %}{{ dp[0] }}.{{ dp[1] | prepend: "0" | slice: -2, 2 }}.{{ dp[2] | prepend: "0" | slice: -2, 2 }}{% endcapture %}
-              <li class="ed-award-card ed-award-card--{{ tier }}" data-ach-type="award">
-                {% if a.img and a.img != "" %}
-                  <button
-                    type="button"
-                    class="ed-award-card__thumb"
-                    data-award-zoom
-                    data-full="{{ a.img | relative_url }}"
-                    data-tier="{{ tier }}"
-                    data-type="{{ a.type | escape }}"
-                    data-title="{{ a.title | escape }}"
-                    data-recipient="{{ a.recipient | escape }}"
-                    data-issuer="{{ a.issuer | escape }}"
-                    data-date="{{ award_date }}"
-                    aria-haspopup="dialog"
-                    aria-label="{{ a.title | escape }} - view certificate"
-                  >
-                    {% assign aw_thumb = a.img | ace2_thumb_webp %}
-                    <picture class="ace2-pic">
-                      {% if aw_thumb != "" %}<source srcset="{{ aw_thumb | relative_url }}" type="image/webp">{% endif %}
-                      <img
-                        src="{{ a.img | relative_url }}"
-                        alt="{{ a.title | escape }}"
-                        loading="lazy"
-                        decoding="async"
-                        {% if a.img_pos %}style="object-position: {{ a.img_pos | escape }}"{% endif %}
-                      >
-                    </picture>
-                    <span class="ed-award-card__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-                  </button>
-                {% else %}
-                  <div class="ed-award-card__thumb ed-award-card__thumb--placeholder" aria-hidden="true">
-                    <span class="ed-award-card__placeholder-frame">
-                      <i class="fa-solid fa-award ed-award-card__placeholder-icon"></i>
-                      <span class="ed-award-card__placeholder-label" data-i18n="news.cert_placeholder">수상 증서</span>
-                      <span class="ed-award-card__placeholder-year">{{ a.year | escape }}</span>
-                    </span>
-                  </div>
-                {% endif %}
-                <div class="ed-award-card__body">
-                  {% if a.type and a.type != "" %}
-                    <span class="ed-tier ed-tier--{{ tier }}"><i class="fa-solid fa-trophy" aria-hidden="true"></i> <span data-i18n-term>{{ a.type | escape }}</span></span>
-                  {% endif %}
-                  <h4 class="ed-award-card__title">{{ a.title | escape }}</h4>
-                  <dl class="ed-award-card__meta">
-                    <div><dt><i class="fa-solid fa-user" aria-hidden="true"></i><span class="ed-sr">Recipient</span></dt><dd>{{ a.recipient | escape }}</dd></div>
-                    {% if a.issuer and a.issuer != "" %}
-                      <div><dt><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span class="ed-sr">Issuer</span></dt><dd data-i18n-term>{{ a.issuer | escape }}</dd></div>
-                    {% endif %}
-                    {% if a.date and a.date != "" %}
-                      <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i><span class="ed-sr">Date</span></dt><dd><time datetime="{{ award_date | replace: '.', '-' }}">{{ award_date }}</time></dd></div>
-                    {% endif %}
-                  </dl>
-                  {% if a.press and a.press != "" %}
-                    <div class="ed-press-links">
-                      <a href="{{ a.press }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
-                        <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>{{ a.press_media | default: '기사' | escape }}</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
-                      </a>
-                      {% if a.press_extra %}
-                        {% for ex in a.press_extra %}
-                          <a href="{{ ex.url }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
-                            <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ ex.media | escape }}</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
-                          </a>
-                        {% endfor %}
-                      {% endif %}
-                    </div>
-                  {% endif %}
-                </div>
-              </li>
-            {% else %}
-              {% assign dp = a.date | remove: " " | split: "." %}
-              {% assign url_parts = a.url | split: "/" %}
-              {% capture press_date %}{{ dp[0] }}.{{ dp[1] | prepend: "0" | slice: -2, 2 }}.{{ dp[2] | prepend: "0" | slice: -2, 2 }}{% endcapture %}
-              {% if a.media == '뉴시스' or a.media == '경북매일' or a.media == '매일신문' or a.media == '경북대학교 포토뉴스' %}{% assign media_tone = 'crimson' %}{% else %}{% assign media_tone = 'navy' %}{% endif %}
-              <li class="ed-press-card{% if a.img and a.img != '' %} ed-press-card--media{% endif %}" data-ach-type="press">
-                {% if a.img and a.img != "" %}
-                  <button
-                    type="button"
-                    class="ed-award-card__thumb"
-                    data-award-zoom
-                    data-full="{{ a.img | relative_url }}"
-                    data-tier="{{ media_tone }}"
-                    data-type="{{ a.img_type | default: '시상식 언론보도' | escape }}"
-                    data-title="{{ a.img_title | default: a.title | escape }}"
-                    data-recipient="{{ a.img_recipient | default: '' | escape }}"
-                    data-issuer="{{ a.media | default: url_parts[2] | remove_first: 'www.' | escape }}"
-                    data-date="{{ press_date }}"
-                    aria-haspopup="dialog"
-                    aria-label="{{ a.img_title | default: a.title | escape }} - view photo"
-                  >
-                    {% assign press_thumb = a.img | ace2_thumb_webp %}
-                    <picture class="ace2-pic">
-                      {% if press_thumb != "" %}<source srcset="{{ press_thumb | relative_url }}" type="image/webp">{% endif %}
-                      <img
-                        src="{{ a.img | relative_url }}"
-                        alt="{{ a.img_alt | default: a.title | escape }}"
-                        loading="lazy"
-                        decoding="async"
-                      >
-                    </picture>
-                    <span class="ed-award-card__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-                  </button>
-                  <div class="ed-press-card__content">
-                {% endif %}
-                <div class="ed-press-card__top">
-                  <span class="ed-media ed-media--{{ media_tone }}"><i class="fa-regular fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ a.media | default: url_parts[2] | remove_first: "www." | escape }}</span></span>
-                  <time class="ed-datepill" datetime="{{ press_date | replace: '.', '-' }}">{{ press_date }}</time>
-                </div>
-                <h4 class="ed-press-card__title">
-                  <a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.title | escape }} <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
-                </h4>
-                {% if a.extra_links or a.press_naver or a.paper or a.gallery %}
-                  <div class="ed-press-links">
-                    {% if a.extra_links %}
-                      {% for ex in a.extra_links %}
-                        <a href="{{ ex.url }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press{% if forloop.index > 4 %} ed-pill--overflow{% endif %}"{% if forloop.index > 4 %} hidden{% endif %}>
-                          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ ex.media | escape }}</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
-                        </a>
-                      {% endfor %}
-                      {% if a.extra_links.size > 4 %}
-                        {% assign hidden_count = a.extra_links.size | minus: 4 %}
-                        <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
-                          <i class="fa-solid fa-plus" aria-hidden="true"></i>
-                          <span class="ed-press-more__expand" data-i18n-ko="{{ hidden_count }}건 더 보기" data-i18n-en="{{ hidden_count }} more" data-i18n-ja="他{{ hidden_count }}件を表示" data-i18n-zh="展开其余{{ hidden_count }}篇">{{ hidden_count }}건 더 보기</span>
-                          <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
-                        </button>
-                      {% endif %}
-                    {% endif %}
-                    {% if a.press_naver and a.press_naver != "" %}
-                      <a href="{{ a.press_naver }}" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
-                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="news.naver_news">네이버 뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
-                      </a>
-                    {% endif %}
-                    {% if a.paper and a.paper != "" %}
-                      <a class="ed-pill ed-pill--paper" href="{{ a.paper }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> <span data-i18n="news.related_paper">관련 논문</span></a>
-                    {% endif %}
-                    {% if a.gallery and a.gallery != "" %}
-                      <a class="ed-pill ed-pill--paper" href="{{ a.gallery | relative_url }}"><i class="fa-solid fa-images" aria-hidden="true"></i> <span data-i18n="news.related_gallery">관련 갤러리</span></a>
-                    {% endif %}
-                  </div>
-                {% endif %}
-                {% if a.img and a.img != "" %}
-                  </div>
-                {% endif %}
-              </li>
-            {% endif %}
+            {% include achievement_card.liquid item=a %}
           {% endfor %}
         </ul>
       </div>

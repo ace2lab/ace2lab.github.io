@@ -5353,6 +5353,28 @@ html[data-theme="dark"] .ed-press-card:hover {
   box-shadow: 0 8px 22px -12px rgba(0, 0, 0, 0.6);
 }
 
+.ed-award-card__thumbs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 0 0 110px;
+  width: 110px;
+}
+
+.ed-award-card__thumbs .ed-award-card__thumb {
+  flex: 0 0 auto;
+  width: 110px;
+  height: 142px;
+}
+
+.ed-award-card__thumbs .ed-award-card__thumb--ceremony {
+  height: 80px;
+}
+
+.ed-award-card__thumbs .ed-award-card__thumb--ceremony img {
+  object-position: center;
+}
+
 .ed-award-card__thumb {
   position: relative;
   flex: 0 0 110px;
@@ -5515,6 +5537,57 @@ html[data-theme="dark"] .ed-press-card:hover {
 
 .ed-award-card__press {
   margin-top: var(--ed-s1);
+}
+
+.ed-award-card__press-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+  margin-top: var(--ed-s1);
+  padding-top: var(--ed-s2);
+  border-top: 1px solid var(--ed-line);
+}
+
+.ed-award-card__press-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ed-award-card__press-primary {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--ed-ink);
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.ed-award-card__press-primary:hover {
+  opacity: 0.88;
+  text-decoration: none;
+}
+
+.ed-award-card__press-primary:focus-visible {
+  outline: 2px solid var(--ed-accent);
+  outline-offset: 2px;
+}
+
+.ed-award-card__press-primary .ed-ext-icon {
+  color: inherit;
+  opacity: 0.85;
+  font-size: 0.78em;
+}
+
+.ed-award-card__press-primary:hover .ed-ext-icon {
+  opacity: 1;
+}
+
+.ed-award-card__press-block .ed-press-links {
+  margin-top: 0;
 }
 
 .ed-press-links {
@@ -5764,6 +5837,21 @@ html[data-theme="dark"] .ed-pill--paper:hover {
   .ed-award-card {
     padding: var(--ed-s3);
     gap: var(--ed-s3);
+  }
+
+  .ed-award-card__thumbs {
+    flex: 0 0 88px;
+    width: 88px;
+    gap: 0.4rem;
+  }
+
+  .ed-award-card__thumbs .ed-award-card__thumb {
+    width: 88px;
+    height: 114px;
+  }
+
+  .ed-award-card__thumbs .ed-award-card__thumb--ceremony {
+    height: 66px;
   }
 
   .ed-award-card__thumb {

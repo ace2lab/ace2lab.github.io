@@ -2,7 +2,7 @@
 # Permanently excluded per PI decision (2026-12-29): Candidate A (Kim_2023_thermoelectric), Candidate B (todayenergy.kr idxno=297741),
 # Candidate C (me.yonsei.ac.kr/ko/news/press/2026-09-21-post-2), and HTTP-only 수도권일보 — do not re-propose in future audits.
 
-- no: 7
+- id: 7
   kind: press
   year: 2026
   title: "에너지화학공학과 김경진 학생, 생태관광 콘텐츠로 기후에너지환경부 장관상 수상 — 두 부처 장관상 연속 수상"
@@ -25,7 +25,7 @@
       url: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2432062"
   press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+김경진+생태관광"
 
-- no: 6
+- id: 6
   kind: press
   year: 2026
   title: "에너지화학공학과 학부생들, 장관상 상금 100만 원 학과 장학기금 기탁 — ‘38光땡’ 팀(김경진·이종민·이동건)"
@@ -39,7 +39,7 @@
   img_alt: "학과 발전기금(장학기금) 전달식 기념촬영 (왼쪽부터 김경진·이종민·이동건 학생, 김태욱 학과장)"
   gallery: "/gallery/#album-33"
 
-- no: 5
+- id: 5
   kind: press
   year: 2026
   title: "김경진(22학번, 4학년), 이종민(21학번, 4학년), 이동건(25학번, 2학년) 학생 “2026 한국화학공학회 Chem Frontier” 에서 2년 연속 장관상 (산업통상부) 수상"
@@ -64,7 +64,7 @@
       url: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2391314"
   press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+에너지화학공학과+2년+연속+장관상"
 
-- no: 4
+- id: 4
   kind: press
   year: 2025
   title: "안재빈(20학번, 4학년), 김성우(19학번, 4학년), 김민수(21학번, 3학년) 학생 “2025 한국화학공학회 Chem Frontier” 에서 장관상 (산업통상부) 수상"
@@ -93,7 +93,7 @@
       url: "https://www.iij.co.kr/news/articleView.html?idxno=362723"
   press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+안재빈+화학공학회+장관상"
 
-- no: 3
+- id: 3
   kind: press
   year: 2024
   title: "이동호(19학번, 4학년), 김다윈(20학번, 4학년), 안재빈(20학번, 3학년) 학생 “2024 한국화학공학회 Chem Frontier” 에서 대상 (롯데케미칼 대표이사) 수상"
@@ -128,7 +128,7 @@
       url: "https://www.iij.co.kr/news/articleView.html?idxno=333799"
   press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+이동호+화학공학회+대상"
 
-- no: 2
+- id: 2
   kind: press
   year: 2024
   title: "경북대-DGIST-충남대 눈 깜짝할 사이에 태양전지의 전기전도성 높이는 신기술 제시"
@@ -157,7 +157,7 @@
   press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+임창용+태양전지"
   paper: "/publications/#lee2024suppression"
 
-- no: 1
+- id: 1
   kind: press
   year: 2024
   title: "경북대-포스텍 '맥신' 기반 리튬이온전지 음극재 개발"
