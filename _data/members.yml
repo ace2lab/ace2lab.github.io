@@ -582,8 +582,8 @@
   group: ms
   order: 6
   name_ko: 강명서
-  name_en: Myeong Seo Kang
-  aliases_en: ["Myeongseo Kang", "MyungSeo Kang"]
+  name_en: Myeongseo Kang
+  aliases_en: ["MyungSeo Kang", "Myeong Seo Kang", "Myungseo Kang"]
   role_ko: 석사과정
   stat_role: 석사과정
   role_en: M.S. Student
@@ -698,6 +698,7 @@
   order: 4
   name_ko: 이동건
   name_en: Donggeon Lee
+  aliases_en: ["Dong Geon Lee", "Donggun Lee"]
   role_ko: 학부연구생
   role_en: Undergraduate Researcher
   email: 2025009732@knu.ac.kr
@@ -789,6 +790,7 @@
   order: 5
   name_ko: 팽창웅
   name_en: Changung Paeng
+  aliases_en: ["Changwoong Paeng"]
   degree: M.S.
   dept: KNU 미래과학기술융합학부 에너지 신소재・화학공학전공
   cohort: 2023
@@ -807,6 +809,7 @@
   order: 6
   name_ko: 안준혁
   name_en: Junhyuck Ahn
+  aliases_en: ["Junhyuk An"]
   degree: M.S.
   dept: KNU 미래과학기술융합학부 에너지 신소재・화학공학전공
   cohort: 2022

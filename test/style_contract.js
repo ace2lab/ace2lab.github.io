@@ -297,6 +297,242 @@ for (const { rel, fieldRe } of [
     });
 }
 
+// 9. Roster & Canonical Name Parity Contracts (pure Node.js stdlib; no external YAML parser)
+function parseMembersYml(ymlText) {
+  const unquote = (val) => {
+    const trimmed = val.trim();
+    if ((trimmed.startsWith('"') && trimmed.endsWith('"')) || (trimmed.startsWith("'") && trimmed.endsWith("'"))) {
+      return trimmed.slice(1, -1);
+    }
+    return trimmed;
+  };
+
+  const blocks = [];
+  let current = null;
+  for (const line of ymlText.split("\n")) {
+    if (/^- id:\s*/.test(line)) {
+      if (current) blocks.push(current);
+      current = [line];
+    } else if (current) {
+      current.push(line);
+    }
+  }
+  if (current) blocks.push(current);
+
+  return blocks.map((block) => {
+    const idMatch = block[0].match(/^- id:\s*(.+)$/);
+    const scalar = (key) => {
+      const re = new RegExp(`^  ${escapeRegExp(key)}:\\s*(.*)$`);
+      for (const ln of block) {
+        const m = ln.match(re);
+        if (m) return unquote(m[1]);
+      }
+      return "";
+    };
+
+    const aliases = [];
+    for (let i = 0; i < block.length; i++) {
+      const ln = block[i];
+      const inlineMatch = ln.match(/^  aliases_en:\s*\[(.*)\]\s*$/);
+      if (inlineMatch) {
+        const inner = inlineMatch[1].trim();
+        if (inner) {
+          for (const part of inner.split(",")) {
+            const val = unquote(part);
+            if (val) aliases.push(val);
+          }
+        }
+        break;
+      }
+      if (/^  aliases_en:\s*$/.test(ln)) {
+        for (let j = i + 1; j < block.length; j++) {
+          const itemMatch = block[j].match(/^(?:  |    )-\s+(.+)$/);
+          if (!itemMatch) break;
+          const val = unquote(itemMatch[1]);
+          if (val) aliases.push(val);
+        }
+        break;
+      }
+    }
+
+    const links = {};
+    const linksIdx = block.findIndex((ln) => /^  links:\s*$/.test(ln));
+    if (linksIdx !== -1) {
+      for (let j = linksIdx + 1; j < block.length; j++) {
+        const ln = block[j];
+        if (ln.trim() === "") continue;
+        const subMatch = ln.match(/^    ([a-z0-9_]+):\s*(.*)$/i);
+        if (!subMatch) break;
+        links[subMatch[1]] = unquote(subMatch[2]);
+      }
+    }
+
+    return {
+      id: idMatch ? unquote(idMatch[1]) : "",
+      group: scalar("group"),
+      name_ko: scalar("name_ko"),
+      name_en: scalar("name_en"),
+      aliases_en: aliases,
+      email: scalar("email"),
+      links,
+    };
+  });
+}
+
+if (exists("_data/members.yml")) {
+  const parsedMembers = parseMembersYml(read("_data/members.yml"));
+  const nonAiMembers = parsedMembers.filter((m) => m.group !== "ai" && m.id !== "ai");
+
+  // 9a. Standalone: Every name_en and aliases_en (excluding group: ai / id: ai) must appear in author_enrichment.js labMembers
+  if (exists("assets/js/author_enrichment.js")) {
+    const jsRaw = read("assets/js/author_enrichment.js");
+    const arrMatch = jsRaw.match(/(?:var|let|const)\s+labMembers\s*=\s*\[([\s\S]*?)\];/);
+    if (!arrMatch) {
+      failures.push("`assets/js/author_enrichment.js` is missing `labMembers` array.");
+    } else {
+      const jsNames = new Set();
+      for (const strMatch of arrMatch[1].matchAll(/"([^"]+)"|'([^']+)'/g)) {
+        const name = (strMatch[1] || strMatch[2] || "").trim();
+        if (name) jsNames.add(name);
+      }
+      for (const member of nonAiMembers) {
+        const expectedNames = [member.name_en, ...member.aliases_en].filter(Boolean);
+        for (const name of expectedNames) {
+          if (!jsNames.has(name)) {
+            failures.push(`\`assets/js/author_enrichment.js\` \`labMembers\` is missing \`${name}\` (from \`_data/members.yml\` \`${member.id}\`).`);
+          }
+        }
+      }
+    }
+  }
+
+  // 9b. Standalone: _news/*.md summary_en, summary_ja, summary_zh must not use deprecated aliases_en when canonical name_en exists
+  const aliasGuards = [];
+  for (const member of nonAiMembers) {
+    if (!member.name_en || member.aliases_en.length === 0) continue;
+    for (const alias of member.aliases_en) {
+      if (alias && alias !== member.name_en) {
+        aliasGuards.push({
+          id: member.id,
+          canonical: member.name_en,
+          alias,
+          re: new RegExp(`(?<![A-Za-z0-9])${escapeRegExp(alias)}(?![A-Za-z0-9])`),
+        });
+      }
+    }
+  }
+
+  if (aliasGuards.length > 0) {
+    for (const relNews of collectFiles("_news", /\.md$/)) {
+      const lines = read(relNews).split("\n");
+      const hasFrontmatter = lines.length > 0 && lines[0].trim() === "---";
+      let inFrontmatter = hasFrontmatter;
+      let inSummary = false;
+      for (let idx = 0; idx < lines.length; idx++) {
+        const ln = lines[idx];
+        if (idx === 0 && hasFrontmatter) continue;
+        if (inFrontmatter) {
+          if (ln.trim() === "---") {
+            inFrontmatter = false;
+            inSummary = false;
+            continue;
+          }
+          if (/^summary_(?:en|ja|zh)\s*:/.test(ln)) {
+            inSummary = true;
+          } else if (/^[A-Za-z0-9_-]+\s*:/.test(ln)) {
+            inSummary = false;
+            continue;
+          } else if (!inSummary) {
+            continue;
+          }
+        }
+        for (const guard of aliasGuards) {
+          if (guard.re.test(ln)) {
+            failures.push(
+              `\`${relNews}:${idx + 1}\` uses deprecated alias \`${guard.alias}\` instead of canonical \`${guard.canonical}\` (\`${guard.id}\`).`
+            );
+          }
+        }
+      }
+    }
+  }
+
+  // 9c. Workspace-aware check: active members in _data/members.yml must match ../../configs/roster_cache.json
+  const rosterCachePath = path.resolve(root, "../../configs/roster_cache.json");
+  if (fs.existsSync(rosterCachePath)) {
+    const cache = JSON.parse(fs.readFileSync(rosterCachePath, "utf8"));
+    const activeGroups = new Set(["pi", "phd", "ms", "ug"]);
+    const webActive = parsedMembers.filter((m) => activeGroups.has(m.group));
+    const webById = new Map(webActive.map((m) => [m.id, m]));
+    const webByKo = new Map(webActive.map((m) => [m.name_ko, m]));
+
+    const cacheMembers = Array.isArray(cache.members) ? cache.members : [];
+    const seenWebIds = new Set();
+
+    for (const rec of cacheMembers) {
+      const gitOwned = rec.git_owned || {};
+      const websiteId = String(gitOwned.website_id || "").trim();
+      const ko = String(rec.name_ko || "").trim();
+      const webMember = (websiteId && webById.get(websiteId)) || (ko && webByKo.get(ko));
+      if (!webMember) {
+        failures.push(`\`_data/members.yml\` is missing active member \`${ko || websiteId}\` from \`configs/roster_cache.json\`.`);
+        continue;
+      }
+      seenWebIds.add(webMember.id);
+
+      const canonicalEn = String(gitOwned.canonical_en || rec.name_en || "").trim();
+      if (webMember.name_en !== canonicalEn) {
+        failures.push(
+          `\`_data/members.yml\` \`${webMember.id}\` \`name_en\` (${webMember.name_en}) != \`configs/roster_cache.json\` (${canonicalEn}).`
+        );
+      }
+
+      const expectedAliases = (gitOwned.pub_aliases || []).map((s) => String(s).trim()).filter((s) => s && s !== canonicalEn);
+      if (JSON.stringify(webMember.aliases_en) !== JSON.stringify(expectedAliases)) {
+        failures.push(
+          `\`_data/members.yml\` \`${webMember.id}\` \`aliases_en\` (${JSON.stringify(webMember.aliases_en)}) != \`configs/roster_cache.json\` (${JSON.stringify(expectedAliases)}).`
+        );
+      }
+
+      const expectedEmail = String(rec.knu_email || "").trim();
+      if (webMember.email !== expectedEmail) {
+        failures.push(
+          `\`_data/members.yml\` \`${webMember.id}\` \`email\` (${JSON.stringify(webMember.email)}) != \`configs/roster_cache.json\` (${JSON.stringify(expectedEmail)}).`
+        );
+      }
+
+      if (webMember.group === "pi") {
+        if (Object.prototype.hasOwnProperty.call(webMember.links, "gmail")) {
+          failures.push(`\`_data/members.yml\` PI \`${webMember.id}\` must NOT expose \`links.gmail\`.`);
+        }
+      } else {
+        const expectedGmail = String(rec.gmail || "").trim();
+        const actualGmail = String(webMember.links.gmail || "").trim();
+        if (actualGmail !== expectedGmail) {
+          failures.push(
+            `\`_data/members.yml\` \`${webMember.id}\` \`links.gmail\` (${JSON.stringify(actualGmail)}) != \`configs/roster_cache.json\` (${JSON.stringify(expectedGmail)}).`
+          );
+        }
+      }
+
+      const rawOrcid = String(rec.orcid || "").trim();
+      const expectedOrcid = rawOrcid ? `https://orcid.org/${rawOrcid}` : "";
+      const actualOrcid = String(webMember.links.orcid || "").trim();
+      if (actualOrcid !== expectedOrcid) {
+        failures.push(
+          `\`_data/members.yml\` \`${webMember.id}\` \`links.orcid\` (${JSON.stringify(actualOrcid)}) != \`configs/roster_cache.json\` (${JSON.stringify(expectedOrcid)}).`
+        );
+      }
+    }
+
+    for (const webMember of webActive) {
+      if (!seenWebIds.has(webMember.id)) {
+        failures.push(`\`_data/members.yml\` active member \`${webMember.id}\` is absent from \`configs/roster_cache.json\`.`);
+      }
+    }
+  }
+}
+
 if (failures.length > 0) {
   console.error("Starter style contract check failed:");
   failures.forEach((message) => console.error(`- ${message}`));
