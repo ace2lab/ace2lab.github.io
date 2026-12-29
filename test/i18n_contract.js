@@ -389,11 +389,26 @@ if (fs.existsSync(siteDir)) {
       fail("_site/members/index.html missing <template id='ach-jaebin-an'>.");
     } else {
       const coverCount = (jaebinTpl[1].match(/ach-item__tag--cover/g) || []).length;
-      if (coverCount !== 2) {
-        fail(`_site/members/index.html ach-jaebin-an expected 2 Front Cover badges (.ach-item__tag--cover), found ${coverCount}.`);
+      if (coverCount !== 3) {
+        fail(`_site/members/index.html ach-jaebin-an expected 3 Front Cover badges (.ach-item__tag--cover), found ${coverCount}.`);
       }
       if (!jaebinTpl[1].includes("https://doi.org/10.1002/smll.74205")) {
         fail("_site/members/index.html ach-jaebin-an missing canonical Small 2026 DOI (10.1002/smll.74205).");
+      }
+      if (!jaebinTpl[1].includes("https://doi.org/10.26599/JAC.2026.9221434")) {
+        fail("_site/members/index.html ach-jaebin-an missing canonical JAC DOI (10.26599/JAC.2026.9221434).");
+      }
+    }
+    const huijinTpl = mHtml.match(/<template\s+id=["']ach-huijin-lee-res["'][^>]*>([\s\S]*?)<\/template>/i);
+    if (!huijinTpl) {
+      fail("_site/members/index.html missing <template id='ach-huijin-lee-res'>.");
+    } else {
+      const huijinCoverCount = (huijinTpl[1].match(/ach-item__tag--cover/g) || []).length;
+      if (huijinCoverCount < 1) {
+        fail(`_site/members/index.html ach-huijin-lee-res expected >= 1 Front Cover badge (.ach-item__tag--cover), found ${huijinCoverCount}.`);
+      }
+      if (!huijinTpl[1].includes("https://doi.org/10.26599/JAC.2026.9221434")) {
+        fail("_site/members/index.html ach-huijin-lee-res missing canonical JAC DOI (10.26599/JAC.2026.9221434).");
       }
     }
   }
