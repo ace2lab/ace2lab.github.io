@@ -4,18 +4,7 @@
 # image   = relative path under assets/img/covers/
 # toc_url = publisher official issue TOC URL
 # pi      = PI filter binding (yim, kim, or yim kim)
-# Pending cover art (e.g. ahn2026topochemical) is added here only once the final image is delivered.
-- key: lee2026kinetic
-  journal: Journal of Advanced Ceramics
-  volume: 16
-  issue: 2
-  date: 2027-02-01
-  title: "Kinetic Freezing of Metastable TiO₂ on Ti₃C₂Tₓ MXene via Interlayer Latent-Heat-Buffered Photothermal Shock"
-  doi: 10.26599/JAC.2026.9221434
-  toc_url: "https://www.sciopen.com/article/10.26599/JAC.2026.9221434"
-  image: /assets/img/covers/jac_2027_vol16_issue2.jpg
-  pi: "yim kim"
-
+# Pending cover art (e.g. ahn2026topochemical, lee2026kinetic) is added here only once the issue is officially published.
 - key: Lee_2026_tactile
   journal: Small
   volume: 22
