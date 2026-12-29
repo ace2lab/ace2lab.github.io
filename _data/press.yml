@@ -1,5 +1,26 @@
 # ACE² Lab Media Press Coverage
 
+- no: 7
+  kind: press
+  year: 2026
+  title: "에너지화학공학과 김경진 학생, 생태관광 콘텐츠로 기후에너지환경부 장관상 수상 — 두 부처 장관상 연속 수상"
+  url: "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1339123&btin.appl_no=000000&btin.page=1&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=214"
+  media: "경북대학교 포토뉴스"
+  date: "2026.12.28"
+  img: "assets/img/awards/award_2026_gyeongjin_kim_mcee_ceremony.jpg"
+  img_type: "시상식 언론보도"
+  img_title: "제13기 생태관광 영리더스클럽 최우수상(기후에너지환경부장관상) 시상식"
+  img_recipient: "김경진"
+  img_alt: "제13기 생태관광 영리더스클럽 최우수상(기후에너지환경부장관상) 시상식 기념촬영 (김경진 학생, 오기석 한국생태관광협회 부장)"
+  extra_links:
+    - media: "베리타스알파"
+      url: "https://www.veritas-a.com/news/articleView.html?idxno=645235"
+    - media: "뉴시스"
+      url: "https://www.newsis.com/view/NISX20261228_0003926325"
+    - media: "웹이코노미"
+      url: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2432062"
+  press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+김경진+생태관광"
+
 - no: 6
   kind: press
   year: 2026

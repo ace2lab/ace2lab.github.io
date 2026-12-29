@@ -7,6 +7,16 @@
   year: 2026
   img: assets/img/awards/award_2026_gyeongjin_kim_mcee.jpg
   img_pos: "center top"
+  press: "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1339123&btin.appl_no=000000&btin.page=1&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=214"
+  press_media: "경북대학교 포토뉴스"
+  press_naver: "https://search.naver.com/search.naver?where=news&query=경북대+김경진+생태관광"
+  press_extra:
+    - media: "베리타스알파"
+      url: "https://www.veritas-a.com/news/articleView.html?idxno=645235"
+    - media: "뉴시스"
+      url: "https://www.newsis.com/view/NISX20261228_0003926325"
+    - media: "웹이코노미"
+      url: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2432062"
 - type: 우수 포스터 발표상
   kind: award
   title: GMXC2026 (Global MXENE and 2D Materials Conference 2026)
