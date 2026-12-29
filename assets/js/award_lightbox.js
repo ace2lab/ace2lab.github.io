@@ -1,8 +1,38 @@
-/* award_lightbox.js — Certificate viewer for the News page.
+/* award_lightbox.js — Certificate viewer and press-link disclosure for News & Chem Frontier pages.
    Opens the original image in a native <dialog> with an award metadata header, a fit / actual-size toggle,
-   and Prev / Next navigation (buttons, arrow keys, swipe) across every certificate in the page. */
+   and Prev / Next navigation (buttons, arrow keys, swipe) across every certificate in the page.
+   Also handles delegated progressive disclosure ([data-press-more]) for overflow press-outlet pills. */
 (function () {
   "use strict";
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest("[data-press-more]") : null;
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+
+    var expanded = btn.getAttribute("aria-expanded") !== "true";
+    btn.setAttribute("aria-expanded", String(expanded));
+
+    var container = btn.closest(".ed-press-links");
+    if (container) {
+      var overflowLinks = container.querySelectorAll(".ed-pill--overflow");
+      for (var i = 0; i < overflowLinks.length; i++) {
+        overflowLinks[i].hidden = !expanded;
+      }
+    }
+
+    var expandLabel = btn.querySelector(".ed-press-more__expand");
+    var collapseLabel = btn.querySelector(".ed-press-more__collapse");
+    if (expandLabel) expandLabel.hidden = expanded;
+    if (collapseLabel) collapseLabel.hidden = !expanded;
+
+    var icon = btn.querySelector("i");
+    if (icon) {
+      icon.classList.toggle("fa-plus", !expanded);
+      icon.classList.toggle("fa-minus", expanded);
+    }
+  });
 
   var dialog = document.getElementById("award-lightbox");
   if (!dialog || typeof dialog.showModal !== "function") return;

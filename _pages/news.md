@@ -305,10 +305,18 @@ ace2_editorial: true
                   <div class="ed-press-links">
                     {% if a.extra_links %}
                       {% for ex in a.extra_links %}
-                        <a href="{{ ex.url }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+                        <a href="{{ ex.url }}" target="_blank" rel="noopener" class="ed-pill ed-pill--press{% if forloop.index > 4 %} ed-pill--overflow{% endif %}"{% if forloop.index > 4 %} hidden{% endif %}>
                           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>{{ ex.media | escape }}</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
                         </a>
                       {% endfor %}
+                      {% if a.extra_links.size > 4 %}
+                        {% assign hidden_count = a.extra_links.size | minus: 4 %}
+                        <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
+                          <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                          <span class="ed-press-more__expand" data-i18n-ko="+{{ hidden_count }}건 더 보기" data-i18n-en="+{{ hidden_count }} more" data-i18n-ja="他{{ hidden_count }}件を表示" data-i18n-zh="展开其余{{ hidden_count }}篇">+{{ hidden_count }}건 더 보기</span>
+                          <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
+                        </button>
+                      {% endif %}
                     {% endif %}
                     {% if a.press_naver and a.press_naver != "" %}
                       <a href="{{ a.press_naver }}" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">

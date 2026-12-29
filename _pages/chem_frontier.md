@@ -197,6 +197,9 @@ ace2_editorial: true
         <a href="https://www.imaeil.com/page/view/2026112514504322854" target="_blank" rel="noopener" class="ed-pillar__crosslink">
           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>매일신문 공식 언론보도 기사 전문 보기 ↗</span>
         </a>
+        <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1338856&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>경북대학교 포토뉴스 보도 보기 ↗</span>
+        </a>
         <a href="https://www.veritas-a.com/news/articleView.html?idxno=639248" target="_blank" rel="noopener" class="ed-pillar__crosslink">
           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>베리타스알파 보도 보기 ↗</span>
         </a>
@@ -255,6 +258,15 @@ ace2_editorial: true
         <a href="https://www.etnews.com/20251118000380" target="_blank" rel="noopener" class="ed-pillar__crosslink">
           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>전자신문 공식 언론보도 기사 전문 보기 ↗</span>
         </a>
+        <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1335896&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>경북대학교 포토뉴스 보도 보기 ↗</span>
+        </a>
+        <a href="https://www.imaeil.com/page/view/2025111818271371443" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>매일신문 보도 보기 ↗</span>
+        </a>
+        <a href="https://www.veritas-a.com/news/articleView.html?idxno=583686" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>베리타스알파 보도 보기 ↗</span>
+        </a>
         <a href="{{ '/research/' | relative_url }}#energy-storage" class="ed-pillar__crosslink">
           <i class="fa-solid fa-battery-full" aria-hidden="true"></i> <span>연계 연구분야: 에너지 저장 및 기능성 소재 (Pillar 01) 보기 →</span>
         </a>
@@ -300,6 +312,15 @@ ace2_editorial: true
       <div class="ed-pillar__footer-action">
         <a href="https://www.newsis.com/view/NISX20241105_0002947119" target="_blank" rel="noopener" class="ed-pillar__crosslink">
           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>뉴시스(Newsis) 공식 언론보도 기사 전문 보기 ↗</span>
+        </a>
+        <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1333062&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>경북대학교 포토뉴스 보도 보기 ↗</span>
+        </a>
+        <a href="https://www.kbmaeil.com/article/202411060410100" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>경북매일 보도 보기 ↗</span>
+        </a>
+        <a href="https://www.veritas-a.com/news/articleView.html?idxno=527564" target="_blank" rel="noopener" class="ed-pillar__crosslink">
+          <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>베리타스알파 보도 보기 ↗</span>
         </a>
         <a href="{{ '/research/' | relative_url }}#sensors" class="ed-pillar__crosslink">
           <i class="fa-solid fa-wave-square" aria-hidden="true"></i> <span>연계 연구분야: 유연 센서 및 스마트 소자 (Pillar 03) 보기 →</span>
@@ -402,6 +423,9 @@ ace2_editorial: true
             <a href="https://www.imaeil.com/page/view/2026112514504322854" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
               <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>매일신문</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
             </a>
+            <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1338856&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북대학교 포토뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
             <a href="https://www.veritas-a.com/news/articleView.html?idxno=639248" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
               <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
             </a>
@@ -448,9 +472,20 @@ ace2_editorial: true
             <div><dt><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span class="ed-sr">Issuer</span></dt><dd data-i18n-term>산업통상부 장관</dd></div>
             <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i><span class="ed-sr">Date</span></dt><dd><time datetime="2025-11-07">2025.11.07</time></dd></div>
           </dl>
-          <a href="https://www.etnews.com/20251118000380" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
-            <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>전자신문</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
-          </a>
+          <div class="ed-press-links">
+            <a href="https://www.etnews.com/20251118000380" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>전자신문</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1335896&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북대학교 포토뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.imaeil.com/page/view/2025111818271371443" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>매일신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.veritas-a.com/news/articleView.html?idxno=583686" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </li>
 
@@ -490,9 +525,20 @@ ace2_editorial: true
             <div><dt><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span class="ed-sr">Issuer</span></dt><dd data-i18n-term>롯데케미칼(주) 대표이사</dd></div>
             <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i><span class="ed-sr">Date</span></dt><dd><time datetime="2024-10-31">2024.10.31</time></dd></div>
           </dl>
-          <a href="https://www.newsis.com/view/NISX20241105_0002947119" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
-            <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>뉴시스</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
-          </a>
+          <div class="ed-press-links">
+            <a href="https://www.newsis.com/view/NISX20241105_0002947119" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n="news.press_badge">언론보도</span> (<span data-i18n-term>뉴시스</span>) <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1333062&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북대학교 포토뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.kbmaeil.com/article/202411060410100" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북매일</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.veritas-a.com/news/articleView.html?idxno=527564" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-award-card__press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </li>
 
@@ -577,13 +623,27 @@ ace2_editorial: true
             <a href="https://www.imaeil.com/page/view/2026112514504322854" target="_blank" rel="noopener">김경진(22학번, 4학년), 이종민(21학번, 4학년), 이동건(25학번, 2학년) 학생 “2026 한국화학공학회 Chem Frontier” 에서 2년 연속 장관상 (산업통상부) 수상 <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
           </h4>
           <div class="ed-press-links">
+            <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1338856&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북대학교 포토뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
             <a href="https://www.veritas-a.com/news/articleView.html?idxno=639248" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
               <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
             </a>
             <a href="https://www.lecturernews.com/news/articleView.html?idxno=214679" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
               <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>한국강사신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
             </a>
-            <a href="https://search.naver.com/search.naver?where=news&query=경북대+에너지화학공학과+2년+연속+장관상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
+            <a href="https://www.dhinsight.co.kr/news/articleView.html?idxno=27587" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>대학IN</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.webeconomy.co.kr/news/articleView.html?idxno=2391314" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>웹이코노미</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
+              <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              <span class="ed-press-more__expand" data-i18n-ko="+1건 더 보기" data-i18n-en="+1 more" data-i18n-ja="他1件を表示" data-i18n-zh="展开其余1篇">+1건 더 보기</span>
+              <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
+            </button>
+            <a href="https://search.naver.com/search.naver?where=news&amp;query=경북대+에너지화학공학과+2년+연속+장관상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
               <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="news.naver_news">네이버 뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
             </a>
           </div>
@@ -626,6 +686,37 @@ ace2_editorial: true
           <h4 class="ed-press-card__title">
             <a href="https://www.etnews.com/20251118000380" target="_blank" rel="noopener">안재빈(20학번, 4학년), 김성우(19학번, 4학년), 김민수(21학번, 3학년) 학생 “2025 한국화학공학회 Chem Frontier” 에서 장관상 (산업통상부) 수상 <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
           </h4>
+          <div class="ed-press-links">
+            <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1335896&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북대학교 포토뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.imaeil.com/page/view/2025111818271371443" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>매일신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.idaegu.co.kr/news/articleView.html?idxno=532193" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>대구신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.veritas-a.com/news/articleView.html?idxno=583686" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.hansbiz.co.kr/news/articleView.html?idxno=792568" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>한스경제</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.kbsm.net/news/view.php?idx=497716" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.iij.co.kr/news/articleView.html?idxno=362723" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>국제i저널</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
+              <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              <span class="ed-press-more__expand" data-i18n-ko="+3건 더 보기" data-i18n-en="+3 more" data-i18n-ja="他3件を表示" data-i18n-zh="展开其余3篇">+3건 더 보기</span>
+              <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
+            </button>
+            <a href="https://search.naver.com/search.naver?where=news&amp;query=경북대+안재빈+화학공학회+장관상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="news.naver_news">네이버 뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </li>
 
@@ -665,6 +756,46 @@ ace2_editorial: true
           <h4 class="ed-press-card__title">
             <a href="https://www.newsis.com/view/NISX20241105_0002947119" target="_blank" rel="noopener">이동호(19학번, 4학년), 김다윈(20학번, 4학년), 안재빈(20학번, 3학년) 학생 “2024 한국화학공학회 Chem Frontier” 에서 대상 (롯데케미칼 대표이사) 수상 <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span></a>
           </h4>
+          <div class="ed-press-links">
+            <a href="https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&amp;btin.bbs_cde=28&amp;btin.doc_no=1333062&amp;btin.appl_no=000000&amp;menu_idx=214" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북대학교 포토뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.kbmaeil.com/article/202411060410100" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북매일</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.idaegu.co.kr/news/articleView.html?idxno=480712" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>대구신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.veritas-a.com/news/articleView.html?idxno=527564" target="_blank" rel="noopener" class="ed-pill ed-pill--press">
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>베리타스알파</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.kyosu.net/news/articleView.html?idxno=126940" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>교수신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.kukinews.com/article/view/kuk202411050206" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>쿠키뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.kbsm.net/news/view.php?idx=452513" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>경북신문</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.dkilbo.com/news/articleView.html?idxno=468284" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>대경일보</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.newsfreezone.co.kr/news/articleView.html?idxno=594536" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>뉴스프리존</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <a href="https://www.iij.co.kr/news/articleView.html?idxno=333799" target="_blank" rel="noopener" class="ed-pill ed-pill--press ed-pill--overflow" hidden>
+              <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span data-i18n-term>국제i저널</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+            <button type="button" class="ed-pill ed-pill--more" data-press-more aria-expanded="false">
+              <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              <span class="ed-press-more__expand" data-i18n-ko="+6건 더 보기" data-i18n-en="+6 more" data-i18n-ja="他6件を表示" data-i18n-zh="展开其余6篇">+6건 더 보기</span>
+              <span class="ed-press-more__collapse" hidden data-i18n-ko="접기" data-i18n-en="Show less" data-i18n-ja="折りたたむ" data-i18n-zh="收起">접기</span>
+            </button>
+            <a href="https://search.naver.com/search.naver?where=news&amp;query=경북대+이동호+화학공학회+대상" target="_blank" rel="noopener" class="ed-pill ed-pill--naver">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="news.naver_news">네이버 뉴스</span> <i class="fa-solid fa-arrow-up-right-from-square ed-ext-icon" aria-hidden="true"></i><span class="ed-sr"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </li>
     </ul>

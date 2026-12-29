@@ -3015,3 +3015,98 @@ terms:
     en: "WebEconomy"
     ja: "ウェブエコノミー (WebEconomy)"
     zh: "WebEconomy"
+  "대학IN":
+    ko: "대학IN"
+    en: "Daehak IN"
+    ja: "大学IN"
+    zh: "大学IN"
+  "대구신문":
+    ko: "대구신문"
+    en: "Daegu Shinmun"
+    ja: "大邱新聞"
+    zh: "大邱新闻"
+  "한스경제":
+    ko: "한스경제"
+    en: "Hans Economy"
+    ja: "ハンス経済"
+    zh: "韩斯经济"
+  "경북신문":
+    ko: "경북신문"
+    en: "Gyeongbuk Shinmun"
+    ja: "慶北新聞"
+    zh: "庆北新闻"
+  "국제i저널":
+    ko: "국제i저널"
+    en: "International i-Journal"
+    ja: "国際iジャーナル"
+    zh: "国际i期刊"
+  "교수신문":
+    ko: "교수신문"
+    en: "Kyosu Shinmun"
+    ja: "教授新聞"
+    zh: "教授新闻"
+  "쿠키뉴스":
+    ko: "쿠키뉴스"
+    en: "Kuki News"
+    ja: "クッキーニュース (Kuki News)"
+    zh: "Kuki News"
+  "파이낸셜뉴스":
+    ko: "파이낸셜뉴스"
+    en: "Financial News"
+    ja: "ファイナンシャルニュース"
+    zh: "韩国金融新闻"
+  "헤럴드경제":
+    ko: "헤럴드경제"
+    en: "Herald Economy"
+    ja: "ヘラルド経済"
+    zh: "先驱经济"
+  "BBS불교방송":
+    ko: "BBS불교방송"
+    en: "BBS News"
+    ja: "BBS仏教放送"
+    zh: "BBS佛教广播"
+  "뉴데일리 대구경북":
+    ko: "뉴데일리 대구경북"
+    en: "NewDaily Daegu-Gyeongbuk"
+    ja: "ニューデイリー大邱慶北"
+    zh: "NewDaily 大邱庆北"
+  "노컷뉴스":
+    ko: "노컷뉴스"
+    en: "NoCut News"
+    ja: "ノーカットニュース (NoCut News)"
+    zh: "NoCut News"
+  "경북일보":
+    ko: "경북일보"
+    en: "Kyongbuk Ilbo"
+    ja: "慶北日報"
+    zh: "庆北日报"
+  "대구일보":
+    ko: "대구일보"
+    en: "Daegu Ilbo"
+    ja: "大邱日報"
+    zh: "大邱日报"
+  "포항공과대학교 GIFT":
+    ko: "포항공과대학교 GIFT"
+    en: "POSTECH GIFT"
+    ja: "浦項工科大学校 GIFT"
+    zh: "浦项科技大学 GIFT"
+  "대학저널":
+    ko: "대학저널"
+    en: "Daehak Journal"
+    ja: "大学ジャーナル"
+    zh: "大学期刊"
+  "아시아투데이":
+    ko: "아시아투데이"
+    en: "Asia Today"
+    ja: "アジアトゥデイ (Asia Today)"
+    zh: "亚洲今日 (Asia Today)"
+  "NSP통신":
+    ko: "NSP통신"
+    en: "NSP News Agency"
+    ja: "NSP通信"
+    zh: "NSP通讯社"
+  "시대신문":
+    ko: "시대신문"
+    en: "Sidae Shinmun"
+    ja: "時代新聞"
+    zh: "时代新闻"
