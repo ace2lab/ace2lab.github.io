@@ -46,9 +46,11 @@ Last updated: 2026-12
 
 ## Core Research Pillars
 
-- [Pillar 01 — Advanced Energy Storage & Nanomaterials (차세대 에너지 저장 및 기능성 나노소재)](https://ace2.knu.ac.kr/research/#energy-storage): Hybrid coin-cell supercapacitors (Co-MOF/Ni-Co sulfide nanopetal arrays, IPL/laser-processed Co3O4 and Co(OH)2 electrodes), porous 2D Ti3C2Tx and vanadium MXene/TiO2 nanocomposite anodes for Li-ion batteries, V2O5-WO3/TiO2 SCR catalysts, and additive manufacturing alloy durability.
-- [Pillar 02 — Ultrafast Photonic Nanomanufacturing (초고속 펄스광 IPL 광열 나노공정)](https://ace2.knu.ac.kr/research/#photonic): Millisecond xenon flash lamp annealing (Intense Pulsed Light, IPL) for room-temperature sintering of oxidation-resistant Cu-Ag electrodes, VO2 phase-transition thermochromic films, colloidal quantum dot surface trap healing, and flashlight/laser-induced graphene (FIG/LIG).
-- [Pillar 03 — Flexible Sensors & Bio-Environmental Devices (유연 센서 및 생체·환경 모니터링 소자)](https://ace2.knu.ac.kr/research/#sensors): Multi-layered MXene/mulberry-paper (Hanji) flexible tactile sensors for real-time CPR feedback, LIG respiration humidity sensors, machine-learning-assisted nanostructured electronic nose (E-nose) arrays for exhaled NO/NO2/NH3 breath diagnosis, and MOF-functionalized QCM/microcantilever resonators.
+- [Pillar 01 — 2D MXene Synthesis (2D MXene 나노소재 합성)](https://ace2.knu.ac.kr/research/#mxene): Microwave-accelerated etching of Ti3AlC2 MAX phase into Ti3C2Tx MXene with targeted byproduct purification (Inorg. Chem. 2026), colloidal dispersions and freestanding films, and MXene/oxide heterostructures such as metastable TiO2 on Ti3C2Tx (J. Adv. Ceram. 2026).
+- [Pillar 02 — Multidimensional Functional Nanomaterials (다차원 기능성 나노소재 합성)](https://ace2.knu.ac.kr/research/#nanomaterials): 0D metal and metal-oxide nanoparticles, 1D electrospun nanofibers and CNTs, 2D graphene, and 3D porous MOFs (laser-activated HKUST-1 for CO2/CH4 adsorption, Small 2026; rGO/Pd-sensitized hollow SnO2, Appl. Surf. Sci. 2025), plus V2O5-WO3/TiO2 De-NOx SCR catalysts and additive manufacturing alloy durability.
+- [Pillar 03 — Xenon IPL Nanomanufacturing (초고속 펄스광 IPL 나노공정)](https://ace2.knu.ac.kr/research/#photonic): Millisecond xenon flash lamp annealing (Intense Pulsed Light, IPL) for room-temperature sintering of oxidation-resistant Cu-Ag electrodes, VO2 phase-transition thermochromic films, colloidal quantum dot surface trap healing, and flashlight/laser-induced graphene (FIG/LIG).
+- [Pillar 04 — Battery & Supercapacitor (배터리 · 슈퍼커패시터)](https://ace2.knu.ac.kr/research/#energy-storage): Hybrid coin-cell supercapacitors (Co-MOF/Ni-Co sulfide nanopetal arrays, IPL/laser-processed Co3O4 and Co(OH)2 electrodes) and porous 2D Ti3C2Tx and vanadium MXene/TiO2 nanocomposite anodes for Li-ion batteries.
+- [Pillar 05 — Gas & Flexible Sensors (가스센서 · 유연센서)](https://ace2.knu.ac.kr/research/#sensors): Multi-layered MXene/mulberry-paper (Hanji) flexible tactile sensors for real-time CPR feedback, LIG respiration humidity sensors, machine-learning-assisted nanostructured electronic nose (E-nose) arrays for exhaled NO/NO2/NH3 breath diagnosis, and MOF-functionalized QCM/microcantilever resonators.
 
 ## Key Honors & Achievements (Updated through 2026-12)
 
@@ -60,7 +62,7 @@ Last updated: 2026-12
 
 - [Home & Lab Overview (소개 및 연락처)](https://ace2.knu.ac.kr/): Mission, Co-PI showcase, core research areas, AI executive concierge (Jian Lee), latest news, selected publications, and contact/location (`https://ace2.knu.ac.kr/#contact`).
 - [Members & Recruitment (연구실 구성원)](https://ace2.knu.ac.kr/members/): Co-PI CVs (`#yim`, `#kim`), current Ph.D./M.S. graduate students and undergraduate researchers (`#members`), alumni (`#alumni`), former interns (`#interns`), and recruitment guide (`#join`).
-- [Research Areas (핵심 연구분야)](https://ace2.knu.ac.kr/research/): Detailed technical descriptions, representative figures, and DOIs across the 3 research pillars.
+- [Research Areas (핵심 연구분야)](https://ace2.knu.ac.kr/research/): Detailed technical descriptions, representative figures, and DOIs across the 5 research pillars.
 - [Research Facilities (보유 연구장비)](https://ace2.knu.ac.kr/facilities/): {{ site.data.facilities.size }} instruments across synthesis/photonic processing (PSTEK IPL system, electrospinning, glove box), sample prep, electrochemical/gas characterization (potentiostats, SMU, Mini-SEM, FT-IR, BET, GC/HPLC), and safety infrastructure.
 - [Publications & Patents (논문·특허·발표)](https://ace2.knu.ac.kr/publications/): Full searchable bibliography (`#journals`, `#domestic`, `#patents`, `#talks`).
 - [Awards & Press (수상 및 언론보도)](https://ace2.knu.ac.kr/news/): Chronological record of {{ site.data.awards.size }} awards and {{ site.data.press.size }} media press coverages.

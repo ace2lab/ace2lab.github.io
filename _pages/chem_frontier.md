@@ -138,7 +138,7 @@ ace2_editorial: true
         <div class="sim-card__action">
           <span class="sim-card__client-note"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> 경북대학교 과학기술대학 에너지화학공학과 (상주캠퍼스 7호관)</span>
           <a href="{{ '/research/' | relative_url }}" class="sim-btn-launch">
-            <i class="fa-solid fa-flask" aria-hidden="true"></i> <span>연구실 3대 핵심 연구분야 보기</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            <i class="fa-solid fa-flask" aria-hidden="true"></i> <span>연구실 5대 핵심 연구분야 보기</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -207,7 +207,7 @@ ace2_editorial: true
           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>한국강사신문 보도 보기 ↗</span>
         </a>
         <a href="{{ '/research/' | relative_url }}#photonic" class="ed-pillar__crosslink">
-          <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span>연계 연구분야: 초고속 광열 나노공정 (Pillar 02) 보기 →</span>
+          <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span>연계 연구분야: 초고속 펄스광(IPL) 나노공정 (Pillar 03) 보기 →</span>
         </a>
         <a href="{{ '/gallery/' | relative_url }}#album-33" class="ed-pillar__crosslink">
           <i class="fa-solid fa-images" aria-hidden="true"></i> <span>학과 발전기금 전달식 갤러리 →</span>
@@ -268,7 +268,7 @@ ace2_editorial: true
           <i class="fa-solid fa-newspaper" aria-hidden="true"></i> <span>베리타스알파 보도 보기 ↗</span>
         </a>
         <a href="{{ '/research/' | relative_url }}#energy-storage" class="ed-pillar__crosslink">
-          <i class="fa-solid fa-battery-full" aria-hidden="true"></i> <span>연계 연구분야: 에너지 저장 및 기능성 소재 (Pillar 01) 보기 →</span>
+          <i class="fa-solid fa-battery-full" aria-hidden="true"></i> <span>연계 연구분야: 배터리 · 슈퍼커패시터 (Pillar 04) 보기 →</span>
         </a>
       </div>
     </article>

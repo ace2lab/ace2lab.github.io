@@ -27,7 +27,7 @@ TARGETS: list[tuple[str, int, int]] = [
     ("assets/img/publication_preview", 640, 82),
     ("assets/img/covers", 480, 84),
     ("assets/img/gallery", 640, 80),
-    ("assets/img/research", 800, 84),
+    ("assets/img/research", 1600, 86),
     ("assets/img/awards", 640, 82),
     ("assets/img/facilities", 640, 82),
     ("assets/img/team", 480, 84),

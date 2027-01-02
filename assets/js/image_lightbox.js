@@ -13,6 +13,7 @@
     ".ed-album img[data-zoomable]",
     ".ed-spec__thumb img",
     ".ed-pillar__figure img",
+    ".ed-cover-stage img[data-zoomable]",
     ".pub-cover-card__img",
   ].join(", ");
 

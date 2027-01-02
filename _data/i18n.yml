@@ -230,10 +230,10 @@ ui:
     ja: コア研究領域
     zh: 核心研究方向
   home.stat.pillars_desc:
-    ko: 에너지 저장 · 광열 나노공정 · 유연 센서
-    en: Energy · Photonics · Sensors
-    ja: エネルギー · 光熱ナノプロセス · センサー
-    zh: 能量存储 · 光热纳米制造 · 柔性传感
+    ko: "2D MXene · 다차원 나노소재 · IPL 나노공정 · 에너지 저장 · 유연 센서"
+    en: "2D MXene · Nanomaterials · IPL Photonics · Energy · Sensors"
+    ja: "2D MXene · 多次元ナノ材料 · IPL光熱加工 · エネルギー · センサー"
+    zh: "二维MXene · 多维纳米材料 · IPL光热工艺 · 储能 · 柔性传感"
   home.stat.established:
     ko: 경북대 연구실 설립
     en: Established at KNU
@@ -256,31 +256,51 @@ ui:
     ja: "ACE² Lab（次世代化学・エネルギー工学研究室）は、慶北大学校 科学技術学部 エネルギー化学工学科において Changyong Yim 教授と Taewook Kim 教授が共同研究責任者（Co-PIs）として主宰する化学工学・エネルギー工学融合研究室です。超高速パルス光（Intense Pulsed Light, IPL）光熱ナノプロセスと2次元MXeneをはじめとする原子層2次元材料および機能性ナノアーキテクチャ制御を融合し、高出力・高エネルギー密度のスーパーキャパシタ・二次電池エネルギー貯蔵素子と高感度フレキシブル生体・環境センサーを開発しています。韓国化学工学会 Chem Frontier（ケムフロンティア）創意設計コンテストにて2年連続全国1位（2025・2026年 産業通商部長官賞）および3年連続最上位入賞（2024年 大賞を含む）を達成するなど、学部研究生と大学院生を世界水準の研究者へと育成しています。"
     zh: "ACE² Lab（先进化学与能源工程实验室）是庆北大学 科学技术学院 能源化学工程系由 Changyong Yim 教授与 Taewook Kim 教授共同担任课题组负责人（Co-PIs）的化学工程与能源工程交叉实验室。实验室将超快强脉冲光（Intense Pulsed Light, IPL）光热纳米工艺与以二维MXene为代表的原子级二维材料及功能纳米构型调控深度融合，致力于开发高功率、高能量密度的超级电容器与二次电池储能器件以及高灵敏柔性生理与环境传感器。实验室在韩国化学工学会 Chem Frontier 创意设计竞赛中连续2年荣获全国第一（2025、2026年产业通商部部长奖），连续3年跻身最高荣誉行列（含2024年大奖），持续将本科生研究员与研究生培养为世界级研究人才。"
   home.about.p1_title:
-    ko: "슈퍼커패시터·이차전지 에너지 저장 소재"
-    en: "Supercapacitor & Battery Energy Storage Materials"
-    ja: "スーパーキャパシタ・二次電池 エネルギー貯蔵材料"
-    zh: "超级电容器·二次电池储能材料"
+    ko: "2D MXene 나노소재 합성"
+    en: "2D MXene Synthesis"
+    ja: "2D MXeneナノ材料合成"
+    zh: "二维 MXene 纳米材料合成"
   home.about.p1_desc:
-    ko: "원자층 2차원 나노구조 및 다공성 나노아키텍처 기반 하이브리드 슈퍼커패시터, 차세대 전지 음극 및 환경 촉매 소재"
-    en: "Hybrid supercapacitors, next-generation battery anodes, and environmental catalysts engineered via atomically thin 2D nanostructures and porous nanoarchitectures"
-    ja: "原子層2次元ナノ構造および多孔質ナノアーキテクチャに基づくハイブリッドスーパーキャパシタ、次世代電池負極および環境触媒材料"
-    zh: "基于原子级二维纳米结构与多孔纳米构型的混合超级电容器、下一代电池负极及环境催化材料"
+    ko: "마이크로파 가속 식각으로 합성한 Ti₃C₂Tₓ 나노시트와 콜로이드 분산액·자립형 필름"
+    en: "Ti₃C₂Tₓ nanosheets made by microwave-accelerated etching, processed into colloidal dispersions and freestanding films"
+    ja: "マイクロ波加速エッチングで合成したTi₃C₂Tₓナノシートとコロイド分散液・自立膜"
+    zh: "微波加速刻蚀合成的 Ti₃C₂Tₓ 纳米片及其胶体分散液与自支撑薄膜"
   home.about.p2_title:
-    ko: "초고속 펄스광(IPL) 광열 나노공정"
-    en: "Intense Pulsed Light (IPL) Photothermal Nanomanufacturing"
-    ja: "超高速パルス光（IPL）光熱ナノプロセス"
-    zh: "超快强脉冲光（IPL）光热纳米工艺"
+    ko: "다차원 기능성 나노소재 합성"
+    en: "Multidimensional Functional Nanomaterials"
+    ja: "多次元機能性ナノ材料合成"
+    zh: "多维功能纳米材料合成"
   home.about.p2_desc:
+    ko: "금속·금속산화물 나노입자, 전기방사 섬유, CNT, 그래핀, MOF와 환경 촉매 소재"
+    en: "Metal and metal-oxide nanoparticles, electrospun fibers, CNTs, graphene, MOFs and environmental catalysts"
+    ja: "金属・金属酸化物ナノ粒子、電界紡糸ファイバー、CNT、グラフェン、MOFと環境触媒材料"
+    zh: "金属与金属氧化物纳米颗粒、静电纺丝纤维、碳纳米管、石墨烯、MOF 及环境催化材料"
+  home.about.p3_title:
+    ko: "초고속 펄스광(IPL) 나노공정"
+    en: "Xenon IPL Nanomanufacturing"
+    ja: "キセノンIPLナノ加工"
+    zh: "氙灯 IPL 纳米制造"
+  home.about.p3_desc:
     ko: "초고속 펄스광(Intense Pulsed Light) 기반 비평형 광열 소결·표면 개질 및 고전도성 유연 전극 나노공정"
     en: "Millisecond Intense Pulsed Light photothermal sintering, surface defect engineering, and flexible electrode nanomanufacturing"
     ja: "超高速パルス光（Intense Pulsed Light）に基づく非平衡光熱焼結・表面改質および高導電性フレキシブル電極ナノプロセス"
     zh: "基于超快强脉冲光（Intense Pulsed Light）的非平衡光热烧结、表面改性及高导电柔性电极纳米工艺"
-  home.about.p3_title:
-    ko: "유연 센서 및 스마트 소자"
-    en: "Sensors & Devices"
-    ja: "フレキシブルセンサー・スマート素子"
-    zh: "柔性传感器与智能器件"
-  home.about.p3_desc:
+  home.about.p4_title:
+    ko: "배터리 · 슈퍼커패시터"
+    en: "Battery · Supercapacitor"
+    ja: "電池・スーパーキャパシタ"
+    zh: "电池 · 超级电容器"
+  home.about.p4_desc:
+    ko: "MXene 음극과 다공성 나노구조 전극 기반의 이차전지 및 하이브리드 슈퍼커패시터"
+    en: "Batteries and hybrid supercapacitors built on MXene anodes and porous nanostructured electrodes"
+    ja: "MXene負極と多孔質ナノ構造電極に基づく二次電池およびハイブリッドスーパーキャパシタ"
+    zh: "基于 MXene 负极与多孔纳米结构电极的二次电池及混合型超级电容器"
+  home.about.p5_title:
+    ko: "가스센서 · 유연센서"
+    en: "Gas · Flexible Sensor"
+    ja: "ガス・フレキシブルセンサー"
+    zh: "气体 · 柔性传感器"
+  home.about.p5_desc:
     ko: "고감도 유연 촉각·호흡 센서와 머신러닝 결합 나노 전자코(E-nose) 실시간 모니터링 소자"
     en: "High-sensitivity flexible tactile and respiration sensors alongside machine-learning-assisted nanostructured electronic-nose (E-nose) real-time monitoring devices"
     ja: "高感度フレキシブル触覚・呼吸センサーおよび機械学習を融合したナノ電子鼻（E-nose）リアルタイムモニタリング素子"
@@ -323,20 +343,30 @@ ui:
     ja: 研究分野の詳細を見る
     zh: 查看研究方向详情
   home.areas.c1_desc:
-    ko: "차세대 하이브리드 코인셀 슈퍼커패시터 및 다공성 MXene/TiO₂ 복합소재 리튬이온전지 음극 설계. 고출력·고에너지밀도 전기화학 소자 구현."
-    en: "Next-generation hybrid coin-cell supercapacitors, porous MXene/TiO₂ nanocomposite Li-ion battery anodes, and environmental De-NOₓ catalysts delivering high power and energy density."
-    ja: "次世代ハイブリッドコインセル型スーパーキャパシタおよび多孔質MXene/TiO₂複合材料リチウムイオン電池負極の設計。高出力・高エネルギー密度電気化学素子の実現。"
-    zh: "设计下一代混合纽扣超级电容器与多孔 MXene/TiO₂ 纳米复合材料锂离子电池负极，实现高功率、高能量密度电化学器件。"
+    ko: "마이크로파로 층상 MAX 상의 Al 층 식각을 가속해 2D MXene 나노시트를 합성하고, 이를 콜로이드 분산액과 자립형 필름으로 가공합니다."
+    en: "We use microwaves to accelerate the selective etching of Al layers from layered MAX phases, synthesizing 2D MXene nanosheets for colloidal dispersions and freestanding films."
+    ja: "マイクロ波で層状MAX相のAl層エッチングを加速して2D MXeneナノシートを合成し、コロイド分散液や自立膜へと加工します。"
+    zh: "我们利用微波加速层状 MAX 相中 Al 层的选择性刻蚀，合成二维 MXene 纳米片，并将其加工为胶体分散液和自支撑薄膜。"
   home.areas.c2_desc:
-    ko: "초고속 펄스광(Intense Pulsed Light) 열처리를 활용한 저온·밀리초 급 나노소재 소결·표면 결함 제어 및 고전도성 유연 전극 직접 공정."
-    en: "Low-temperature, millisecond-scale nanomaterial sintering, interfacial defect control, and flexible electrode nanomanufacturing via Intense Pulsed Light."
-    ja: "超高速パルス光（Intense Pulsed Light）熱処理を活用した低温・ミリ秒級ナノ材料焼結・表面欠陥制御、および高導電性柔軟電極直接加工プロセス。"
-    zh: "利用超快强脉冲光（Intense Pulsed Light）热处理实现低温毫秒级纳米材料烧结、表面缺陷调控及高导电柔性电极直写工艺。"
+    ko: "금속·금속산화물 나노입자(0D), 전기방사 나노섬유·CNT(1D), 그래핀(2D), 다공성 MOF(3D)를 아우르는 0D-3D 기능성 나노소재를 합성하고 복합화합니다."
+    en: "We synthesize and integrate 0D-3D functional nanomaterials spanning metal and metal-oxide nanoparticles, electrospun nanofibers, CNTs, graphene and porous MOFs."
+    ja: "金属・金属酸化物ナノ粒子（0D）、電界紡糸ナノファイバー・CNT（1D）、グラフェン（2D）、多孔質MOF（3D）にわたる0D-3D機能性ナノ材料を合成し、複合化します。"
+    zh: "我们合成并复合涵盖金属及金属氧化物纳米颗粒（0D）、静电纺丝纳米纤维与碳纳米管（1D）、石墨烯（2D）及多孔 MOF（3D）的 0D-3D 功能纳米材料。"
   home.areas.c3_desc:
-    ko: "원자층 2D 나노소재 기반 고감도 유연 촉각·호흡 센서 및 머신러닝 결합 나노 전자코(E-nose) 호기·환경 가스 모니터링 소자."
-    en: "High-sensitivity flexible tactile and respiration sensors engineered with atomically thin 2D nanomaterials and machine-learning-coupled nanostructured E-nose exhaled breath and gas monitors."
-    ja: "原子層2次元ナノ材料に基づく高感度柔軟触覚・呼吸センサー、および機械学習を融合したナノ電子鼻（E-nose）呼気・環境ガスモニタリング素子。"
-    zh: "基于原子级二维纳米材料的高灵敏柔性触觉与呼吸传感器，以及结合机器学习的纳米电子鼻（E-nose）呼气与环境气体监测器件。"
+    ko: "밀리초 단위의 제논 플래시로 유연한 폴리이미드 필름 위에 구리 배선을 소결하고 다공성 그래핀을 형성하는 공정을 연구합니다."
+    en: "We study how millisecond xenon flashes sinter copper tracks and form porous graphene on flexible polyimide film."
+    ja: "ミリ秒のキセノンフラッシュを用いて、柔軟なポリイミドフィルム上で銅配線を焼結し、多孔質グラフェンを形成するプロセスを研究しています。"
+    zh: "我们研究利用毫秒级氙灯闪光在柔性聚酰亚胺薄膜上烧结铜导线并形成多孔石墨烯的工艺。"
+  home.areas.c4_desc:
+    ko: "MXene 층간의 Li⁺ 저장과 다공성 탄소 표면의 음이온 흡착을 결합해 에너지와 출력의 균형을 추구하는 하이브리드 셀을 연구합니다."
+    en: "We study hybrid cells that combine Li⁺ storage between MXene layers with anion adsorption on porous carbon to balance energy and power."
+    ja: "MXene層間でのLi⁺貯蔵と多孔質炭素表面でのアニオン吸着を組み合わせ、エネルギーと出力の両立を目指すハイブリッドセルを研究しています。"
+    zh: "我们将 MXene 层间的 Li⁺ 存储与多孔碳表面的阴离子吸附相结合，研究兼顾能量与功率的混合型储能器件。"
+  home.areas.c5_desc:
+    ko: "유연한 폴리이미드 위에 그래핀 감지층과 금 빗살전극을 결합해 NO₂를 가역적으로 감지하는 센서를 연구합니다."
+    en: "We study flexible sensors that combine a graphene sensing layer with gold interdigitated electrodes on polyimide for reversible NO₂ detection."
+    ja: "柔軟なポリイミド上にグラフェン検知層と金の櫛形電極を組み合わせ、NO₂を可逆的に検知するセンサーを研究しています。"
+    zh: "我们在柔性聚酰亚胺上结合石墨烯敏感层与金叉指电极，研究可逆检测 NO₂ 的传感器。"
 
   home.news.title:
     ko: 최근 소식
@@ -738,20 +768,20 @@ ui:
   # Research Page (_pages/projects.md)
   # ----------------------------------------------------------------------------
   hero.research.label:
-    ko: ACE² LAB · 3대 핵심 연구분야
-    en: ACE² LAB · RESEARCH PILLARS
-    ja: ACE² LAB · 3大コア研究領域
-    zh: ACE² LAB · 三大核心研究领域
+    ko: "ACE² LAB · 5대 핵심 연구분야"
+    en: "ACE² LAB · 5 RESEARCH PILLARS"
+    ja: "ACE² LAB · 5大コア研究領域"
+    zh: "ACE² LAB · 五大核心研究领域"
   hero.research.title:
     ko: 핵심 연구분야 및 기술 혁신
     en: Core Research Areas & Scientific Innovations
     ja: 主要研究分野と学術的イノベーション
     zh: 核心研究方向与学术创新
   hero.research.subtitle:
-    ko: 차세대 에너지 저장 및 변환 소재부터 초고속 광열처리 나노공정, 유연 생체·환경 센서 소자까지
-    en: From next-generation energy storage & conversion materials to ultrafast photothermal nanomanufacturing and flexible bio-environmental sensors
-    ja: 次世代エネルギー貯蔵・変換材料から超高速光熱ナノ製造プロセス、フレキシブル生体・環境センサー素子まで
-    zh: 从下一代能量存储与转换材料到超快光热纳米制造工艺及柔性生物与环境传感器件
+    ko: "2D MXene과 다차원 나노소재 합성부터 초고속 펄스광(IPL) 나노공정, 에너지 저장 소자, 가스·유연센서까지"
+    en: "From 2D MXene and multidimensional nanomaterial synthesis to IPL nanomanufacturing, energy storage devices, and gas and flexible sensors"
+    ja: "2D MXeneと多次元ナノ材料の合成から、IPLナノ加工、エネルギー貯蔵素子、ガス・フレキシブルセンサーまで"
+    zh: "从二维 MXene 与多维纳米材料合成，到 IPL 纳米制造、储能器件及气体与柔性传感器"
   hero.research.subtitle_en:
     ko: Pioneering ultrafast photonic nanomanufacturing, multifunctional energy storage, and flexible sensory electronics.
     en: Pioneering ultrafast photonic nanomanufacturing, multifunctional energy storage, and flexible sensory electronics.
@@ -759,35 +789,55 @@ ui:
     zh: Pioneering ultrafast photonic nanomanufacturing, multifunctional energy storage, and flexible sensory electronics.
 
   research.tab.p1:
-    ko: 에너지 저장 및 기능성 소재
-    en: Energy Storage & Materials
-    ja: エネルギー貯蔵・機能性材料
-    zh: 能量存储与功能材料
+    ko: "2D MXene 나노소재 합성"
+    en: "2D MXene Synthesis"
+    ja: "2D MXeneナノ材料合成"
+    zh: "二维 MXene 纳米材料合成"
   research.tab.p2:
-    ko: 초고속 광열 나노공정
-    en: Photonic Nanomanufacturing
-    ja: 超高速光熱ナノ製造プロセス
-    zh: 超快光热纳米制造工艺
+    ko: "다차원 기능성 나노소재 합성"
+    en: "Multidimensional Functional Nanomaterials"
+    ja: "多次元機能性ナノ材料合成"
+    zh: "多维功能纳米材料合成"
   research.tab.p3:
-    ko: 유연 센서 및 스마트 소자
-    en: Flexible Sensors & Devices
-    ja: フレキシブルセンサー・スマート素子
-    zh: 柔性传感器与智能器件
+    ko: "초고속 펄스광(IPL) 나노공정"
+    en: "Xenon IPL Nanomanufacturing"
+    ja: "キセノンIPLナノ加工"
+    zh: "氙灯 IPL 纳米制造"
+  research.tab.p4:
+    ko: "배터리 · 슈퍼커패시터"
+    en: "Battery · Supercapacitor"
+    ja: "電池・スーパーキャパシタ"
+    zh: "电池 · 超级电容器"
+  research.tab.p5:
+    ko: "가스센서 · 유연센서"
+    en: "Gas · Flexible Sensor"
+    ja: "ガス・フレキシブルセンサー"
+    zh: "气体 · 柔性传感器"
   research.badge_p1:
-    ko: 에너지 저장 소재
-    en: Energy Materials (Pillar 01)
-    ja: エネルギー材料 (Pillar 01)
-    zh: 能源材料 (Pillar 01)
+    ko: "2D MXene 합성"
+    en: "2D MXene"
+    ja: "2D MXene合成"
+    zh: "二维 MXene 合成"
   research.badge_p2:
-    ko: 광열 소결 공정
-    en: Photonic Sintering (Pillar 02)
-    ja: 光熱焼結プロセス (Pillar 02)
-    zh: 光热烧结工艺 (Pillar 02)
+    ko: "다차원 나노소재"
+    en: "Nanomaterials"
+    ja: "多次元ナノ材料"
+    zh: "多维纳米材料"
   research.badge_p3:
-    ko: 유연 센서 소자
-    en: Flexible Sensors (Pillar 03)
-    ja: フレキシブルセンサー (Pillar 03)
-    zh: 柔性传感芯片 (Pillar 03)
+    ko: "IPL 나노공정"
+    en: "IPL Photonics"
+    ja: "IPLナノ加工"
+    zh: "IPL 纳米制造"
+  research.badge_p4:
+    ko: "배터리·슈퍼커패시터"
+    en: "Battery · Supercapacitor"
+    ja: "電池・スーパーキャパシタ"
+    zh: "电池·超级电容器"
+  research.badge_p5:
+    ko: "가스·유연센서"
+    en: "Gas · Flexible Sensor"
+    ja: "ガス・フレキシブルセンサー"
+    zh: "气体·柔性传感器"
   research.badge_facilities:
     ko: 연구장비 바로가기
     en: View Lab Facilities
@@ -800,203 +850,361 @@ ui:
     ja: 代表発表論文
     zh: 代表性发表论文
 
-  research.p1.kicker:
-    ko: 핵심 연구 01 · 에너지 저장 및 촉매 시스템
-    en: Pillar 01 · Energy Systems
-    ja: Pillar 01 · エネルギー貯蔵・触媒システム
-    zh: Pillar 01 · 能量存储与催化系统
-  research.p1.title:
-    ko: 차세대 에너지 저장 및 기능성 나노소재
-    en: Advanced Energy Storage & Nanomaterials
-    ja: 先端エネルギー貯蔵および機能性ナノ材料
-    zh: 先进能量存储与功能纳米材料
-  research.p1.lead:
-    ko: "본 연구실은 차세대 전기화학 에너지 저장 및 환경 촉매 시스템을 위한 저차원 나노소재의 합리적 구조 설계와 계면 공학에 집중하고 있습니다. 빠른 이온 전달 동역학과 장기 충·방전 안정성을 갖춘 하이브리드 슈퍼커패시터, 다공성 2D MXene 이차전지 음극재, 그리고 고내구성 환경·에너지 변환 촉매를 개발합니다."
-    en: "Our laboratory focuses on rational architecture design and interface engineering of low-dimensional nanomaterials for next-generation electrochemical energy storage and catalytic systems. We develop hybrid supercapacitors, porous 2D MXene battery anodes, and durable energy-conversion catalysts with rapid ion-transport kinetics and long-term cyclic stability."
-    ja: "当研究室は、次世代の電気化学エネルギー貯蔵および触媒システムに向けた低次元ナノ材料の合理的構造設計と界面工学に注力しています。高速なイオン輸送カイネティクスと長期サイクル安定性を兼ね備えたハイブリッドスーパーキャパシタ、多孔質2D MXene二次電池負極、および高耐久エネルギー変換・環境触媒を開発しています。"
-    zh: "本实验室专注于面向下一代电化学能量存储与催化系统的低维纳米材料合理结构设计与界面工程。我们致力于开发兼具快速离子传输动力学与长循环稳定性的混合超级电容器、多孔二维 MXene 二次电池负极，以及高耐久性环境与能量转换催化剂。"
-  research.p1.fig1_cap:
-    ko: '<span class="ed-pillar__fig-label">Figure 1(a).</span> 하이브리드 코인셀 슈퍼커패시터 응용을 위한 3D 니켈 폼 위 Co-MOF/Ni–Co 황화물(NCS) 복합 나노페탈 어레이의 상온 연속 합성 <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
-    en: '<span class="ed-pillar__fig-label">Figure 1(a).</span> Room-temperature sequential synthesis of Co-MOF/Ni–Co sulfide (NCS) composite nanopetal arrays on 3D Ni foam for hybrid coin-cell supercapacitors <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
-    ja: '<span class="ed-pillar__fig-label">Figure 1(a).</span> ハイブリッドコインセル型スーパーキャパシタに向けた3Dニッケルフォーム上へのCo-MOF/Ni–Co硫化物（NCS）複合ナノ花弁状アレイの常温逐次合成 <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
-    zh: '<span class="ed-pillar__fig-label">Figure 1(a).</span> 面向混合纽扣超级电容器的三维泡沫镍基底 Co-MOF/镍钴硫化物（NCS）复合纳米花瓣阵列室温连续合成 <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
-  research.p1.fig2_cap:
-    ko: '<span class="ed-pillar__fig-label">Figure 1(b).</span> 리튬이온전지 음극 응용을 위해 재적층된 Ti₃C₂Tₓ MXene 필름을 3차원 다공성 MXene/TiO₂ 나노복합체로 순간 전환하는 제논 플래시광(IPL) 구조화 공정 <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
-    en: '<span class="ed-pillar__fig-label">Figure 1(b).</span> Instantaneous flashlight-induced structuring of restacked Ti₃C₂Tₓ MXene into a 3D porous MXene/TiO₂ nanocomposite anode for Li-ion batteries <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
-    ja: '<span class="ed-pillar__fig-label">Figure 1(b).</span> リチウムイオン電池負極に向け、再積層したTi₃C₂Tₓ MXeneフィルムを3次元多孔質MXene/TiO₂ナノ複合体へと瞬時に構造化するフラッシュ光（IPL）処理 <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
-    zh: '<span class="ed-pillar__fig-label">Figure 1(b).</span> 利用强脉冲闪光（IPL）将重堆叠 Ti₃C₂Tₓ MXene 薄膜瞬态构建为用于锂离子电池负极的三维多孔 MXene/TiO₂ 纳米复合材料 <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
+  research.cover_zoom_hint:
+    ko: "클릭하면 확대됩니다"
+    en: "Click to enlarge"
+    ja: "クリックで拡大"
+    zh: "点击放大"
+  research.cover_disclosure:
+    ko: "AI를 활용해 제작한 개념도입니다. 크기 비율은 실제와 다르며, 곡선은 측정 데이터가 아닙니다."
+    en: "Concept illustration created with AI assistance. Not to scale; curves are qualitative, not measured data."
+    ja: "AIを活用して制作した概念図です。縮尺は実際と異なり、曲線は測定データではありません。"
+    zh: "借助 AI 制作的概念图，未按实际比例绘制，曲线并非实测数据。"
+  research.p1.cover_cap:
+    ko: "층상 MAX 상이 2D MXene으로 전환되는 과정을 그린 개념도입니다. 마이크로파와 식각 용액이 Al 층을 선택적으로 제거하면 결정이 아코디언처럼 벌어지고, 표면에 -O 및 -OH/-F 말단기를 지닌 나노시트로 박리됩니다. 오른쪽에는 박리된 수계 콜로이드 분산액과 유연한 자립형 필름을 배치했습니다. 상단의 정성적 곡선은 겉보기 활성화 에너지 장벽의 감소(ΔEₐ)를 나타내며, 실제 비율이나 측정값은 아닙니다."
+    en: "Concept illustration of a layered MAX phase transforming into 2D MXene. As microwaves and an etching solution selectively remove the Al layers, the crystal opens like an accordion and delaminates into nanosheets bearing -O and -OH/-F surface terminations. An aqueous colloidal dispersion and a flexible freestanding film appear on the right. The qualitative upper curves illustrate a lowered apparent activation energy barrier (ΔEₐ). Not to scale; not measured data."
+    ja: "層状MAX相が2D MXeneへ転換する過程を描いた概念図です。マイクロ波とエッチング溶液がAl層を選択的に除去すると、結晶はアコーディオン状に開き、表面に-Oおよび-OH/-F終端基をもつナノシートへと剥離します。右側には水系コロイド分散液と柔軟な自立膜を配置しました。上部の定性的な曲線は見かけの活性化エネルギー障壁の低下（ΔEₐ）を表します。縮尺は実際と異なり、測定データではありません。"
+    zh: "概念图展示了层状 MAX 相转化为二维 MXene 的过程。微波与刻蚀溶液选择性去除 Al 层后，晶体如手风琴般展开，并剥离为表面带有 -O 与 -OH/-F 端基的纳米片。右侧展示了水系胶体分散液和柔性自支撑薄膜。上方的定性曲线表示表观活化能垒的降低（ΔEₐ）。图中比例并非实际比例，曲线亦非实测数据。"
+  research.p2.cover_cap:
+    ko: "여섯 가지 핵심 나노소재를 하나의 연속된 0D-3D 구조로 엮은 개념도입니다. 왼쪽에서 전기방사한 나노섬유 매트가 중공 CNT와 얽혀 단층 그래핀 시트로 이어지고, 그 위에 금속 나노입자와 중공 구를 포함한 금속산화물 나노입자가 담지됩니다. 오른쪽에서는 규칙적인 직교 기공을 지닌 입방체·팔면체 MOF 결정이 성장합니다. 상단의 정성적 곡선은 1D·2D 지지체 표면에서 입자와 결정의 불균일 핵생성 자유에너지 장벽(ΔG*)이 낮아지는 원리를 나타내며, 실제 비율이나 측정값은 아닙니다."
+    en: "Concept illustration uniting six nanomaterials across 0D-3D dimensionalities. Electrospun nanofibers on the left interweave with hollow CNTs and lead into a single-layer graphene sheet supporting faceted metal nanoparticles and metal-oxide nanoparticles, including cutaway hollow spheres. Cubic and octahedral porous MOF crystals grow on the right. The qualitative upper curves illustrate how 1D and 2D scaffolds lower the heterogeneous nucleation free-energy barrier (ΔG*). Not to scale; not measured data."
+    ja: "6種類のナノ材料を連続した0D-3D構造として描いた概念図です。左側の電界紡糸ナノファイバーマットが中空CNTと絡み合って単層グラフェンシートへ連なり、その上に金属ナノ粒子と中空球を含む金属酸化物ナノ粒子が担持されています。右側では規則的な直交細孔をもつ立方体・八面体MOF結晶が成長します。上部の定性的な曲線は、1D・2D担体表面で粒子や結晶の不均一核生成自由エネルギー障壁（ΔG*）が低下する原理を表します。縮尺は実際と異なり、測定データではありません。"
+    zh: "概念图将六种纳米材料融合为连续的 0D-3D 多维度结构。左侧静电纺丝纳米纤维毡与中空碳纳米管交织并延伸至单层石墨烯片，其上负载多面体金属纳米颗粒以及包含中空球在内的金属氧化物纳米颗粒；右侧生长着具有规则正交孔道的立方体与八面体多孔 MOF 晶体。上方的定性曲线展示了 1D 与 2D 载体表面降低颗粒与晶体异相成核自由能垒（ΔG*）的原理。图中比例并非实际比例，曲线亦非实测数据。"
+  research.p3.cover_cap:
+    ko: "제논 램프의 광대역 플래시가 왼쪽에서는 구리 나노입자를 소결해 배선으로 만들고, 오른쪽에서는 다공성 그래핀을 형성하는 과정을 나타낸 개념도입니다. 상단 곡선은 필름 표면이 순간적으로 가열되는 동안 폴리이미드 내부는 손상 한계보다 낮은 온도를 유지하는 공정 조건과 그 온도 차이(ΔT)를 보여 줍니다."
+    en: "Concept illustration of a broadband xenon flash sintering copper nanoparticles into a track on the left and forming porous graphene on the right. The upper curves show the intended process window: the film surface heats briefly while the bulk of the polyimide remains below its damage limit, giving a temperature difference (ΔT)."
+    ja: "キセノンランプの広帯域フラッシュにより、左側では銅ナノ粒子が焼結して配線となり、右側では多孔質グラフェンが形成される過程を示した概念図です。上部の曲線は、膜表面が瞬間的に加熱される間、ポリイミド内部を損傷限界より低い温度に保つプロセス条件と、その温度差（ΔT）を表します。"
+    zh: "概念图展示了氙灯宽谱闪光在左侧将铜纳米颗粒烧结为导线、在右侧形成多孔石墨烯的过程。上方曲线表示目标工艺条件：薄膜表面瞬时升温，而聚酰亚胺内部温度保持在损伤极限以下，两者之间形成温度差（ΔT）。"
+  research.p4.cover_cap:
+    ko: "충전 과정에서 Li⁺가 왼쪽 MXene 음극의 층간으로 삽입되고, 음이온이 오른쪽 3D 다공성 탄소 양극의 기공 벽에 흡착해 전기이중층을 형성하는 모습을 나타낸 개념도입니다. 두 전극 사이에는 다공성 분리막이, 앞쪽에는 코인셀이 놓여 있습니다. 상단의 정성적 Ragone 곡선은 중간 출력 영역에서 하이브리드 셀이 지향하는 에너지 이득(ΔE)을 보여 줍니다."
+    en: "Concept illustration of charging: Li⁺ ions intercalate between the layers of the MXene anode on the left, while anions adsorb on the pore walls of the 3D porous carbon cathode on the right to form an electric double layer. A porous separator stands between the electrodes, with a coin cell in the foreground. The qualitative Ragone curves above show the energy gain (ΔE) that a hybrid cell targets at intermediate power."
+    ja: "充電時に、Li⁺が左側のMXene負極の層間へ挿入され、アニオンが右側の3D多孔質炭素正極の細孔壁に吸着して電気二重層を形成する様子を示した概念図です。両電極の間には多孔質セパレータを、手前にはコインセルを配置しました。上部の定性的なラゴンプロットは、中程度の出力領域でハイブリッドセルが目指すエネルギー利得（ΔE）を表します。"
+    zh: "概念图展示了充电过程：Li⁺ 嵌入左侧 MXene 负极的层间，阴离子吸附在右侧三维多孔碳正极的孔壁上并形成双电层。两电极之间为多孔隔膜，前景为纽扣电池。上方的定性 Ragone 曲线表示混合型器件在中等功率区间所追求的能量增益（ΔE）。"
+  research.p5.cover_cap:
+    ko: "휘어진 폴리이미드 필름 위에서 NO₂ 분자가 그래핀에 흡착해 전하를 주고받은 뒤 탈착하는 과정을 나타낸 개념도입니다. 서로 맞물린 한 쌍의 금 빗살전극이 그래핀의 저항 변화를 읽습니다. 상단 곡선은 가스에 노출되면 커지고 가스를 차단하면 기준선으로 회복되는 센서 응답(|ΔR|/R₀)을 보여 줍니다."
+    en: "Concept illustration of NO₂ molecules adsorbing on graphene, exchanging charge and then desorbing on a curved polyimide film. A pair of interdigitated gold electrodes reads the change in graphene resistance. The upper curve shows the sensor response (|ΔR|/R₀) rising during gas exposure and recovering toward the baseline once the gas is removed."
+    ja: "湾曲したポリイミドフィルム上で、NO₂分子がグラフェンに吸着して電荷を授受し、その後脱離する過程を示した概念図です。互いにかみ合う一対の金の櫛形電極が、グラフェンの抵抗変化を読み取ります。上部の曲線は、ガス曝露時に増大し、ガスを遮断するとベースラインへ回復するセンサー応答（|ΔR|/R₀）を表します。"
+    zh: "概念图展示了弯曲聚酰亚胺薄膜上 NO₂ 分子吸附于石墨烯、发生电荷转移并随后脱附的过程。一对相互交错的金叉指电极用于读取石墨烯的电阻变化。上方曲线表示传感器响应（|ΔR|/R₀）在接触气体时升高，并在切断气体后向基线恢复。"
 
+  research.p1.kicker:
+    ko: "핵심 연구 01 · 2D MXene 합성"
+    en: "Pillar 01 · MXene Synthesis"
+    ja: "Pillar 01 · 2D MXene合成"
+    zh: "Pillar 01 · 二维 MXene 合成"
+  research.p1.title:
+    ko: "2D MXene 나노소재 합성"
+    en: "2D MXene Synthesis"
+    ja: "2D MXeneナノ材料合成"
+    zh: "二维 MXene 纳米材料合成"
+  research.p1.lead:
+    ko: "층상 MAX 상에서 2D MXene을 빠르게 합성하고 쓰임에 맞는 형태로 가공하는 공정을 연구합니다. 마이크로파로 Ti₃AlC₂의 Al 층 식각을 가속하고 식각 부산물을 정제해 Ti₃C₂Tₓ 나노시트를 얻은 뒤, 콜로이드 분산액과 자립형 필름으로 만들어 에너지 저장 소자와 센서에 적용합니다."
+    en: "We study how to synthesize 2D MXene quickly from layered MAX phases and process it into usable forms. Microwaves accelerate the etching of Al layers from Ti₃AlC₂, and targeted purification removes the etching byproducts to yield Ti₃C₂Tₓ nanosheets. We then turn these nanosheets into colloidal dispersions and freestanding films for energy storage devices and sensors."
+    ja: "層状MAX相から2D MXeneを短時間で合成し、用途に合った形態へ加工するプロセスを研究しています。マイクロ波でTi₃AlC₂のAl層エッチングを加速し、副生成物を精製してTi₃C₂Tₓナノシートを得た後、コロイド分散液や自立膜に加工してエネルギー貯蔵素子とセンサーに応用します。"
+    zh: "我们研究如何由层状 MAX 相快速合成二维 MXene，并将其加工成适合应用的形态。利用微波加速 Ti₃AlC₂ 中 Al 层的刻蚀，并定向去除刻蚀副产物，得到 Ti₃C₂Tₓ 纳米片，再将其制成胶体分散液与自支撑薄膜，用于储能器件和传感器。"
+  research.p1.fig1_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 1(a).</span> 마이크로파 가속 식각으로 Ti₃AlC₂ MAX 상을 Ti₃C₂Tₓ MXene으로 전환하는 합성 공정. 24시간이 걸리던 기존 공정을 120 °C, 30분으로 단축 <a href="https://doi.org/10.1021/acs.inorgchem.6c04093" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Inorg. Chem.</em>, 2026, 표지논문 선정)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 1(a).</span> Microwave-accelerated etching that converts the Ti₃AlC₂ MAX phase into Ti₃C₂Tₓ MXene, shortening a conventional 24-hour process to 30 minutes at 120 °C <a href="https://doi.org/10.1021/acs.inorgchem.6c04093" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Inorg. Chem.</em>, 2026, Front Cover)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 1(a).</span> マイクロ波加速エッチングによりTi₃AlC₂ MAX相をTi₃C₂Tₓ MXeneへ転換する合成プロセス。従来24時間を要した工程を120 °C、30分に短縮 <a href="https://doi.org/10.1021/acs.inorgchem.6c04093" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Inorg. Chem.</em>, 2026, Front Cover)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 1(a).</span> 利用微波加速刻蚀将 Ti₃AlC₂ MAX 相转化为 Ti₃C₂Tₓ MXene 的合成工艺，将传统 24 小时的流程缩短至 120 °C 下 30 分钟 <a href="https://doi.org/10.1021/acs.inorgchem.6c04093" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Inorg. Chem.</em>, 2026, 封面论文)</a>.'
+  research.p1.fig2_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 1(b).</span> 층간 수분의 잠열 완충과 밀리초 펄스광(IPL)을 이용해 Ti₃C₂Tₓ MXene 위에 준안정 TiO₂를 형성한 TiO₂/MXene 이종구조와 메틸렌블루 흡착·광분해 <a href="https://doi.org/10.26599/JAC.2026.9221434" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Adv. Ceram.</em>, 2026, 표지논문 선정)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 1(b).</span> TiO₂/MXene heterostructure formed by growing metastable TiO₂ on Ti₃C₂Tₓ MXene with millisecond pulsed light (IPL) and latent-heat buffering by interlayer moisture, applied to methylene blue adsorption and photodegradation <a href="https://doi.org/10.26599/JAC.2026.9221434" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Adv. Ceram.</em>, 2026, Front Cover)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 1(b).</span> 層間水分の潜熱緩衝とミリ秒パルス光（IPL）を利用してTi₃C₂Tₓ MXene上に準安定TiO₂を形成したTiO₂/MXeneヘテロ構造と、メチレンブルーの吸着・光分解 <a href="https://doi.org/10.26599/JAC.2026.9221434" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Adv. Ceram.</em>, 2026, Front Cover)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 1(b).</span> 借助层间水分的潜热缓冲与毫秒级脉冲光（IPL），在 Ti₃C₂Tₓ MXene 上形成亚稳态 TiO₂ 的 TiO₂/MXene 异质结构，及其对亚甲基蓝的吸附与光降解 <a href="https://doi.org/10.26599/JAC.2026.9221434" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Adv. Ceram.</em>, 2026, 封面论文)</a>.'
   research.p1.t1.title:
-    ko: 하이브리드 슈퍼커패시터 및 구조형 전극
-    en: Hybrid Supercapacitors & Structural Electrodes
-    ja: ハイブリッドスーパーキャパシタおよび構造型電極
-    zh: 混合超级电容器与结构电极
+    ko: "마이크로파 가속 식각 및 부산물 정제"
+    en: "Microwave-Accelerated Etching & Purification"
+    ja: "マイクロ波加速エッチングと副生成物の精製"
+    zh: "微波加速刻蚀与副产物纯化"
   research.p1.t1.body:
-    ko: "금속-유기 골격체(Co-MOF) 및 전이금속 황화물(Ni–Co sulfide) 복합 나노페탈 어레이 합성과 더불어, 레이저 및 초고속 펄스광(IPL)으로 설계된 Co₃O₄·Co(OH)₂ 탄소나노섬유 전극을 통해 출력 특성 저하 없이 높은 에너지 밀도를 구현합니다."
-    en: "Synthesis of metal-organic framework (Co-MOF) and transition metal sulfide (Ni–Co sulfide) composite nanopetal arrays, alongside laser- and IPL-engineered Co₃O₄ and Co(OH)₂ carbon nanofiber electrodes delivering high energy density without sacrificing power capability."
-    ja: "金属有機構造体（Co-MOF）と遷移金属硫化物（Ni–Co sulfide）複合ナノペタルアレイの合成に加え、レーザーおよびフラッシュ光（IPL）で設計したCo₃O₄・Co(OH)₂炭素ナノファイバー電極により、出力特性を損なうことなく高エネルギー密度を実現します。"
-    zh: "合成金属有机框架（Co-MOF）与过渡金属硫化物（Ni–Co sulfide）复合纳米花瓣阵列，并结合激光与强脉冲光（IPL）构筑 Co₃O₄ 及 Co(OH)₂ 碳纳米纤维电极，在不牺牲功率特性的前提下实现高能量密度。"
+    ko: "마이크로파 가열로 Ti₃AlC₂ MAX 상의 Al 층을 빠르게 식각해 Ti₃C₂Tₓ로 전환합니다. 식각 과정에서 생기는 부산물을 선택적으로 제거해 고결정성 MXene을 얻는 조건을 연구합니다."
+    en: "Microwave heating rapidly etches the Al layers of the Ti₃AlC₂ MAX phase to form Ti₃C₂Tₓ. We investigate conditions that selectively remove etching byproducts and yield highly crystalline MXene."
+    ja: "マイクロ波加熱によりTi₃AlC₂ MAX相のAl層を短時間でエッチングし、Ti₃C₂Tₓへ転換します。エッチングで生じる副生成物を選択的に除去し、高結晶性MXeneを得る条件を研究しています。"
+    zh: "利用微波加热快速刻蚀 Ti₃AlC₂ MAX 相中的 Al 层，使其转化为 Ti₃C₂Tₓ，并研究选择性去除刻蚀副产物、获得高结晶性 MXene 的条件。"
   research.p1.t2.title:
-    ko: 2D MXene 및 차세대 이차전지 음극재
-    en: 2D MXene & Next-Generation Battery Anodes
-    ja: 2D MXeneおよび次世代二次電池負極材
-    zh: 二维 MXene 与下一代二次电池负极材料
+    ko: "콜로이드 분산액과 자립형 필름"
+    en: "Colloidal Dispersions & Freestanding Films"
+    ja: "コロイド分散液と自立膜"
+    zh: "胶体分散液与自支撑薄膜"
   research.p1.t2.body:
-    ko: "2차원 Ti₃C₂Tₓ 및 바나듐계 MXene의 토포케미컬 전환, 수직 배향 및 광열 다공성 구조화를 통해 나노시트 재적층(restacking)을 방지하고 리튬이온 및 전고체전지의 충·방전 부피 팽창을 완충합니다."
-    en: "Topochemical conversion, vertical alignment, and photothermal structuring of 2D Ti₃C₂Tₓ and vanadium-based MXenes into porous MXene/TiO₂ architectures to prevent sheet restacking and buffer volumetric expansion in Li-ion and solid-state batteries."
-    ja: "2次元Ti₃C₂Tₓおよびバナジウム系MXeneのトポケミカル変換、垂直配向、および光熱多孔質構造化により、ナノシートの再積層を抑制し、リチウムイオン電池や全固体電池における体積膨張を緩衝します。"
-    zh: "通过对二维 Ti₃C₂Tₓ 与钒基 MXene 进行拓扑化学转化、垂直取向调控及光热多孔构筑，形成多孔 MXene/TiO₂ 复合结构，有效抑制纳米片重堆叠并缓冲锂离子电池与全固态电池中的体积膨胀。"
+    ko: "박리한 나노시트를 수계 콜로이드로 분산하고 유연한 자립형 필름으로 조립합니다. 나노시트를 수직으로 배향해 재적층을 줄이고 이온이 드나드는 통로를 확보하는 전극 구조도 함께 연구합니다."
+    en: "We disperse delaminated nanosheets in water as colloids and assemble them into flexible freestanding films. We also study electrodes with vertically aligned nanosheets, which limit restacking and keep pathways open for ions."
+    ja: "剥離したナノシートを水系コロイドとして分散し、柔軟な自立膜へ組み立てます。ナノシートを垂直に配向して再積層を抑え、イオンの通り道を確保する電極構造も研究しています。"
+    zh: "我们将剥离的纳米片分散为水系胶体，并组装成柔性自支撑薄膜；同时研究纳米片垂直取向的电极结构，以减少重堆叠并保持离子传输通道。"
   research.p1.t3.title:
+    ko: "MXene/산화물 이종구조"
+    en: "MXene/Oxide Heterostructures"
+    ja: "MXene/酸化物ヘテロ構造"
+    zh: "MXene/氧化物异质结构"
+  research.p1.t3.body:
+    ko: "MXene 표면의 산화를 제어해 준안정 또는 비정질 TiO₂를 형성하고, Ga₂O₃ 같은 산화물과 접합합니다. 이렇게 만든 이종구조를 광촉매, 의사커패시터 전극, 가스 센서에 적용합니다."
+    en: "We control the surface oxidation of MXene to form metastable or amorphous TiO₂ and combine MXene with oxides such as Ga₂O₃. The resulting heterostructures serve as photocatalysts, pseudocapacitive electrodes and gas sensors."
+    ja: "MXene表面の酸化を制御して準安定または非晶質のTiO₂を形成し、Ga₂O₃などの酸化物と接合します。得られたヘテロ構造を光触媒、疑似容量電極、ガスセンサーに応用します。"
+    zh: "我们调控 MXene 的表面氧化以形成亚稳态或非晶态 TiO₂，并与 Ga₂O₃ 等氧化物复合，将所得异质结构用于光催化、赝电容电极和气体传感器。"
+  research.p1.cross_inst:
+    ko: "핵심 장비: 마이크로파 합성 장치, 글로브박스 및 제논 플래시광(IPL) 시스템 →"
+    en: "Core Instruments: Microwave Synthesis System, Glove Box & IPL System →"
+    ja: "主要設備: マイクロ波合成装置、グローブボックス、IPL装置 →"
+    zh: "核心设备：微波合成仪、手套箱及强脉冲光（IPL）系统 →"
+  research.p1.cross_pubs:
+    ko: "연구성과 페이지에서 MXene 분야 논문 전체 보기 →"
+    en: "View all MXene publications in Publications →"
+    ja: "研究業績ページでMXene分野の全論文を見る →"
+    zh: "在研究成果页面查看全部 MXene 论文 →"
+
+  research.p2.kicker:
+    ko: "핵심 연구 02 · 0D-3D 기능성 나노소재"
+    en: "Pillar 02 · 0D-3D Nanomaterials"
+    ja: "Pillar 02 · 0D-3D機能性ナノ材料"
+    zh: "Pillar 02 · 0D-3D 功能纳米材料"
+  research.p2.title:
+    ko: "다차원 기능성 나노소재 합성"
+    en: "Multidimensional Functional Nanomaterials"
+    ja: "多次元機能性ナノ材料合成"
+    zh: "多维功能纳米材料合成"
+  research.p2.lead:
+    ko: "차원이 서로 다른 나노소재를 합성하고 하나의 복합 구조로 결합합니다. 금속·금속산화물 나노입자(0D), 전기방사 나노섬유와 CNT(1D), 그래핀(2D), 다공성 MOF(3D)의 조성과 기공 구조를 조절해 가스 흡착, 센서, 환경 촉매에 필요한 표면 특성을 구현합니다."
+    en: "We synthesize nanomaterials of different dimensionalities and combine them into composite structures. By tuning the composition and porosity of metal and metal-oxide nanoparticles (0D), electrospun nanofibers and CNTs (1D), graphene (2D) and porous MOFs (3D), we obtain the surface properties needed for gas adsorption, sensing and environmental catalysis."
+    ja: "次元の異なるナノ材料を合成し、一つの複合構造へと組み合わせます。金属・金属酸化物ナノ粒子（0D）、電界紡糸ナノファイバーとCNT（1D）、グラフェン（2D）、多孔質MOF（3D）の組成と細孔構造を調整し、ガス吸着、センサー、環境触媒に必要な表面特性を実現します。"
+    zh: "我们合成不同维度的纳米材料，并将其组合为复合结构。通过调节金属与金属氧化物纳米颗粒（0D）、静电纺丝纳米纤维与碳纳米管（1D）、石墨烯（2D）及多孔 MOF（3D）的组成与孔结构，实现气体吸附、传感和环境催化所需的表面特性。"
+  research.p2.fig1_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 2(a).</span> 레이저 조사로 HKUST-1 금속-유기 골격체(MOF)를 활성화하고 기공 구조를 조절해 CO₂/CH₄ 흡착 특성을 높이는 공정 <a href="https://doi.org/10.1002/smll.202514765" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 2(a).</span> Laser irradiation that activates the metal-organic framework (MOF) HKUST-1 and tunes its porosity to enhance CO₂/CH₄ adsorption <a href="https://doi.org/10.1002/smll.202514765" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 2(a).</span> レーザー照射により金属有機構造体（MOF）HKUST-1を活性化し、細孔構造を調整してCO₂/CH₄吸着特性を高めるプロセス <a href="https://doi.org/10.1002/smll.202514765" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 2(a).</span> 利用激光辐照活化金属有机框架（MOF）HKUST-1 并调控其孔结构，以提升 CO₂/CH₄ 吸附性能的工艺 <a href="https://doi.org/10.1002/smll.202514765" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+  research.p2.fig2_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 2(b).</span> 호기 중 아세톤을 감지하기 위해 환원 그래핀 산화물(rGO)과 Pd로 이중 증감한 중공 SnO₂ 나노구체 <a href="https://doi.org/10.1016/j.apsusc.2025.162959" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Appl. Surf. Sci.</em>, 2025)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 2(b).</span> Hollow SnO₂ nanospheres dual-sensitized with reduced graphene oxide (rGO) and Pd for detecting acetone in exhaled breath <a href="https://doi.org/10.1016/j.apsusc.2025.162959" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Appl. Surf. Sci.</em>, 2025)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 2(b).</span> 呼気中のアセトンを検知するため、還元型酸化グラフェン（rGO）とPdで二重増感した中空SnO₂ナノ球体 <a href="https://doi.org/10.1016/j.apsusc.2025.162959" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Appl. Surf. Sci.</em>, 2025)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 2(b).</span> 用于检测呼气中丙酮的还原氧化石墨烯（rGO）与 Pd 双重敏化中空 SnO₂ 纳米球 <a href="https://doi.org/10.1016/j.apsusc.2025.162959" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Appl. Surf. Sci.</em>, 2025)</a>.'
+  research.p2.t1.title:
+    ko: "0D 금속·금속산화물 나노입자와 3D MOF"
+    en: "0D Metal & Metal-Oxide Nanoparticles and 3D MOFs"
+    ja: "0D金属・金属酸化物ナノ粒子と3D MOF"
+    zh: "0D 金属与金属氧化物纳米颗粒及 3D MOF"
+  research.p2.t1.body:
+    ko: "Pd와 Cu–Ag 등 금속 나노입자, 중공 SnO₂·TiO₂ 나노구체, HKUST-1과 ZIF-8 같은 다공성 MOF를 합성합니다. 입자의 조성과 중공 구조, MOF의 기공을 조절해 가스 흡착량과 표면 반응성을 높입니다."
+    en: "We synthesize metal nanoparticles such as Pd and Cu–Ag, hollow SnO₂ and TiO₂ nanospheres, and porous MOFs such as HKUST-1 and ZIF-8. Tuning particle composition, hollow structure and MOF porosity improves gas uptake and surface reactivity."
+    ja: "PdやCu–Agなどの金属ナノ粒子、中空SnO₂・TiO₂ナノ球体、HKUST-1やZIF-8などの多孔質MOFを合成します。粒子の組成と中空構造、MOFの細孔を調整し、ガス吸着量と表面反応性を高めます。"
+    zh: "我们合成 Pd、Cu–Ag 等金属纳米颗粒，中空 SnO₂ 与 TiO₂ 纳米球，以及 HKUST-1、ZIF-8 等多孔 MOF，并通过调节颗粒组成、中空结构和 MOF 孔道来提高气体吸附量与表面反应活性。"
+  research.p2.t2.title:
+    ko: "1D 전기방사 섬유·CNT와 2D 그래핀"
+    en: "1D Electrospun Fibers, CNTs & 2D Graphene"
+    ja: "1D電界紡糸ファイバー・CNTと2Dグラフェン"
+    zh: "1D 静电纺丝纤维、碳纳米管与 2D 石墨烯"
+  research.p2.t2.body:
+    ko: "전기방사로 만든 탄소 나노섬유와 CNT, 그래핀을 전도성 지지체로 활용합니다. 지지체 표면에 MXene이나 금속산화물 나노입자를 결합해 전극, 스트레인 센서, 촉매에 쓰이는 복합소재를 개발합니다."
+    en: "We use electrospun carbon nanofibers, CNTs and graphene as conductive scaffolds. Combining them with MXene or metal-oxide nanoparticles gives composites for electrodes, strain sensors and catalysts."
+    ja: "電界紡糸で作製した炭素ナノファイバー、CNT、グラフェンを導電性の担体として活用します。担体にMXeneや金属酸化物ナノ粒子を組み合わせ、電極、ひずみセンサー、触媒向けの複合材料を開発しています。"
+    zh: "我们以静电纺丝碳纳米纤维、碳纳米管和石墨烯作为导电载体，并与 MXene 或金属氧化物纳米颗粒复合，开发用于电极、应变传感器和催化剂的复合材料。"
+  research.p2.t3.title:
     ko: 환경 촉매(De-NOₓ SCR) 및 적층제조 소재 내구성
     en: Environmental Catalysis (De-NOₓ SCR) & Durability of Additively Manufactured Alloys
     ja: 環境触媒（De-NOₓ SCR）および積層造形材料の耐久性
     zh: 环境催化（De-NOₓ SCR）与增材制造材料结构耐久性
-  research.p1.t3.body:
+  research.p2.t3.body:
     ko: "질소산화물(NOₓ)의 선택적 촉매 환원(SCR)을 위한 V₂O₅–WO₃/TiO₂ 촉매 설계, 산업용 나트륨계 탈황 흡착제 재생 공정, 그리고 3D 적층제조 합금의 in-situ 수소취화 저항성 진단 기술을 연구합니다."
     en: "Rational design of V₂O₅–WO₃/TiO₂ catalysts for selective catalytic reduction (SCR) of NOₓ, regeneration of industrial Na-based desulfurization sorbents, and in-situ hydrogen embrittlement diagnostics of additively manufactured alloys."
     ja: "窒素酸化物（NOₓ）の選択的触媒還元（SCR）に向けたV₂O₅–WO₃/TiO₂触媒の合理的設計、産業用ナトリウム系脱硫吸着剤の再生、および3D積層造形合金のその場（in-situ）水素脆化診断技術を研究しています。"
     zh: "合理设计用于氮氧化物（NOₓ）选择性催化还原（SCR）的 V₂O₅–WO₃/TiO₂ 催化剂、工业钠基脱硫吸附剂再生工艺，以及 3D 增材制造合金的原位氢脆抗性诊断技术。"
+  research.p2.cross_inst:
+    ko: "핵심 장비: 전기방사 장치, 마이크로파 합성 장치 및 관상로 →"
+    en: "Core Instruments: Electrospinning System, Microwave Synthesis System & Tube Furnace →"
+    ja: "主要設備: 電界紡糸装置、マイクロ波合成装置、管状炉 →"
+    zh: "核心设备：静电纺丝设备、微波合成仪及管式炉 →"
+  research.p2.cross_pubs:
+    ko: "연구성과 페이지에서 나노소재 분야 논문 전체 보기 →"
+    en: "View all nanomaterials publications in Publications →"
+    ja: "研究業績ページでナノ材料分野の全論文を見る →"
+    zh: "在研究成果页面查看全部纳米材料论文 →"
 
-  research.p2.kicker:
-    ko: 핵심 연구 02 · 초고속 광열 나노공정
-    en: Pillar 02 · Photonic Processing
-    ja: Pillar 02 · 超高速光熱ナノ製造プロセス
-    zh: Pillar 02 · 超快光热纳米制造工艺
-  research.p2.title:
-    ko: 초고속 광열 나노공정
-    en: Ultrafast Photonic Nanomanufacturing
-    ja: 超高速光熱ナノ製造プロセス
-    zh: 超快光热纳米制造工艺
-  research.p2.lead:
+  research.p4.kicker:
+    ko: "핵심 연구 04 · 배터리 및 슈퍼커패시터"
+    en: "Pillar 04 · Energy Storage"
+    ja: "Pillar 04 · 電池・スーパーキャパシタ"
+    zh: "Pillar 04 · 电池与超级电容器"
+  research.p4.title:
+    ko: "배터리 · 슈퍼커패시터"
+    en: "Battery · Supercapacitor"
+    ja: "電池・スーパーキャパシタ"
+    zh: "电池 · 超级电容器"
+  research.p4.lead:
+    ko: "본 연구실은 차세대 전기화학 에너지 저장 시스템을 위한 저차원 나노소재의 합리적 구조 설계와 계면 공학에 집중하고 있습니다. 빠른 이온 전달 동역학과 장기 충·방전 안정성을 갖춘 하이브리드 슈퍼커패시터와 다공성 2D MXene 이차전지 음극재를 개발합니다."
+    en: "Our laboratory focuses on rational architecture design and interface engineering of low-dimensional nanomaterials for next-generation electrochemical energy storage. We develop hybrid supercapacitors and porous 2D MXene battery anodes with rapid ion-transport kinetics and long-term cyclic stability."
+    ja: "当研究室は、次世代の電気化学エネルギー貯蔵システムに向けた低次元ナノ材料の合理的構造設計と界面工学に注力しています。高速なイオン輸送カイネティクスと長期サイクル安定性を兼ね備えたハイブリッドスーパーキャパシタと多孔質2D MXene二次電池負極を開発しています。"
+    zh: "本实验室专注于面向下一代电化学能量存储系统的低维纳米材料合理结构设计与界面工程，致力于开发兼具快速离子传输动力学与长循环稳定性的混合超级电容器和多孔二维 MXene 二次电池负极。"
+  research.p4.fig1_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 4(a).</span> 하이브리드 코인셀 슈퍼커패시터 응용을 위한 3D 니켈 폼 위 Co-MOF/Ni–Co 황화물(NCS) 복합 나노페탈 어레이의 상온 연속 합성 <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 4(a).</span> Room-temperature sequential synthesis of Co-MOF/Ni–Co sulfide (NCS) composite nanopetal arrays on 3D Ni foam for hybrid coin-cell supercapacitors <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 4(a).</span> ハイブリッドコインセル型スーパーキャパシタに向けた3Dニッケルフォーム上へのCo-MOF/Ni–Co硫化物（NCS）複合ナノ花弁状アレイの常温逐次合成 <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 4(a).</span> 面向混合纽扣超级电容器的三维泡沫镍基底 Co-MOF/镍钴硫化物（NCS）复合纳米花瓣阵列室温连续合成 <a href="https://doi.org/10.1016/j.est.2024.111764" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>J. Energy Storage</em>, 2024)</a>.'
+  research.p4.fig2_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 4(b).</span> 리튬이온전지 음극 응용을 위해 재적층된 Ti₃C₂Tₓ MXene 필름을 3차원 다공성 MXene/TiO₂ 나노복합체로 순간 전환하는 제논 플래시광(IPL) 구조화 공정 <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 4(b).</span> Instantaneous flashlight-induced structuring of restacked Ti₃C₂Tₓ MXene into a 3D porous MXene/TiO₂ nanocomposite anode for Li-ion batteries <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 4(b).</span> リチウムイオン電池負極に向け、再積層したTi₃C₂Tₓ MXeneフィルムを3次元多孔質MXene/TiO₂ナノ複合体へと瞬時に構造化するフラッシュ光（IPL）処理 <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 4(b).</span> 利用强脉冲闪光（IPL）将重堆叠 Ti₃C₂Tₓ MXene 薄膜瞬态构建为用于锂离子电池负极的三维多孔 MXene/TiO₂ 纳米复合材料 <a href="https://doi.org/10.1016/j.cej.2024.149598" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2024)</a>.'
+
+  research.p4.t1.title:
+    ko: 하이브리드 슈퍼커패시터 및 구조형 전극
+    en: Hybrid Supercapacitors & Structural Electrodes
+    ja: ハイブリッドスーパーキャパシタおよび構造型電極
+    zh: 混合超级电容器与结构电极
+  research.p4.t1.body:
+    ko: "금속-유기 골격체(Co-MOF) 및 전이금속 황화물(Ni–Co sulfide) 복합 나노페탈 어레이 합성과 더불어, 레이저 및 초고속 펄스광(IPL)으로 설계된 Co₃O₄·Co(OH)₂ 탄소나노섬유 전극을 통해 출력 특성 저하 없이 높은 에너지 밀도를 구현합니다."
+    en: "Synthesis of metal-organic framework (Co-MOF) and transition metal sulfide (Ni–Co sulfide) composite nanopetal arrays, alongside laser- and IPL-engineered Co₃O₄ and Co(OH)₂ carbon nanofiber electrodes delivering high energy density without sacrificing power capability."
+    ja: "金属有機構造体（Co-MOF）と遷移金属硫化物（Ni–Co sulfide）複合ナノペタルアレイの合成に加え、レーザーおよびフラッシュ光（IPL）で設計したCo₃O₄・Co(OH)₂炭素ナノファイバー電極により、出力特性を損なうことなく高エネルギー密度を実現します。"
+    zh: "合成金属有机框架（Co-MOF）与过渡金属硫化物（Ni–Co sulfide）复合纳米花瓣阵列，并结合激光与强脉冲光（IPL）构筑 Co₃O₄ 及 Co(OH)₂ 碳纳米纤维电极，在不牺牲功率特性的前提下实现高能量密度。"
+  research.p4.t2.title:
+    ko: 2D MXene 및 차세대 이차전지 음극재
+    en: 2D MXene & Next-Generation Battery Anodes
+    ja: 2D MXeneおよび次世代二次電池負極材
+    zh: 二维 MXene 与下一代二次电池负极材料
+  research.p4.t2.body:
+    ko: "2차원 Ti₃C₂Tₓ 및 바나듐계 MXene의 토포케미컬 전환, 수직 배향 및 광열 다공성 구조화를 통해 나노시트 재적층(restacking)을 방지하고 리튬이온 및 전고체전지의 충·방전 부피 팽창을 완충합니다."
+    en: "Topochemical conversion, vertical alignment, and photothermal structuring of 2D Ti₃C₂Tₓ and vanadium-based MXenes into porous MXene/TiO₂ architectures to prevent sheet restacking and buffer volumetric expansion in Li-ion and solid-state batteries."
+    ja: "2次元Ti₃C₂Tₓおよびバナジウム系MXeneのトポケミカル変換、垂直配向、および光熱多孔質構造化により、ナノシートの再積層を抑制し、リチウムイオン電池や全固体電池における体積膨張を緩衝します。"
+    zh: "通过对二维 Ti₃C₂Tₓ 与钒基 MXene 进行拓扑化学转化、垂直取向调控及光热多孔构筑，形成多孔 MXene/TiO₂ 复合结构，有效抑制纳米片重堆叠并缓冲锂离子电池与全固态电池中的体积膨胀。"
+
+  research.p3.kicker:
+    ko: 핵심 연구 03 · 초고속 광열 나노공정
+    en: Pillar 03 · Photonic Processing
+    ja: Pillar 03 · 超高速光熱ナノ製造プロセス
+    zh: Pillar 03 · 超快光热纳米制造工艺
+  research.p3.title:
+    ko: "초고속 펄스광(IPL) 나노공정"
+    en: "Xenon IPL Nanomanufacturing"
+    ja: "キセノンIPLナノ加工"
+    zh: "氙灯 IPL 纳米制造"
+  research.p3.lead:
     ko: "기존의 고온 전기로 열처리 공정은 수 시간이 소요되며 열에 취약한 유연 고분자 기판을 손상시키고 원치 않는 상분리를 유발합니다. ACE² Lab은 상온·밀리초(ms) 단위의 나노제조 플랫폼으로서 초고속 제논 펄스광(IPL) 광열 소결과 레이저 유도 그래핀(LIG) 공정을 선도하고 있습니다."
     en: "Conventional thermal annealing requires hours in high-temperature furnaces, damaging flexible polymer substrates and inducing unwanted phase segregation. ACE² Lab pioneers Intense Pulsed Light (IPL) flash sintering and laser-assisted photothermal processing as a room-temperature, millisecond-scale nanomanufacturing platform."
     ja: "従来の高温電気炉による熱処理は数時間を要し、熱に弱い柔軟高分子基板の損傷や望ましくない相分離を引き起こします。ACE² Labは、常温・ミリ秒単位のナノ製造プラットフォームとして、フラッシュランプ光焼結（IPL）およびレーザー支援光熱プロセスを先導しています。"
     zh: "传统高温管式炉退火耗时数小时，易损伤热敏柔性高分子基底并引发非预期的相分离。ACE² Lab 开拓了以强脉冲光（IPL）闪光烧结与激光辅助光热加工为核心的室温、毫秒级超快纳米制造平台。"
-  research.p2.fig1_cap:
-    ko: '<span class="ed-pillar__fig-label">Figure 2(a).</span> 콜로이드 양자점(PbS CQD) 박막의 열유도 표면 트랩 억제를 위한 밀리초 플래시광 어닐링(FLA) 광열 표면 처리 <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, 표지논문 선정)</a>.'
-    en: '<span class="ed-pillar__fig-label">Figure 2(a).</span> Millisecond flashlight annealing (FLA) photothermal surface treatment of PbS colloidal quantum dot (CQD) films for surface trap suppression <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, Front Cover)</a>.'
-    ja: '<span class="ed-pillar__fig-label">Figure 2(a).</span> PbSコロイド量子ドット（CQD）薄膜の表面トラップ準位を抑制するミリ秒フラッシュ光アニーリング（FLA）光熱表面処理 <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, Front Cover)</a>.'
-    zh: '<span class="ed-pillar__fig-label">Figure 2(a).</span> 抑制 PbS 胶体量子点（CQD）薄膜热诱导表面缺陷态的毫秒级闪光退火（FLA）光热表面处理技术 <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, 封面论文)</a>.'
-  research.p2.fig2_cap:
-    ko: '<span class="ed-pillar__fig-label">Figure 2(b).</span> 포름산구리 및 Cu–Ag 하이브리드 나노입자의 제논 플래시 램프 광열 환원·소결을 통한 내산화성 고전도성 전극 형성 <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
-    en: '<span class="ed-pillar__fig-label">Figure 2(b).</span> Xenon flash lamp photothermal reduction and sintering of copper formate / Cu–Ag hybrid nanoparticles into oxidation-resistant conductive electrodes <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
-    ja: '<span class="ed-pillar__fig-label">Figure 2(b).</span> ギ酸銅およびCu–Agハイブリッドナノ粒子のキセノンフラッシュランプ光熱還元・焼結による耐酸化性導電電極の形成 <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
-    zh: '<span class="ed-pillar__fig-label">Figure 2(b).</span> 利用氙灯闪光灯对甲酸铜及 Cu–Ag 复合纳米颗粒进行光热还原与烧结，制备抗氧化高导电电极走线 <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
+  research.p3.fig1_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 3(a).</span> 콜로이드 양자점(PbS CQD) 박막의 열유도 표면 트랩 억제를 위한 밀리초 플래시광 어닐링(FLA) 광열 표면 처리 <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, 표지논문 선정)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 3(a).</span> Millisecond flashlight annealing (FLA) photothermal surface treatment of PbS colloidal quantum dot (CQD) films for surface trap suppression <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, Front Cover)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 3(a).</span> PbSコロイド量子ドット（CQD）薄膜の表面トラップ準位を抑制するミリ秒フラッシュ光アニーリング（FLA）光熱表面処理 <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, Front Cover)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 3(a).</span> 抑制 PbS 胶体量子点（CQD）薄膜热诱导表面缺陷态的毫秒级闪光退火（FLA）光热表面处理技术 <a href="https://doi.org/10.1002/smll.202400380" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2024, 封面论文)</a>.'
+  research.p3.fig2_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 3(b).</span> 포름산구리 및 Cu–Ag 하이브리드 나노입자의 제논 플래시 램프 광열 환원·소결을 통한 내산화성 고전도성 전극 형성 <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 3(b).</span> Xenon flash lamp photothermal reduction and sintering of copper formate / Cu–Ag hybrid nanoparticles into oxidation-resistant conductive electrodes <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 3(b).</span> ギ酸銅およびCu–Agハイブリッドナノ粒子のキセノンフラッシュランプ光熱還元・焼結による耐酸化性導電電極の形成 <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 3(b).</span> 利用氙灯闪光灯对甲酸铜及 Cu–Ag 复合纳米颗粒进行光热还原与烧结，制备抗氧化高导电电极走线 <a href="https://doi.org/10.1021/acsami.6b07826" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>ACS Appl. Mater. Interfaces</em>, 2016)</a>.'
 
-  research.p2.t1.title:
+  research.p3.t1.title:
     ko: 초고속 펄스광(IPL) 소결 및 상전이 제어
     en: Intense Pulsed Light (IPL) Sintering & Phase Engineering
     ja: フラッシュランプ光焼結（IPL）および結晶相エンジニアリング
     zh: 强脉冲光（IPL）烧结与相变工程
-  research.p2.t1.body:
+  research.p3.t1.body:
     ko: "광대역 제논 플래시 램프에서 방출되는 고에너지 밀리초 광학 펄스를 통해 선택적 광열 전환을 유도하며, 열변색 스마트 윈도우용 VO₂(B) → VO₂(M) 초고속 상전이 제어 및 유연 기판 위 내산화성 금속 배선 소결을 달성합니다."
     en: "Broad-spectrum xenon flash lamp irradiation delivering high-energy millisecond optical pulses for selective photothermal conversion, enabling ultrafast VO₂(B) → VO₂(M) phase engineering for thermochromic smart windows and oxidation-resistant metallic tracks on flexible substrates."
     ja: "広帯域キセノンフラッシュランプによる高エネルギー・ミリ秒光パルス照射で選択的な光熱変換を誘起し、サーモクロミックスマートウィンドウ向けVO₂(B) → VO₂(M)超高速相転移制御や柔軟基板上の耐酸化性金属配線焼結を実現します。"
     zh: "利用宽谱氙灯闪光灯发射的高能毫秒光脉冲实现选择性光热转化，驱动热致变色智能窗中 VO₂(B) → VO₂(M) 的超快相变调控，并在柔性基底上实现抗氧化金属导电走线的低温光烧结。"
-  research.p2.t2.title:
+  research.p3.t2.title:
     ko: 광열 표면 개질 및 결함 제어 공학
     en: Photothermal Surface & Defect Engineering
     ja: 光熱表面改質および欠陥エンジニアリング
     zh: 光热表面改性及缺陷调控工程
-  research.p2.t2.body:
+  research.p3.t2.body:
     ko: "밀리초 펄스광 표면 처리와 계면 공학을 통해 하부 기능성 박막 손상 없이 열유도 표면 트랩 준위를 치유하고 산소 공공(Oxygen vacancy) 농도를 제어하며 다공성 2D MXene/산화물 나노복합체를 구조화합니다."
     en: "Millisecond pulsed-light surface treatment and interface engineering to heal thermally induced surface trap states, control oxygen vacancies, and structure porous 2D MXene/oxide nanocomposites without damaging underlying functional layers."
     ja: "ミリ秒パルス光による表面処理と界面工学を通じて、下層の機能層を損傷することなく熱誘起表面トラップ準位を修復し、酸素空孔を制御するとともに、多孔質2D MXene/酸化物ナノ複合体を構造化します。"
     zh: "通过毫秒脉冲光表面处理与界面工程，在不损伤底层功能薄膜的前提下修复热诱导表面陷阱态、调控氧空位浓度，并构筑多孔二维 MXene/氧化物纳米复合结构。"
-  research.p2.t3.title:
+  research.p3.t3.title:
     ko: 플래시 및 레이저 유도 그래핀 (FIG / LIG)
     en: Flash- & Laser-Induced Graphene (FIG / LIG)
     ja: フラッシュ・レーザー誘起グラフェン (FIG / LIG)
     zh: 闪光与激光诱导石墨烯 (FIG / LIG)
-  research.p2.t3.body:
+  research.p3.t3.body:
     ko: "폴리이미드 필름, 셀룰로오스 종이 및 인쇄 토너를 대기 중에서 마스크 없이 광열 흑연화하여 마이크로 슈퍼커패시터, 수분 유도 발전 소자 및 웨어러블 전자소자용 3차원 다공성 그래핀 전극을 직접 제작합니다."
     en: "Maskless, ambient-air photothermal graphitization of polyimide films, cellulose papers, and printed toner into 3D porous graphene electrodes for micro-supercapacitors, moisture-driven power generators, and wearable electronics."
     ja: "ポリイミドフィルム、セルロース紙、および印刷トナーを大気中でマスクレス光熱黒鉛化し、マイクロスーパーキャパシタ、水分誘起発電素子、ウェアラブル電子機器向けの3次元多孔質グラフェン電極を直接作製します。"
     zh: "在常温大气环境下对聚酰亚胺薄膜、纤维素纸及印刷碳粉进行无掩模光热石墨化，直接制备面向微型超级电容器、湿气诱导发电器件及可穿戴电子产品的三维多孔石墨烯电极。"
 
-  research.p3.kicker:
-    ko: 핵심 연구 03 · 유연 센서 및 생체·환경 소자
-    en: Pillar 03 · Sensor Technologies
-    ja: Pillar 03 · フレキシブルセンサー・バイオ環境素子
-    zh: Pillar 03 · 柔性传感与生物环境器件
-  research.p3.title:
-    ko: 유연 센서 및 생체·환경 모니터링 소자
-    en: Flexible Sensors & Bio-Environmental Devices
-    ja: フレキシブルセンサーおよび生体・環境モニタリング素子
-    zh: 柔性传感器与生物/环境监测器件
-  research.p3.lead:
+  research.p5.kicker:
+    ko: 핵심 연구 05 · 유연 센서 및 생체·환경 소자
+    en: Pillar 05 · Sensor Technologies
+    ja: Pillar 05 · フレキシブルセンサー・バイオ環境素子
+    zh: Pillar 05 · 柔性传感与生物环境器件
+  research.p5.title:
+    ko: "가스센서 · 유연센서"
+    en: "Gas · Flexible Sensor"
+    ja: "ガス・フレキシブルセンサー"
+    zh: "气体 · 柔性传感器"
+  research.p5.lead:
     ko: "ACE² Lab은 실시간 헬스케어 생체신호 모니터링, 호기(날숨) 기반 질병 진단, 유해 환경가스 감지를 위한 유연 웨어러블 센싱 시스템을 설계합니다. 2D MXene, 레이저 유도 그래핀(LIG), 반도체 나노구조체와 머신러닝 데이터 분석을 결합하여 높은 민감도·선택성·기계적 신뢰성을 달성합니다."
     en: "ACE² Lab designs flexible, wearable, and environmental sensing systems for real-time healthcare biomonitoring, exhaled breath diagnosis, and toxic gas detection. By combining 2D MXenes, laser-induced graphene, semiconductor nanostructures, and machine-learning analytics, we achieve high sensitivity, selectivity, and mechanical reliability."
     ja: "ACE² Labは、リアルタイムのヘルスケア生体モニタリング、呼気診断、および有害ガス検知に向けたフレキシブル・ウェアラブルセンシングシステムを設計しています。2D MXene、レーザー誘起グラフェン（LIG）、半導体ナノ構造と機械学習解析を融合し、高い感度・選択性・機械的信頼性を実現します。"
     zh: "ACE² Lab 设计面向实时医疗健康生理监测、呼气疾病诊断及有毒有害气体检测的柔性与可穿戴传感系统。通过结合二维 MXene、激光诱导石墨烯（LIG）、半导体纳米结构与机器学习算法，实现高灵敏度、高选择性与优异的机械可靠性。"
-  research.p3.fig1_cap:
-    ko: '<span class="ed-pillar__fig-label">Figure 3(a).</span> 실시간 심폐소생술(CPR) 압박 깊이·속도 피드백을 위해 무선 모바일 텔레메트리와 결합된 다층 MXene/한지(닥종이) 기반 유연 촉각 센서 <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
-    en: '<span class="ed-pillar__fig-label">Figure 3(a).</span> Multi-layered MXene/Hanji (mulberry paper) flexible tactile sensor integrated with wireless mobile telemetry for real-time CPR compression depth and rate feedback <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
-    ja: '<span class="ed-pillar__fig-label">Figure 3(a).</span> リアルタイム心肺蘇生（CPR）圧迫深度・速度フィードバックに向け、無線モバイルテレメトリと統合した多層MXene／韓紙（コウゾ紙）フレキシブル触覚センサー <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
-    zh: '<span class="ed-pillar__fig-label">Figure 3(a).</span> 集成无线移动遥测功能的多层 MXene/桑皮纸柔性触觉传感器，用于心肺复苏（CPR）按压深度与频率的实时反馈 <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
-  research.p3.fig2_cap:
-    ko: '<span class="ed-pillar__fig-label">Figure 3(b).</span> 호기 일산화질소(NO) 분석 및 호흡기 질환 진단을 위한 나노구조 복합 전자코(E-nose) 어레이 및 머신러닝 특징 추출 파이프라인 <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
-    en: '<span class="ed-pillar__fig-label">Figure 3(b).</span> Nanostructured composite electronic-nose (E-nose) array coupled with machine-learning feature extraction for exhaled nitric oxide (NO) breathomics and respiratory diagnosis <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
-    ja: '<span class="ed-pillar__fig-label">Figure 3(b).</span> 呼気一酸化窒素（NO）解析および呼吸器疾患診断のためのナノ構造複合電子鼻（E-nose）アレイと機械学習特徴抽出パイプライン <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
-    zh: '<span class="ed-pillar__fig-label">Figure 3(b).</span> 结合机器学习特征提取的纳米复合电子鼻（E-nose）传感器阵列，用于呼出气一氧化氮（NO）分析与呼吸系统疾病辅助诊断 <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
+  research.p5.fig1_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 5(a).</span> 실시간 심폐소생술(CPR) 압박 깊이·속도 피드백을 위해 무선 모바일 텔레메트리와 결합된 다층 MXene/한지(닥종이) 기반 유연 촉각 센서 <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 5(a).</span> Multi-layered MXene/Hanji (mulberry paper) flexible tactile sensor integrated with wireless mobile telemetry for real-time CPR compression depth and rate feedback <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 5(a).</span> リアルタイム心肺蘇生（CPR）圧迫深度・速度フィードバックに向け、無線モバイルテレメトリと統合した多層MXene／韓紙（コウゾ紙）フレキシブル触覚センサー <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 5(a).</span> 集成无线移动遥测功能的多层 MXene/桑皮纸柔性触觉传感器，用于心肺复苏（CPR）按压深度与频率的实时反馈 <a href="https://doi.org/10.1002/smll.74205" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Small</em>, 2026)</a>.'
+  research.p5.fig2_cap:
+    ko: '<span class="ed-pillar__fig-label">Figure 5(b).</span> 호기 일산화질소(NO) 분석 및 호흡기 질환 진단을 위한 나노구조 복합 전자코(E-nose) 어레이 및 머신러닝 특징 추출 파이프라인 <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
+    en: '<span class="ed-pillar__fig-label">Figure 5(b).</span> Nanostructured composite electronic-nose (E-nose) array coupled with machine-learning feature extraction for exhaled nitric oxide (NO) breathomics and respiratory diagnosis <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
+    ja: '<span class="ed-pillar__fig-label">Figure 5(b).</span> 呼気一酸化窒素（NO）解析および呼吸器疾患診断のためのナノ構造複合電子鼻（E-nose）アレイと機械学習特徴抽出パイプライン <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
+    zh: '<span class="ed-pillar__fig-label">Figure 5(b).</span> 结合机器学习特征提取的纳米复合电子鼻（E-nose）传感器阵列，用于呼出气一氧化氮（NO）分析与呼吸系统疾病辅助诊断 <a href="https://doi.org/10.1016/j.cej.2026.176545" target="_blank" rel="noopener" class="ed-pillar__fig-doi">(<em>Chem. Eng. J.</em>, 2026)</a>.'
 
-  research.p3.t1.title:
+  research.p5.t1.title:
     ko: 유연 촉각 및 호흡 헬스케어 센서
     en: Flexible Tactile & Respiration Healthcare Sensors
     ja: フレキシブル触覚および呼吸ヘルスケアセンサー
     zh: 柔性触觉与呼吸医疗健康传感器
-  research.p3.t1.body:
+  research.p5.t1.body:
     ko: "실시간 심폐소생술(CPR) 피드백 등 광대역 압력 감지가 가능한 다층 MXene 코팅 한지 촉각 센서와, 인체 호흡을 연속 추적하는 레이저 직접 패터닝 3D 다공성 그래핀(LIG) 습도 센서를 개발합니다."
     en: "Multi-layered MXene-coated mulberry paper tactile sensors for wide-pressure-range wearable monitoring (such as real-time CPR feedback) and direct-laser-written 3D porous graphene (LIG) humidity sensors for continuous human respiration tracking."
     ja: "リアルタイムCPRフィードバックなど広範囲な圧力検知が可能な多層MXeneコーティング韓紙触覚センサーと、ヒトの呼吸を連続追跡するレーザー直接描画3D多孔質グラフェン（LIG）湿度センサーを開発しています。"
     zh: "开发用于宽压力范围可穿戴监测（如实时 CPR 按压反馈）的多层 MXene 涂覆桑皮纸柔性触觉传感器，以及用于人体呼吸连续监测的激光直写三维多孔石墨烯（LIG）湿度传感器。"
-  research.p3.t2.title:
+  research.p5.t2.title:
     ko: 인공지능(AI) 결합 나노 전자코 및 호기 진단
     en: AI-Assisted Electronic Nose & Breathomics
     ja: AI支援型電子鼻（E-nose）および呼気診断
     zh: 人工智能辅助电子鼻（E-nose）与呼气组学诊断
-  research.p3.t2.body:
+  research.p5.t2.body:
     ko: "InGaN/GaN 다중양자우물(MQW) 나노와이어, Ga₂O₃/Ti₃C₂Tₓ MXene 이종접합, Pd/rGO 기능화 중공 SnO₂ 나노구체를 머신러닝 알고리즘과 결합하여 sub-ppm급 NO, NO₂, NH₃ 및 아세톤 바이오마커를 고선택성으로 판별합니다."
     en: "Integration of InGaN/GaN multi-quantum-well (MQW) nanowires, Ga₂O₃/Ti₃C₂Tₓ MXene heterostructures, and Pd/rGO-sensitized hollow SnO₂ nanospheres with machine-learning algorithms for selective sub-ppm NO, NO₂, NH₃, and acetone biomarker detection."
     ja: "InGaN/GaN多重量子井戸（MQW）ナノワイヤ、Ga₂O₃/Ti₃C₂Tₓ MXeneヘテロ構造、およびPd/rGO増感中空SnO₂ナノ球体を機械学習アルゴリズムと統合し、sub-ppmレベルのNO、NO₂、NH₃、アセトン生体指標を高選択的に検出します。"
     zh: "将 InGaN/GaN 多量子阱（MQW）纳米线、Ga₂O₃/Ti₃C₂Tₓ MXene 异质结及 Pd/rGO 敏化中空 SnO₂ 纳米球与机器学习算法深度融合，实现对亚 ppm 级 NO、NO₂、NH₃ 及丙酮生物标志物的高选择性识别。"
-  research.p3.t3.title:
+  research.p5.t3.title:
     ko: 마이크로 공진기 및 나노다공성 흡착 플랫폼
     en: Microresonator & Nanoporous Sorbent Platforms
     ja: マイクロ共振器およびナノ多孔質吸着プラットフォーム
     zh: 微纳谐振器与纳米多孔吸附传感平台
-  research.p3.t3.body:
+  research.p5.t3.body:
     ko: "수정진동자 미세저울(QCM) 및 마이크로캔틸레버 어레이 표면에 나노다공성 금속-유기 골격체(ZIF-8, MIL-53, Cu-BDC)를 직접 기능화하여 휘발성 유기화합물(VOC), CO₂ 및 병원체 면역반응을 초고감도로 정량 감지합니다."
     en: "Direct functionalization of quartz crystal microbalances (QCM) and microcantilever arrays with nanoporous metal-organic frameworks (ZIF-8, MIL-53, Cu-BDC) for gravimetric VOC, CO₂, and pathogen immunoassay sensing."
     ja: "水晶振動子マイクロバランス（QCM）やマイクロカンチレバーアレイにナノ多孔質金属有機構造体（ZIF-8, MIL-53, Cu-BDC）を直接機能化し、VOC、CO₂、および病原体免疫アッセイの重量変化型高感度センシングを行います。"
     zh: "在石英晶体微天平（QCM）与微悬臂梁阵列上直接功能化修饰纳米多孔金属有机框架（ZIF-8、MIL-53、Cu-BDC），实现挥发性有机物（VOCs）、CO₂ 及病原体免疫分析的高灵敏质量型传感。"
 
-  research.p1.cross_inst:
+  research.p4.cross_inst:
     ko: "핵심 장비: 충방전기·포텐쇼스탯, 글로브박스 및 BET 비표면적 분석기 →"
     en: "Core Instruments: Potentiostats, Glove Box & BET Analyzer →"
     ja: "主要設備: ポテンショスタット、グローブボックス、BET比表面積測定装置 →"
     zh: "核心设备：电化学工作站、手套箱及 BET 比表面积分析仪 →"
-  research.p1.cross_pubs:
+  research.p4.cross_pubs:
     ko: "연구성과 페이지에서 에너지 분야 논문 전체 보기 →"
     en: "View all energy publications in Publications →"
     ja: "研究業績ページでエネルギー分野の全論文を見る →"
-    zh: "在研究成果页面查看全部储能催化论文 →"
-  research.p2.cross_inst:
+    zh: "在研究成果页面查看全部储能论文 →"
+  research.p3.cross_inst:
     ko: "핵심 장비: PSTEK 제논 플래시광(IPL) 시스템, 스퍼터 코터 및 스핀 코터 →"
     en: "Core Instruments: PSTEK Flashlight, Sputter Coater & Spin Coater →"
     ja: "主要設備: PSTEKフラッシュ光焼結（IPL）装置、スパッタコーター、スピンコーター →"
     zh: "核心设备：PSTEK 强脉冲光（IPL）系统、磁控溅射仪及匀胶机 →"
-  research.p2.cross_pubs:
+  research.p3.cross_pubs:
     ko: "연구성과 페이지에서 광열 나노공정 논문 전체 보기 →"
     en: "View all photonic publications in Publications →"
     ja: "研究業績ページで光熱ナノプロセス分野の全論文を見る →"
     zh: "在研究成果页面查看全部光热纳米加工论文 →"
-  research.p3.cross_inst:
+  research.p5.cross_inst:
     ko: "핵심 장비: 가스 센서 측정 시스템, Mini-SEM 및 Keysight 정밀 멀티미터 →"
     en: "Core Instruments: Gas Sensor System, Mini-SEM & Keysight DMM →"
     ja: "主要設備: ガスセンサー評価システム、卓上SEM、Keysight精密マルチメータ →"
     zh: "核心设备：气敏测试系统、台式扫描电镜（Mini-SEM）及 Keysight 精密数字万用表 →"
-  research.p3.cross_pubs:
+  research.p5.cross_pubs:
     ko: "연구성과 페이지에서 센서 분야 논문 전체 보기 →"
     en: "View all sensor publications in Publications →"
     ja: "研究業績ページでセンサー分野の全論文を見る →"

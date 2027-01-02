@@ -1,0 +1,34 @@
+{% comment %}
+  Research pillar cover stage: 16:9 concept illustration with caption and AI-assistance disclosure.
+  Usage: {% include research_cover_stage.liquid img="..." alt="..." cap_i18n="research.p1.cover_cap" cap_ko="..." %}
+  img      - full-resolution original; <picture> serves its WebP thumb and image_lightbox.js opens the original
+  alt      - English alternative text (also shown as the lightbox caption)
+  cap_i18n - _data/i18n.yml ui key of the mechanism caption
+  cap_ko   - static Korean caption, identical to the ko value of cap_i18n
+{% endcomment %}
+{% assign stage_thumb = include.img | ace2_thumb_webp %}
+<figure class="ed-cover-stage">
+  <div class="ed-cover-stage__frame">
+    <picture class="ace2-pic">
+      {% if stage_thumb != '' %}<source srcset="{{ stage_thumb | relative_url }}" type="image/webp">{% endif %}
+      <img
+        src="{{ include.img | relative_url }}"
+        alt="{{ include.alt | escape }}"
+        width="2688"
+        height="1512"
+        loading="lazy"
+        decoding="async"
+        data-zoomable
+      >
+    </picture>
+    <span class="ed-cover-stage__zoom-hint" aria-hidden="true"
+      ><i class="fa-solid fa-magnifying-glass-plus"></i> <span data-i18n="research.cover_zoom_hint">클릭하면 확대됩니다</span></span
+    >
+  </div>
+  <figcaption class="ed-cover-stage__caption">
+    <p class="ed-cover-stage__cap-main" data-i18n="{{ include.cap_i18n }}">{{ include.cap_ko }}</p>
+    <p class="ed-cover-stage__cap-meta" data-i18n="research.cover_disclosure">
+      AI를 활용해 제작한 개념도입니다. 크기 비율은 실제와 다르며, 곡선은 측정 데이터가 아닙니다.
+    </p>
+  </figcaption>
+</figure>

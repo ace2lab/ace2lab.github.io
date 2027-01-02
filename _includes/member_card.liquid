@@ -123,6 +123,16 @@
             {% assign research_tab_hash = 'photonic' %}
           {% elsif research_field contains '센서' %}
             {% assign research_tab_hash = 'sensors' %}
+          {% elsif research_field contains '촉매'
+            or research_field contains 'MOF'
+            or research_field contains '전기방사'
+            or research_field contains '나노입자'
+            or research_field contains '그래핀'
+            or research_field contains 'CNT'
+          %}
+            {% assign research_tab_hash = 'nanomaterials' %}
+          {% elsif research_field contains 'MXene' or research_field contains '2D 나노소재' %}
+            {% assign research_tab_hash = 'mxene' %}
           {% endif %}
           <li class="member-meta__research">
             <i class="fa-solid fa-flask" aria-hidden="true"></i

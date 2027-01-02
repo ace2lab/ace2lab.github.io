@@ -74,9 +74,9 @@ ace2_editorial: true
     </div>
     <div class="lab-stat-card">
       <div class="lab-stat-card__icon"><i class="fa-solid fa-atom" aria-hidden="true"></i></div>
-      <div class="lab-stat-card__number">3</div>
+      <div class="lab-stat-card__number">5</div>
       <div class="lab-stat-card__label" data-i18n="home.stat.pillars">핵심 연구 분야</div>
-      <div class="lab-stat-card__desc" data-i18n="home.stat.pillars_desc">에너지 저장 · 광열 나노공정 · 유연 센서</div>
+      <div class="lab-stat-card__desc" data-i18n="home.stat.pillars_desc">2D MXene · 다차원 나노소재 · IPL 나노공정 · 에너지 저장 · 유연 센서</div>
     </div>
     <div class="lab-stat-card">
       <div class="lab-stat-card__icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
@@ -94,20 +94,30 @@ ace2_editorial: true
   </p>
 
   <div class="lab-about__pillars">
-    <a href="{{ '/research/#energy-storage' | relative_url }}" class="lab-about__pillar">
-      <div class="lab-about__pillar-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
-      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p1_title">슈퍼커패시터·이차전지 에너지 저장 소재</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
-      <p class="lab-about__pillar-desc" data-i18n="home.about.p1_desc">원자층 2차원 나노구조 및 다공성 나노아키텍처 기반 하이브리드 슈퍼커패시터, 차세대 전지 음극 및 환경 촉매 소재</p>
+    <a href="{{ '/research/#mxene' | relative_url }}" class="lab-about__pillar">
+      <div class="lab-about__pillar-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p1_title">2D MXene 나노소재 합성</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
+      <p class="lab-about__pillar-desc" data-i18n="home.about.p1_desc">마이크로파 가속 식각으로 합성한 Ti₃C₂Tₓ 나노시트와 콜로이드 분산액·자립형 필름</p>
+    </a>
+    <a href="{{ '/research/#nanomaterials' | relative_url }}" class="lab-about__pillar">
+      <div class="lab-about__pillar-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></div>
+      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p2_title">다차원 기능성 나노소재 합성</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
+      <p class="lab-about__pillar-desc" data-i18n="home.about.p2_desc">금속·금속산화물 나노입자, 전기방사 섬유, CNT, 그래핀, MOF와 환경 촉매 소재</p>
     </a>
     <a href="{{ '/research/#photonic' | relative_url }}" class="lab-about__pillar">
-      <div class="lab-about__pillar-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></div>
-      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p2_title">초고속 펄스광(IPL) 광열 나노공정</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
-      <p class="lab-about__pillar-desc" data-i18n="home.about.p2_desc">초고속 펄스광(Intense Pulsed Light) 기반 비평형 광열 소결·표면 개질 및 고전도성 유연 전극 나노공정</p>
+      <div class="lab-about__pillar-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p3_title">초고속 펄스광(IPL) 나노공정</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
+      <p class="lab-about__pillar-desc" data-i18n="home.about.p3_desc">초고속 펄스광(Intense Pulsed Light) 기반 비평형 광열 소결·표면 개질 및 고전도성 유연 전극 나노공정</p>
+    </a>
+    <a href="{{ '/research/#energy-storage' | relative_url }}" class="lab-about__pillar">
+      <div class="lab-about__pillar-icon"><i class="fa-solid fa-battery-three-quarters" aria-hidden="true"></i></div>
+      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p4_title">배터리 · 슈퍼커패시터</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
+      <p class="lab-about__pillar-desc" data-i18n="home.about.p4_desc">MXene 음극과 다공성 나노구조 전극 기반의 이차전지 및 하이브리드 슈퍼커패시터</p>
     </a>
     <a href="{{ '/research/#sensors' | relative_url }}" class="lab-about__pillar">
-      <div class="lab-about__pillar-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
-      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p3_title">유연 센서 및 스마트 소자</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
-      <p class="lab-about__pillar-desc" data-i18n="home.about.p3_desc">고감도 유연 촉각·호흡 센서와 머신러닝 결합 나노 전자코(E-nose) 실시간 모니터링 소자</p>
+      <div class="lab-about__pillar-icon"><i class="fa-solid fa-wave-square" aria-hidden="true"></i></div>
+      <h3 class="lab-about__pillar-title"><span data-i18n="home.about.p5_title">가스센서 · 유연센서</span> <i class="fa-solid fa-arrow-right lab-about__pillar-arrow" aria-hidden="true"></i></h3>
+      <p class="lab-about__pillar-desc" data-i18n="home.about.p5_desc">고감도 유연 촉각·호흡 센서와 머신러닝 결합 나노 전자코(E-nose) 실시간 모니터링 소자</p>
     </a>
   </div>
 
@@ -244,15 +254,15 @@ ace2_editorial: true
   </a>
 </div>
 
-<div class="research-grid">
-  <a href="{{ '/research/' | relative_url }}#energy-storage" class="research-card" id="area-01">
+<div class="research-grid research-grid--bento-5">
+  <a href="{{ '/research/' | relative_url }}#mxene" class="research-card" id="area-01">
     <div class="research-card__media">
-      {% assign area1_thumb = '/assets/img/research/area1_energy_storage.jpg' | ace2_thumb_webp %}
+      {% assign area1_thumb = '/assets/img/research/cover01_mxene_synthesis_card.jpg' | ace2_thumb_webp %}
       <picture class="ace2-pic">
         {% if area1_thumb != '' %}<source srcset="{{ area1_thumb | relative_url }}" type="image/webp">{% endif %}
         <img
-          src="{{ '/assets/img/research/area1_energy_storage.jpg' | relative_url }}"
-          alt="Energy Storage & Materials"
+          src="{{ '/assets/img/research/cover01_mxene_synthesis_card.jpg' | relative_url }}"
+          alt="2D MXene Synthesis"
           loading="lazy"
           decoding="async"
         >
@@ -260,26 +270,26 @@ ace2_editorial: true
       <span class="research-card__badge">Area 01</span>
     </div>
     <div class="research-card__content">
-      <h3 class="research-card__title" data-i18n="home.about.p1_title">슈퍼커패시터·이차전지 에너지 저장 소재</h3>
+      <h3 class="research-card__title" data-i18n="home.about.p1_title">2D MXene 나노소재 합성</h3>
       <div class="research-card__desc" data-i18n="home.areas.c1_desc">
-        차세대 하이브리드 코인셀 슈퍼커패시터 및 다공성 MXene/TiO₂ 복합소재 리튬이온전지 음극 설계. 고출력·고에너지밀도 전기화학 소자 구현.
+        마이크로파로 층상 MAX 상의 Al 층 식각을 가속해 2D MXene 나노시트를 합성하고, 이를 콜로이드 분산액과 자립형 필름으로 가공합니다.
       </div>
       <div class="research-card__topics">
-        <span class="research-topic-chip">Supercapacitors</span>
-        <span class="research-topic-chip">Battery Anodes</span>
-        <span class="research-topic-chip">MOF / MXene</span>
+        <span class="research-topic-chip">Microwave MAX Etching</span>
+        <span class="research-topic-chip">2D MXene Nanosheets</span>
+        <span class="research-topic-chip">Colloid & Freestanding Film</span>
       </div>
     </div>
   </a>
 
-  <a href="{{ '/research/' | relative_url }}#photonic" class="research-card" id="area-02">
+  <a href="{{ '/research/' | relative_url }}#nanomaterials" class="research-card" id="area-02">
     <div class="research-card__media">
-      {% assign area2_thumb = '/assets/img/research/area2_photonic_ipl.jpg' | ace2_thumb_webp %}
+      {% assign area2_thumb = '/assets/img/research/cover02_functional_nanomaterials_card.jpg' | ace2_thumb_webp %}
       <picture class="ace2-pic">
         {% if area2_thumb != '' %}<source srcset="{{ area2_thumb | relative_url }}" type="image/webp">{% endif %}
         <img
-          src="{{ '/assets/img/research/area2_photonic_ipl.jpg' | relative_url }}"
-          alt="Photonic Nanomanufacturing"
+          src="{{ '/assets/img/research/cover02_functional_nanomaterials_card.jpg' | relative_url }}"
+          alt="Multidimensional Functional Nanomaterials"
           loading="lazy"
           decoding="async"
         >
@@ -287,26 +297,26 @@ ace2_editorial: true
       <span class="research-card__badge">Area 02</span>
     </div>
     <div class="research-card__content">
-      <h3 class="research-card__title" data-i18n="home.about.p2_title">초고속 펄스광(IPL) 광열 나노공정</h3>
+      <h3 class="research-card__title" data-i18n="home.about.p2_title">다차원 기능성 나노소재 합성</h3>
       <div class="research-card__desc" data-i18n="home.areas.c2_desc">
-        초고속 펄스광(Intense Pulsed Light) 열처리를 활용한 저온·밀리초 급 나노소재 소결·표면 결함 제어 및 고전도성 유연 전극 직접 공정.
+        금속·금속산화물 나노입자(0D), 전기방사 나노섬유·CNT(1D), 그래핀(2D), 다공성 MOF(3D)를 아우르는 0D-3D 기능성 나노소재를 합성하고 복합화합니다.
       </div>
       <div class="research-card__topics">
-        <span class="research-topic-chip">Intense Pulsed Light</span>
-        <span class="research-topic-chip">Photothermal Engineering</span>
-        <span class="research-topic-chip">Roll-to-Roll</span>
+        <span class="research-topic-chip">Electrospinning · CNT · Graphene</span>
+        <span class="research-topic-chip">0D Metal & Oxide NPs</span>
+        <span class="research-topic-chip">3D Porous MOFs</span>
       </div>
     </div>
   </a>
 
-  <a href="{{ '/research/' | relative_url }}#sensors" class="research-card" id="area-03">
+  <a href="{{ '/research/' | relative_url }}#photonic" class="research-card" id="area-03">
     <div class="research-card__media">
-      {% assign area3_thumb = '/assets/img/research/area3_flexible_sensors.jpg' | ace2_thumb_webp %}
+      {% assign area3_thumb = '/assets/img/research/cover03_ipl_photonic_process_card.jpg' | ace2_thumb_webp %}
       <picture class="ace2-pic">
         {% if area3_thumb != '' %}<source srcset="{{ area3_thumb | relative_url }}" type="image/webp">{% endif %}
         <img
-          src="{{ '/assets/img/research/area3_flexible_sensors.jpg' | relative_url }}"
-          alt="Sensors & Devices"
+          src="{{ '/assets/img/research/cover03_ipl_photonic_process_card.jpg' | relative_url }}"
+          alt="Xenon IPL Nanomanufacturing"
           loading="lazy"
           decoding="async"
         >
@@ -314,14 +324,68 @@ ace2_editorial: true
       <span class="research-card__badge">Area 03</span>
     </div>
     <div class="research-card__content">
-      <h3 class="research-card__title" data-i18n="home.about.p3_title">유연 센서 및 스마트 소자</h3>
+      <h3 class="research-card__title" data-i18n="home.about.p3_title">초고속 펄스광(IPL) 나노공정</h3>
       <div class="research-card__desc" data-i18n="home.areas.c3_desc">
-        원자층 2D 나노소재 기반 고감도 유연 촉각·호흡 센서 및 머신러닝 결합 나노 전자코(E-nose) 호기·환경 가스 모니터링 소자.
+        밀리초 단위의 제논 플래시로 유연한 폴리이미드 필름 위에 구리 배선을 소결하고 다공성 그래핀을 형성하는 공정을 연구합니다.
       </div>
       <div class="research-card__topics">
-        <span class="research-topic-chip">Tactile &amp; Respiration Sensors</span>
-        <span class="research-topic-chip">AI E-Nose</span>
-        <span class="research-topic-chip">Bio-Environmental</span>
+        <span class="research-topic-chip">Xenon IPL Flash</span>
+        <span class="research-topic-chip">Cu Photonic Sintering</span>
+        <span class="research-topic-chip">Flash-Induced Graphene</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="{{ '/research/' | relative_url }}#energy-storage" class="research-card" id="area-04">
+    <div class="research-card__media">
+      {% assign area4_thumb = '/assets/img/research/cover04_battery_supercapacitor_card.jpg' | ace2_thumb_webp %}
+      <picture class="ace2-pic">
+        {% if area4_thumb != '' %}<source srcset="{{ area4_thumb | relative_url }}" type="image/webp">{% endif %}
+        <img
+          src="{{ '/assets/img/research/cover04_battery_supercapacitor_card.jpg' | relative_url }}"
+          alt="Battery · Supercapacitor"
+          loading="lazy"
+          decoding="async"
+        >
+      </picture>
+      <span class="research-card__badge">Area 04</span>
+    </div>
+    <div class="research-card__content">
+      <h3 class="research-card__title" data-i18n="home.about.p4_title">배터리 · 슈퍼커패시터</h3>
+      <div class="research-card__desc" data-i18n="home.areas.c4_desc">
+        MXene 층간의 Li⁺ 저장과 다공성 탄소 표면의 음이온 흡착을 결합해 에너지와 출력의 균형을 추구하는 하이브리드 셀을 연구합니다.
+      </div>
+      <div class="research-card__topics">
+        <span class="research-topic-chip">2D MXene Li⁺ Anode</span>
+        <span class="research-topic-chip">3D Porous Carbon EDL</span>
+        <span class="research-topic-chip">Hybrid Energy Cell</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="{{ '/research/' | relative_url }}#sensors" class="research-card" id="area-05">
+    <div class="research-card__media">
+      {% assign area5_thumb = '/assets/img/research/cover05_gas_flexible_sensor_card.jpg' | ace2_thumb_webp %}
+      <picture class="ace2-pic">
+        {% if area5_thumb != '' %}<source srcset="{{ area5_thumb | relative_url }}" type="image/webp">{% endif %}
+        <img
+          src="{{ '/assets/img/research/cover05_gas_flexible_sensor_card.jpg' | relative_url }}"
+          alt="Gas · Flexible Sensor"
+          loading="lazy"
+          decoding="async"
+        >
+      </picture>
+      <span class="research-card__badge">Area 05</span>
+    </div>
+    <div class="research-card__content">
+      <h3 class="research-card__title" data-i18n="home.about.p5_title">가스센서 · 유연센서</h3>
+      <div class="research-card__desc" data-i18n="home.areas.c5_desc">
+        유연한 폴리이미드 위에 그래핀 감지층과 금 빗살전극을 결합해 NO₂를 가역적으로 감지하는 센서를 연구합니다.
+      </div>
+      <div class="research-card__topics">
+        <span class="research-topic-chip">Conformal Gold IDE</span>
+        <span class="research-topic-chip">Graphene Sensing Layer</span>
+        <span class="research-topic-chip">Reversible NO₂ Response</span>
       </div>
     </div>
   </a>

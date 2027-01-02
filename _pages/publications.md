@@ -114,14 +114,20 @@ ace2_editorial: true
         <p class="pub-pi-filter__note" id="pubPiFilterNote" data-i18n="publications.pi_note">※ 경북대학교 부임 이전 연구책임자(PI)의 주요 학술지 발표 논문을 포함합니다.</p>
         <div class="pub-research-crosslinks__chips">
           <span class="pub-research-crosslinks__label"><i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="hero.home.act_research">핵심 연구분야</span></span>
-          <a href="{{ '/research/#energy-storage' | relative_url }}" class="pub-research-crosslinks__chip">
-            <i class="fa-solid fa-battery-three-quarters" aria-hidden="true"></i> <span data-i18n="research.tab.p1">에너지 저장 및 기능성 소재</span>
+          <a href="{{ '/research/#mxene' | relative_url }}" class="pub-research-crosslinks__chip">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i> <span data-i18n="research.badge_p1">2D MXene 합성</span>
+          </a>
+          <a href="{{ '/research/#nanomaterials' | relative_url }}" class="pub-research-crosslinks__chip">
+            <i class="fa-solid fa-cubes" aria-hidden="true"></i> <span data-i18n="research.badge_p2">다차원 나노소재</span>
           </a>
           <a href="{{ '/research/#photonic' | relative_url }}" class="pub-research-crosslinks__chip">
-            <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span data-i18n="research.tab.p2">초고속 광열 나노공정</span>
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i> <span data-i18n="research.badge_p3">IPL 나노공정</span>
+          </a>
+          <a href="{{ '/research/#energy-storage' | relative_url }}" class="pub-research-crosslinks__chip">
+            <i class="fa-solid fa-battery-three-quarters" aria-hidden="true"></i> <span data-i18n="research.badge_p4">배터리·슈퍼커패시터</span>
           </a>
           <a href="{{ '/research/#sensors' | relative_url }}" class="pub-research-crosslinks__chip">
-            <i class="fa-solid fa-wave-square" aria-hidden="true"></i> <span data-i18n="research.tab.p3">유연 센서 및 스마트 소자</span>
+            <i class="fa-solid fa-wave-square" aria-hidden="true"></i> <span data-i18n="research.badge_p5">가스·유연센서</span>
           </a>
         </div>
       </div>
